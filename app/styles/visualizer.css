@@ -1,0 +1,43 @@
+.vz { --vz-node: #232a3f; --vz-box: #1a1f30; --vz-edge: #6d7894; --vz-bar: #4c5f86 }
+.vz-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 24px; align-items: start }
+.vz-side { position: sticky; top: calc(var(--header) + 12px); max-height: calc(100dvh - var(--header) - 32px); display: flex; flex-direction: column; gap: 10px; padding: 12px }
+.vz-list { overflow: auto; display: grid; gap: 12px }
+.vz-list ul { list-style: none; margin: 4px 0 0; padding: 0 }
+.vz-pick { display: block; width: 100%; text-align: left; background: none; border: 0; color: var(--muted); padding: 5px 8px; border-radius: 8px; font: inherit; font-size: 14px; cursor: pointer }
+.vz-pick:hover { background: #ffffff0a; color: var(--text) }
+.vz-pick.on { background: #82e1ff14; color: var(--cyan) }
+.vz-input input { flex: 1; min-width: 200px }
+.vz-controls { gap: 6px; flex-wrap: wrap; align-items: center }
+.vz-scrub { flex: 1; min-width: 140px; accent-color: var(--cyan) }
+.vz-msg { min-height: 44px; padding: 10px 14px; border-radius: var(--radius); background: #342255aa; border: 1px solid #82e1ff22 }
+.vz-body { display: grid; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); gap: 16px; align-items: start }
+.vz-views { display: grid; gap: 12px; min-width: 0 }
+.vz-view { margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--graphite); overflow-x: auto }
+.vz-vtitle { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin-bottom: 8px }
+.vz-arr { display: flex; gap: 3px; align-items: flex-end }
+.vz-cell { display: flex; flex-direction: column; align-items: center; min-width: 34px }
+.vz-bar { width: 28px; border-radius: 4px 4px 0 0; transition: height .25s var(--ease), background .25s }
+.vz-box { border: 1px solid var(--vz-edge); border-radius: 6px; min-width: 34px; height: 30px; padding: 0 4px; display: flex; align-items: center; justify-content: center; font-family: var(--mono); background: var(--vz-box); transition: background .25s }
+.vz-idx { font-size: 11px; color: var(--faint) }
+.vz-ptr { font-size: 11px; color: var(--cyan); font-weight: 700; height: 14px }
+.vz-svg { width: 100%; max-height: 420px }
+.vz-plot { max-width: 500px; border: 1px solid var(--line); border-radius: 8px }
+.vz-node { transition: fill .25s }
+.vz-nlabel { font: 13px var(--mono); fill: var(--text) }
+.vz-nsub { font-size: 11px; fill: var(--cyan); font-weight: 700 }
+.vz-elabel { font-size: 11px; fill: var(--muted) }
+.vz-grid { border-collapse: collapse; font-family: var(--mono) }
+.vz-grid td, .vz-grid th { border: 1px solid var(--line); min-width: 30px; height: 28px; text-align: center; padding: 0 4px; transition: background .25s }
+.vz-grid th { color: var(--faint); font-weight: 400 }
+.vz-code { margin: 0; padding: 8px 0; border: 1px solid var(--line); border-radius: var(--radius); background: #0a0c15; font: 13px/1.55 var(--mono); overflow-x: auto }
+.vz-code div { padding: 0 12px; white-space: pre; border-left: 3px solid transparent }
+.vz-code .hl { background: #82e1ff14; border-left-color: var(--cyan) }
+.vz-vars { width: 100%; border-collapse: collapse; font: 12px var(--mono) }
+.vz-vars caption { text-align: left; margin-bottom: 4px }
+.vz-vars th, .vz-vars td { border-bottom: 1px solid var(--line-soft); padding: 4px 6px; text-align: left; word-break: break-all }
+.vz-vars th { color: var(--faint); font-weight: 400; width: 1%; white-space: nowrap }
+@media (prefers-reduced-motion: reduce) { .vz-bar, .vz-box, .vz-node, .vz-grid td { transition: none } }
+@media (max-width: 900px) {
+  .vz-layout, .vz-body { grid-template-columns: 1fr }
+  .vz-side { position: static; max-height: 280px }
+}
