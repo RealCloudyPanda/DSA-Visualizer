@@ -28,7 +28,7 @@ export function Hero({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup: QL
   const next = p?.next ? lookup[p.next] : undefined
   const finished = returning && p && p.coreTotal > 0 && p.coreDone === p.coreTotal
 
-  const enter = (i: number) => (reduce ? {} : { initial: { opacity: 0, y: 14 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.7, delay: 0.08 * i, ease: [0.2, 0.7, 0.2, 1] as const } })
+  const enter = (i: number) => ({ initial: { opacity: 0, y: 14 }, animate: { opacity: 1, y: 0 }, transition: reduce ? { duration: 0 } : { duration: 0.7, delay: 0.08 * i, ease: [0.2, 0.7, 0.2, 1] as const } })
 
   return (
     <section className="wrap hero" aria-labelledby="hero-title">
