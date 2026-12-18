@@ -1,5 +1,6 @@
 'use client'
 
+import { Assistant } from '@/components/Assistant'
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
@@ -37,9 +38,18 @@ export function NewPlan({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup:
     router.push(`/roadmaps/mine/${p.id}/edit`)
   }
 
+  const [goal, setGoal] = useState('Two weeks, 45 minutes per day, software engineering internship')
+  const [reply, setReply] = useState('')
+  const prompt = [
+    'Design a Nightshift plan for this goal: ' + goal,
+    'Respond only with valid JSON following this example. Use unique IDs from the catalog, grouped into sessions. Each title is at most 80 characters.',
+    '{"version":1,"title":"My plan","sections":[{"title":"Day 1","items":["two-sum"]}]}',
+    'ID | title | minutes',
+    ...Object.values(lookup).map(q => [q.id, q.title, q.minutes].join(' | ')),
+  ].join('\n')
   const importFile = async (f: File) => {
     if (f.size > LIMITS.bytes) { setErr('File is larger than 1 MiB.'); return }
-    const res = parseImport(await f.text(), q => !!lookup[q])
+    const res = parseImport(await f.text(), q => Object.hasOwn(lookup, q))
     if (!res.ok) { setErr(res.issues.slice(0, 3).map(i => `${i.path || 'file'}: ${i.message}`).join(' · ')); return }
     const p = fromExport(res.value)
     savePlan(p)
@@ -64,11 +74,19 @@ export function NewPlan({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup:
         </label>
         <div className="row"><button className="btn primary" type="submit">Create roadmap</button><Link className="btn ghost" href="/">Cancel</Link></div>
       </form>
+      <section className="assist stack" id="assistant">
+        <h2>Plan with AI</h2>
+        <label className="stack">Role, topics and available time<input className="input" value={goal} maxLength={400} onChange={e => setGoal(e.target.value)} /></label>
+        <Assistant prompt={prompt} onReply={setReply} />
+        <label className="stack">Paste the JSON reply<textarea className="textarea" value={reply} onChange={e => setReply(e.target.value)} /></label>
+        <button className="btn" disabled={!reply.trim()} onClick={() => importFile(new File([reply.trim().replace(/^```(?:json)?\s*|\s*```$/gi, '')], 'plan.json'))}>Validate and open in editor</button>
+      </section>
+      {err && <p className="notice" role="alert">{err}</p>}
       <div className="card stack">
         <h2>Import a roadmap</h2>
         <p className="meta">JSON exported from this app, up to 1 MiB. Unknown question IDs are rejected.</p>
         <input className="input" type="file" accept="application/json,.json" aria-label="Roadmap JSON file" onChange={e => { const f = e.target.files?.[0]; if (f) void importFile(f) }} />
-        {err && <p className="notice" role="alert">{err}</p>}
+
       </div>
     </div>
   )

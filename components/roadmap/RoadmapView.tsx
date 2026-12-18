@@ -42,7 +42,7 @@ export function RoadmapView({ road, lookup }: { road: ViewRoad; lookup: QLookup 
           <span className="row"><span className="tag cyan">{road.kind}</span><span className="meta mono">{p.total} questions · {hours(p.remainingMinutes)} left</span></span>
           <h1>{road.title}</h1>
           {road.description && <p>{road.description}</p>}
-          {road.note && <p className="role-note"><strong>Role note.</strong> {road.note}</p>}
+          {road.note && road.note !== 'Engineering practice selection.' && <p className="small">{road.note}</p>}
           <div className="progress-line">
             <span className="bar" role="progressbar" aria-label="Core completion" aria-valuemin={0} aria-valuemax={100} aria-valuenow={corePct}><i style={{ width: `${corePct}%` }} /></span>
             <span className="meta mono">{p.coreDone}/{p.coreTotal} core{p.total > p.coreTotal ? ` · ${p.done - p.coreDone}/${p.total - p.coreTotal} optional` : ''}</span>
@@ -66,6 +66,8 @@ export function RoadmapView({ road, lookup }: { road: ViewRoad; lookup: QLookup 
           </div>
           {company ? (
             <>
+              <p className="small">Independent practice based on this track. No official or leaked questions.</p>
+              <Link className="btn" href={`/mock/${road.id}/0`}>Start {road.title} practice OA · 70 min</Link>
               <StageList stages={core.map(x => x.s)} progress={progress} lookup={lookup} from={road.id} open={new Set(core.map((x, k) => (open.has(x.i) ? k : -1)))} setOpen={n => setOpen(o => { const m = new Set([...o].filter(i => road.stages[i]?.optional)); core.forEach((x, k) => { if (n.has(k)) m.add(x.i) }); return m })} focus={focus !== null ? core.findIndex(x => x.i === focus) : null} />
               {road.evidence && (
                 <details className="fold card method">
@@ -96,8 +98,8 @@ export function RoadmapView({ road, lookup }: { road: ViewRoad; lookup: QLookup 
           )}
         </div>
         <aside className="road-aside" aria-label="Stage diagram">
-          <LazyStageGraph stages={graphStages} active={focus} onSelect={onSelect} />
-          <p className="meta" style={{ textTransform: 'none', letterSpacing: 0 }}>Diagram mirrors the list. Select a node to open that stage.</p>
+          <details className="map-toggle"><summary>Show stage diagram</summary><LazyStageGraph stages={graphStages} active={focus} onSelect={onSelect} />
+          <p className="meta" style={{ textTransform: 'none', letterSpacing: 0 }}>Diagram mirrors the list. Select a node to open that stage.</p></details>
         </aside>
       </div>
     </div>

@@ -17,7 +17,7 @@ export function Header() {
     <header className="site-header">
       <div className="wrap header-row">
         <Link href="/" className="brand" aria-label="Nightshift home">
-          <Image src="/icon.png" alt="" width={28} height={28} priority />
+          <Image src="/nightshift.png" alt="" width={28} height={28} priority />
           <span>Nightshift</span>
         </Link>
         <nav aria-label="Primary" className="nav">
@@ -26,6 +26,7 @@ export function Header() {
           ))}
         </nav>
         <AudioIsland />
+        <Link className="account-link" href="/account" aria-label="Account"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 6 0 0 1 16 0v1"/></svg></Link>
       </div>
     </header>
   )

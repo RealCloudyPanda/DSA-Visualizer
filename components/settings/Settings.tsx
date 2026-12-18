@@ -59,9 +59,9 @@ export function Settings() {
       <h1>Settings</h1>
 
       <section className="card stack" aria-labelledby="s-sync">
-        <h2 id="s-sync">Sync</h2>
+        <h2 id="s-sync">Sync</h2><Link href="/account">Account backups and sign-in</Link>
         <label className="switch"><input type="checkbox" checked={prefs.sync} onChange={e => set({ sync: e.target.checked })} /><span>Keep a server copy of private roadmaps</span></label>
-        <p className="meta">Off by default. Progress, notes and drafts always stay in this browser. Conflicts are never overwritten silently: the editor asks which copy to keep.</p>
+        <p className="meta">Off by default. Guest sync uses a browser cookie and is separate from account backups. Turning it off leaves existing server copies in place.</p>
       </section>
 
       <section className="card stack" aria-labelledby="s-sound">

@@ -4,8 +4,10 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="wrap row">
-        <span>Nightshift. Interview prep by solving problems. Progress stays on this device unless you turn on sync.</span>
+        <span>Nightshift · Interview practice</span>
         <span className="row">
+          <Link href="/privacy">Privacy</Link>
+          <Link href="/account">Account</Link>
           <Link href="/visualizer">Visualizers</Link>
           <Link href="/settings">Settings</Link>
         </span>

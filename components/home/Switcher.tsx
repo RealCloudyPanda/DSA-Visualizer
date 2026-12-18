@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { useDeferredValue, useMemo, useState } from 'react'
 import { progressStore } from '@/lib/store/progress'
 import { normalize } from '@/lib/catalog/search'
@@ -21,10 +22,10 @@ export function Switcher({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup
   return (
     <section className="wrap section" aria-labelledby="all-title" id="roadmaps">
       <div className="section-head">
-        <h2 id="all-title">All roadmaps</h2>
+        <div className="row"><h2 id="all-title">All roadmaps</h2><Link className="btn" href="/roadmaps/new">New roadmap</Link></div>
         <label className="field" style={{ minWidth: 'min(100%, 280px)' }}>
           <span className="sr-only">Search roadmaps</span>
-          <input className="input" type="search" placeholder="Search roadmaps, companies, languages" value={q} onChange={e => setQ(e.target.value)} />
+          <input className="input" type="search" placeholder="Search roadmaps or companies" value={q} onChange={e => setQ(e.target.value)} />
         </label>
       </div>
       <div className="switcher">

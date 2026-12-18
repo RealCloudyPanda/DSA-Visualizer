@@ -26,7 +26,10 @@ export default async function MockPage({ params }: Props) {
   const { roadmap, stage } = await params
   const hit = resolve(roadmap, stage)
   if (!hit) notFound()
-  const questions = hit.s.items.flatMap(id => { const q = catalog.question(id); return q ? [{ id: q.id, title: q.title, prompt: q.prompt, format: q.format, minutes: q.minutes, url: q.url }] : [] })
+  const company = hit.r.kind === 'Company'
+  if (company && hit.i !== 0) notFound()
+  const items = company ? hit.s.items.slice(0, 2) : hit.s.items
+  const questions = items.flatMap(id => { const q = catalog.question(id); return q ? [{ id: q.id, title: q.title, prompt: q.prompt, format: q.format, minutes: q.minutes, url: q.url }] : [] })
   if (questions.length === 0) notFound()
-  return <MockSession roadmap={hit.r.id} roadTitle={hit.r.title} stage={hit.i} stageTitle={hit.s.title} questions={questions} />
+  return <MockSession roadmap={hit.r.id} roadTitle={hit.r.title} stage={hit.i} stageTitle={company ? hit.r.title + ' practice OA · unofficial' : hit.s.title} questions={questions} />
 }

@@ -21,6 +21,6 @@ test('roadmap switcher tabs and search', async ({ page }) => {
   await page.goto('/')
   await page.getByRole('tab', { name: /Companies/ }).click()
   await expect(page.getByRole('tab', { name: /Companies/ })).toHaveAttribute('aria-selected', 'true')
-  await page.getByPlaceholder('Search roadmaps, companies, languages').fill('google')
+  await page.getByPlaceholder('Search roadmaps or companies').fill('google')
   await expect(page.getByRole('tabpanel').getByRole('link', { name: /Google/ }).first()).toBeVisible()
 })

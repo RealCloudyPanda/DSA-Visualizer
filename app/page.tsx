@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <>
       <Hero roadmaps={roadmaps} lookup={lookup} />
-      <Choices roadmaps={roadmaps} lookup={lookup} />
+      <Choices />
       <MyRoadmaps roadmaps={roadmaps} lookup={lookup} />
       <Switcher roadmaps={roadmaps} lookup={lookup} />
       <RoadmapTree roadmaps={roadmaps} lookup={lookup} />

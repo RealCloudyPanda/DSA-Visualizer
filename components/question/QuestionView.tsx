@@ -1,5 +1,6 @@
 'use client'
 
+import { Interview } from '@/components/Assistant'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { Scratchpad } from './Scratchpad'
@@ -58,6 +59,7 @@ export function QuestionView({ q, pattern, video, next, back, from, visualizer }
           <section className="card stack" aria-labelledby="goal">
             <h2 id="goal" className="h3">Goal</h2>
             <p className="prompt">{q.prompt}</p>
+            <Interview key={q.id} q={q} />
             <div className="row">
               {ws.external && q.url && (
                 <a className="btn primary" href={q.url} target="_blank" rel="noopener noreferrer" onClick={openExternal}>Open on LeetCode ↗</a>

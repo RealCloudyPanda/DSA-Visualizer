@@ -26,17 +26,15 @@ export function Hero({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup: QL
   const next = p?.next ? lookup[p.next] : undefined
   const finished = returning && p && p.coreTotal > 0 && p.coreDone === p.coreTotal
 
-  const rise = (i: number) => ({ '--i': i }) as React.CSSProperties
 
   return (
     <section className="wrap hero" aria-labelledby="hero-title">
       <HeroScene variant="wide" />
       <HeroScene variant="narrow" />
       <div className="hero-copy">
-        <span className="meta rise" style={rise(0)}>{returning ? 'Welcome back' : 'After hours · interview prep'}</span>
-        <h1 id="hero-title" className="rise" style={rise(1)}>{finished ? 'Plan complete.' : returning ? 'Pick up where you left off.' : 'Tonight’s practice.'}</h1>
+        <h1 id="hero-title">{finished ? 'Plan complete.' : returning ? 'Pick up where you left off.' : 'Tonight’s practice.'}</h1>
         {finished && target ? (
-          <div className="stack rise" style={rise(2)}>
+          <div className="stack">
             <p>You solved every core question in {target.title}. Review what felt shaky or start another plan.</p>
             <div className="hero-actions">
               <Link className="btn primary" href={`/questions?roadmap=${encodeURIComponent(target.id)}&status=revisit`}>Review revisits</Link>
@@ -46,17 +44,17 @@ export function Hero({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup: QL
         ) : (
           <>
             {target && p && (
-              <p className="rise" style={rise(2)}>
-                {returning ? <>{target.title} · <span className="mono">{p.coreDone}/{p.coreTotal}</span> core solved</> : 'Solve one problem at a time. Explain it, test the edges, score yourself honestly.'}
+              <p>
+                {returning ? <>{target.title} · <span className="mono">{p.coreDone}/{p.coreTotal}</span> core solved</> : <>{target.title} · {p.coreTotal} problems</>}
               </p>
             )}
             {next && (
-              <div className="next-up rise" style={rise(3)}>
+              <div className="next-up">
                 <span className="meta">Next · {next.format} · <span className="mono">{next.minutes} min</span></span>
                 <strong>{next.title}</strong>
               </div>
             )}
-            <div className="hero-actions rise" style={rise(4)}>
+            <div className="hero-actions">
               {next && target && (
                 <Link className="btn primary" href={`/questions/${encodeURIComponent(next.id)}?from=${encodeURIComponent(target.id)}`}>
                   {returning ? `Resume ${next.title}` : 'Start essentials'}

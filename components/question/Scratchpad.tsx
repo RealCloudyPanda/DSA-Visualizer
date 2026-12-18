@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { LANGS } from '@/lib/practice/worksheets'
 import { patchField, patchWorkspace, workspaceStore, wsOf } from '@/lib/store/workspace'
+import { Publish } from './Publish'
 import { useCopy } from './useCopy'
 
 export function Scratchpad({ id, defaultLang }: { id: string; defaultLang?: string }) {
@@ -50,6 +51,7 @@ export function Scratchpad({ id, defaultLang }: { id: string; defaultLang?: stri
       <textarea id={`code-${id}`} className="textarea code" spellCheck={false} autoCapitalize="off" autoCorrect="off" value={code} onChange={e => edit(e.target.value)} onKeyDown={onKey}
         onKeyUp={e => { if (e.key === 'Escape') e.currentTarget.dataset.escape = '1' }} onBlur={e => { e.currentTarget.dataset.escape = '0' }}
         placeholder={'Write your solution here.\nTab indents. Press Escape, then Tab, to leave the editor.'} />
+      <Publish id={id} code={code} lang={lang} />
     </div>
   )
 }

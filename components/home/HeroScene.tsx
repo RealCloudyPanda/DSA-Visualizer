@@ -28,7 +28,7 @@ export function HeroScene({ variant }: { variant: 'wide' | 'narrow' }) {
   return (
     <div ref={root} className={`scene scene-${variant}`} aria-hidden="true">
       <div className="scene-art">
-        <Image src="/studio.webp" alt="" fill priority sizes={variant === 'wide' ? '(max-width: 760px) 1px, (max-width: 1220px) 100vw, 1180px' : '(max-width: 760px) 150vw, 1px'} />
+        <Image src="/studio-night.webp" alt="" fill priority sizes={variant === 'wide' ? '(max-width: 760px) 1px, (max-width: 1220px) 100vw, 1180px' : '(max-width: 760px) 150vw, 1px'} />
         {motionOk && (
           <>
             <span className="halo" />
