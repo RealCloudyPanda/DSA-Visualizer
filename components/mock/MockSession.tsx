@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { MOCK_MS, checksVisible, clock, finish, freeze, startMock, tick, type Mock } from '@/lib/practice/mock'
+import { MOCK_MS, checksVisible, clock, finish, startMock, tick } from '@/lib/practice/mock'
 import { mockDraftsStore, mockKey, mocksStore, saveMock, setMockDraft } from '@/lib/store/mocks'
 import { rubricFor } from '@/lib/practice/review'
 import type { Format } from '@/lib/catalog/types'
