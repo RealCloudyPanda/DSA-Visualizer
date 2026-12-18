@@ -1,0 +1,13 @@
+.react-flow { --xy-background-color: transparent; --xy-edge-stroke: #3a4570; --xy-controls-button-background-color: #191d2b; --xy-controls-button-color: #bfc9df; --xy-controls-button-border-color: #2a3048 }
+.react-flow__attribution { background: transparent; opacity: .5 }
+.react-flow__handle { opacity: 0; pointer-events: none }
+.react-flow__edge-path { stroke-width: 1.5 }
+.edge-optional .react-flow__edge-path { stroke-dasharray: 5 5 }
+.flow-stage { display: grid; align-content: center; gap: 8px; padding: 0 14px; border-radius: 12px; border: 1px solid #343c5e; background: linear-gradient(180deg, #232842, #1a1e30); color: var(--text); text-align: left; cursor: pointer; transition: border-color .2s, transform .3s var(--ease), box-shadow .3s }
+.flow-stage:hover { border-color: var(--violet-hi); transform: translateY(-1px) }
+.flow-stage.active { border-color: var(--cyan); box-shadow: 0 0 0 3px #82e1ff22, 0 8px 30px #82e1ff1a }
+.flow-stage.optional { border-style: dashed; background: #171a28 }
+.flow-stage.complete { background: linear-gradient(180deg, #2e2350, #241b40) }
+.flow-title { font-weight: 650; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.flow-bar { height: 4px; border-radius: 4px; background: #ffffff12; overflow: hidden }
+.flow-bar i { display: block; height: 100%; background: var(--cyan) }
