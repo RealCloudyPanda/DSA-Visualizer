@@ -47,3 +47,7 @@
 .dot.solved { background: var(--good) }
 .dot.revisit { background: var(--violet-hi) }
 @media (max-width: 900px) { .tree-grid { grid-template-columns: 1fr } }
+.rise { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i, 0) * 70ms) }
+@keyframes rise { from { opacity: 0; translate: 0 14px } }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none } }
+[data-motion='reduce'] .rise { animation: none }

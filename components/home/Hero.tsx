@@ -1,7 +1,6 @@
 'use client'
 
 import Link from 'next/link'
-import { motion, useReducedMotion } from 'motion/react'
 import { HeroScene } from './HeroScene'
 import { sessionStore } from '@/lib/store/session'
 import { progressStore } from '@/lib/store/progress'
@@ -15,7 +14,6 @@ export function Hero({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup: QL
   const session = sessionStore.use()
   const progress = progressStore.use()
   const plans = plansStore.use()
-  const reduce = useReducedMotion()
 
   const plan = session.roadmap ? plans[session.roadmap] : undefined
   const road = plan
@@ -28,44 +26,44 @@ export function Hero({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup: QL
   const next = p?.next ? lookup[p.next] : undefined
   const finished = returning && p && p.coreTotal > 0 && p.coreDone === p.coreTotal
 
-  const enter = (i: number) => ({ initial: { opacity: 0, y: 14 }, animate: { opacity: 1, y: 0 }, transition: reduce ? { duration: 0 } : { duration: 0.7, delay: 0.08 * i, ease: [0.2, 0.7, 0.2, 1] as const } })
+  const rise = (i: number) => ({ '--i': i }) as React.CSSProperties
 
   return (
     <section className="wrap hero" aria-labelledby="hero-title">
       <HeroScene variant="wide" />
       <HeroScene variant="narrow" />
       <div className="hero-copy">
-        <motion.span className="meta" {...enter(0)}>{returning ? 'Welcome back' : 'After hours · interview prep'}</motion.span>
-        <motion.h1 id="hero-title" {...enter(1)}>{finished ? 'Plan complete.' : returning ? 'Pick up where you left off.' : 'Tonight’s practice.'}</motion.h1>
+        <span className="meta rise" style={rise(0)}>{returning ? 'Welcome back' : 'After hours · interview prep'}</span>
+        <h1 id="hero-title" className="rise" style={rise(1)}>{finished ? 'Plan complete.' : returning ? 'Pick up where you left off.' : 'Tonight’s practice.'}</h1>
         {finished && target ? (
-          <motion.div className="stack" {...enter(2)}>
+          <div className="stack rise" style={rise(2)}>
             <p>You solved every core question in {target.title}. Review what felt shaky or start another plan.</p>
             <div className="hero-actions">
               <Link className="btn primary" href={`/questions?roadmap=${encodeURIComponent(target.id)}&status=revisit`}>Review revisits</Link>
               <a className="btn" href="#roadmaps">Choose another plan</a>
             </div>
-          </motion.div>
+          </div>
         ) : (
           <>
             {target && p && (
-              <motion.p {...enter(2)}>
+              <p className="rise" style={rise(2)}>
                 {returning ? <>{target.title} · <span className="mono">{p.coreDone}/{p.coreTotal}</span> core solved</> : 'Solve one problem at a time. Explain it, test the edges, score yourself honestly.'}
-              </motion.p>
+              </p>
             )}
             {next && (
-              <motion.div className="next-up" {...enter(3)}>
+              <div className="next-up rise" style={rise(3)}>
                 <span className="meta">Next · {next.format} · <span className="mono">{next.minutes} min</span></span>
                 <strong>{next.title}</strong>
-              </motion.div>
+              </div>
             )}
-            <motion.div className="hero-actions" {...enter(4)}>
+            <div className="hero-actions rise" style={rise(4)}>
               {next && target && (
                 <Link className="btn primary" href={`/questions/${encodeURIComponent(next.id)}?from=${encodeURIComponent(target.id)}`}>
                   {returning ? `Resume ${next.title}` : 'Start essentials'}
                 </Link>
               )}
               <a className="btn ghost" href="#roadmaps">Browse roadmaps</a>
-            </motion.div>
+            </div>
           </>
         )}
       </div>
