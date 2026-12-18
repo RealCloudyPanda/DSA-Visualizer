@@ -1,4 +1,4 @@
-.vz { --vz-node: #232a3f; --vz-box: #1a1f30; --vz-edge: #6d7894; --vz-bar: #4c5f86 }
+.vz { min-height: 100vh; --vz-node: #232a3f; --vz-box: #1a1f30; --vz-edge: #6d7894; --vz-bar: #4c5f86 }
 .vz-layout { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 24px; align-items: start }
 .vz-side { position: sticky; top: calc(var(--header) + 12px); max-height: calc(100dvh - var(--header) - 32px); display: flex; flex-direction: column; gap: 10px; padding: 12px }
 .vz-list { overflow: auto; display: grid; gap: 12px }
