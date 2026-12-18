@@ -4,6 +4,8 @@ export type Format = (typeof FORMATS)[number]
 export const ROADMAP_KINDS = ['Track', 'Company', 'Language'] as const
 export type RoadmapKind = (typeof ROADMAP_KINDS)[number]
 
+export type Video = { url: string; title: string; channel: string }
+
 export type Question = {
   id: string
   title: string
@@ -13,6 +15,7 @@ export type Question = {
   prompt: string
   check: string
   url?: string
+  video?: Video
 }
 
 export type QuestionMeta = Omit<Question, 'check' | 'prompt'> & { prompt: string; roadmaps: string[]; samples: string[]; languages: string[]; visualizer?: string }

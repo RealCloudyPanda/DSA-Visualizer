@@ -4,7 +4,12 @@ const search = (q: string) => `https://www.youtube.com/results?search_query=${en
 
 export type VideoLink = { href: string; label: string }
 
-export function videoFor(q: Pick<Question, 'title' | 'format' | 'topic'>): VideoLink {
+export function videoFor(q: Pick<Question, 'title' | 'format' | 'topic' | 'video'>): VideoLink {
+  if (q.video) return { href: q.video.url, label: `Watch walkthrough: ${q.video.title} · ${q.video.channel}` }
+  return searchFor(q)
+}
+
+function searchFor(q: Pick<Question, 'title' | 'format' | 'topic'>) {
   if (q.format === 'LeetCode') return { href: search(`neetcode ${q.title}`), label: 'NeetCode walkthrough search' }
   const clean = q.title.replace(/·/g, ' ')
   if (q.format === 'System design') return { href: search(`${clean} system design interview`), label: 'System design walkthrough search' }
