@@ -3,7 +3,8 @@
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { plansStore, savePlan, deletePlan } from '@/lib/store/plans'
+import { plansStore, savePlan, deletePlan, syncStore } from '@/lib/store/plans'
+import { useTRPCClient } from '@/lib/trpc/client'
 import { addItems, addSection, allItems, archive, describe, duplicate, fromExport, rename, restore } from '@/lib/plans/ops'
 import { LIMITS, parseImport, toExport, type Plan } from '@/lib/plans/schema'
 import type { QLite, QLookup } from '@/lib/catalog/lite'
@@ -18,6 +19,7 @@ export function PlanEditor({ id, lookup }: { id: string; lookup: QLookup }) {
   const plans = plansStore.use()
   const plan = plans[id]
   const router = useRouter()
+  const client = useTRPCClient()
   const { apply, undo, redo, canUndo, canRedo } = useHistory(plan)
   const [live, setLive] = useState('')
   const [confirmDelete, setConfirmDelete] = useState(false)
@@ -105,7 +107,7 @@ export function PlanEditor({ id, lookup }: { id: string; lookup: QLookup }) {
         <div className="notice danger" role="alertdialog" aria-labelledby="del-title">
           <p id="del-title"><strong>Delete “{plan.title}”?</strong> This removes it from this device and the server copy if sync is on. Progress on questions is kept.</p>
           <div className="row">
-            <button type="button" className="btn sm danger" autoFocus onClick={() => { deletePlan(plan.id); router.push('/') }}>Delete roadmap</button>
+            <button type="button" className="btn sm danger" autoFocus onClick={async () => { const s = syncStore.get()[plan.id]; if (s?.serverRevision != null) { try { await client.plan.delete.mutate({ id: plan.id, confirm: true }) } catch { setImportMsg('The server copy could not be deleted. Try again when online.'); return } } deletePlan(plan.id); router.push('/') }}>Delete roadmap</button>
             <button type="button" className="btn sm ghost" onClick={() => setConfirmDelete(false)}>Cancel</button>
           </div>
         </div>
