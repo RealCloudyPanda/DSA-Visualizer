@@ -36,3 +36,9 @@ p.meta, .empty .meta { text-transform: none; letter-spacing: 0; font-family: var
 .clock.warn { color: var(--warn) }
 .clock.done { color: var(--muted); font-size: 16px }
 .mock-q .prompt { white-space: pre-wrap; color: var(--muted); line-height: 1.6 }
+.switch { display: flex; gap: 10px; align-items: center; cursor: pointer }
+.switch input { width: 18px; height: 18px; accent-color: var(--cyan) }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0 }
+.kv dt { color: var(--faint) }
+.kv dd { margin: 0 }
+[data-motion='reduce'] *, [data-motion='reduce'] *::before, [data-motion='reduce'] *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important }
