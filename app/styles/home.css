@@ -15,8 +15,13 @@
 .next-up { display: grid; gap: 4px; padding: 12px 14px; border-radius: 12px; background: #0c0e19b3; border: 1px solid #ffffff14; backdrop-filter: blur(6px) }
 .next-up strong { font-size: 15px }
 .hero-actions { display: flex; gap: 10px; flex-wrap: wrap }
-.choices { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 12px }
-.choice { display: grid; gap: 8px; align-content: start; min-height: 128px }
+.choices { margin-top: 20px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px }
+.choices > div { display: grid }
+.choice { display: grid; gap: 8px; grid-template-rows: auto auto 1fr auto; min-height: 148px }
+.choice .row { flex-wrap: nowrap; gap: 10px }
+.choice .row .meta { white-space: nowrap }
+@media (max-width: 960px) { .choices { grid-template-columns: repeat(2, 1fr) } }
+@media (max-width: 560px) { .choices { grid-template-columns: 1fr } }
 .choice h3 { font-size: 17px }
 .choice .meta { font-size: 11px }
 .road-row { display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; align-items: center; padding: 14px 16px; border-radius: 12px; color: inherit; text-decoration: none; border: 1px solid transparent; transition: background .2s, border-color .2s }
