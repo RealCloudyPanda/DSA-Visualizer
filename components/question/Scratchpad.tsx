@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { LANGS } from '@/lib/practice/worksheets'
 import { patchField, patchWorkspace, workspaceStore, wsOf } from '@/lib/store/workspace'
 import { useCopy } from './useCopy'
@@ -9,14 +9,14 @@ export function Scratchpad({ id, defaultLang }: { id: string; defaultLang?: stri
   const ws = wsOf(workspaceStore.use(), id)
   const [code, setCode] = useState(ws.code)
   const [saved, setSaved] = useState<'restored' | 'saved' | 'pending' | 'empty'>(ws.code ? 'restored' : 'empty')
-  const hydrated = useRef(false)
+  const edit = (next: string) => { setCode(next); setSaved('pending') }
+  const [hydrated, setHydrated] = useState(ws.updatedAt > 0)
   const { copy, label } = useCopy()
   const lang = ws.fields?.lang ?? defaultLang ?? 'Python'
 
-  useEffect(() => { if (!hydrated.current && ws.updatedAt) { hydrated.current = true; setCode(ws.code); setSaved(ws.code ? 'restored' : 'empty') } }, [ws.updatedAt, ws.code])
+  if (!hydrated && ws.updatedAt) { setHydrated(true); setCode(ws.code); setSaved(ws.code ? 'restored' : 'empty') }
   useEffect(() => {
     if (code === ws.code) return
-    setSaved('pending')
     const t = setTimeout(() => { patchWorkspace(id, { code }); setSaved('saved') }, 400)
     return () => clearTimeout(t)
   }, [code, id, ws.code])
@@ -28,7 +28,7 @@ export function Scratchpad({ id, defaultLang }: { id: string; defaultLang?: stri
     const el = e.currentTarget
     const { selectionStart: s, selectionEnd: end } = el
     const next = `${code.slice(0, s)}    ${code.slice(end)}`
-    setCode(next)
+    edit(next)
     requestAnimationFrame(() => { el.selectionStart = el.selectionEnd = s + 4 })
   }
 
@@ -47,7 +47,7 @@ export function Scratchpad({ id, defaultLang }: { id: string; defaultLang?: stri
         </span>
       </div>
       <label className="sr-only" htmlFor={`code-${id}`}>Code scratchpad</label>
-      <textarea id={`code-${id}`} className="textarea code" spellCheck={false} autoCapitalize="off" autoCorrect="off" value={code} onChange={e => setCode(e.target.value)} onKeyDown={onKey}
+      <textarea id={`code-${id}`} className="textarea code" spellCheck={false} autoCapitalize="off" autoCorrect="off" value={code} onChange={e => edit(e.target.value)} onKeyDown={onKey}
         onKeyUp={e => { if (e.key === 'Escape') e.currentTarget.dataset.escape = '1' }} onBlur={e => { e.currentTarget.dataset.escape = '0' }}
         placeholder={'Write your solution here.\nTab indents. Press Escape, then Tab, to leave the editor.'} />
     </div>
