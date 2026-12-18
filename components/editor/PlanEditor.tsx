@@ -104,7 +104,7 @@ export function PlanEditor({ id, lookup }: { id: string; lookup: QLookup }) {
       {importMsg && <p className="notice" role="alert">{importMsg}</p>}
       {unknown.length > 0 && <p className="notice">{unknown.length} saved {unknown.length === 1 ? 'entry is' : 'entries are'} no longer in the catalog. They stay in the roadmap until you remove them.</p>}
       {confirmDelete && (
-        <div className="notice danger" role="alertdialog" aria-labelledby="del-title">
+        <div className="notice bad" role="alertdialog" aria-labelledby="del-title">
           <p id="del-title"><strong>Delete “{plan.title}”?</strong> This removes it from this device and the server copy if sync is on. Progress on questions is kept.</p>
           <div className="row">
             <button type="button" className="btn sm danger" autoFocus onClick={async () => { const s = syncStore.get()[plan.id]; if (s?.serverRevision != null) { try { await client.plan.delete.mutate({ id: plan.id, confirm: true }) } catch { setImportMsg('The server copy could not be deleted. Try again when online.'); return } } deletePlan(plan.id); router.push('/') }}>Delete roadmap</button>
