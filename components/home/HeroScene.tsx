@@ -1,7 +1,8 @@
 'use client'
 
 import Image from 'next/image'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef } from 'react'
+import { useReduced } from '@/components/hooks/useReduced'
 import gsap from 'gsap'
 
 const STEAM = [
@@ -12,15 +13,7 @@ const STEAM = [
 
 export function HeroScene({ variant }: { variant: 'wide' | 'narrow' }) {
   const root = useRef<HTMLDivElement>(null)
-  const [motionOk, setMotionOk] = useState(false)
-
-  useEffect(() => {
-    const media = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const sync = () => setMotionOk(!media.matches)
-    sync()
-    media.addEventListener('change', sync)
-    return () => media.removeEventListener('change', sync)
-  }, [])
+  const motionOk = !useReduced()
 
   useEffect(() => {
     const el = root.current
