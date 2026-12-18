@@ -5,7 +5,8 @@ import { planSchema, type Plan } from '@/lib/plans/schema'
 const validPlans = (v: unknown): v is Record<string, Plan> => isRecord(v) && Object.values(v).every(p => planSchema.safeParse(p).success)
 export const plansStore = createStore<Record<string, Plan>>('plans', {}, validPlans)
 
-export type SyncState = { state: 'local' | 'pending' | 'saved' | 'error' | 'conflict'; serverRevision: number | null; mutationId: string | null; message?: string; attempts?: number }
+export type SyncState = { state: 'local' | 'pending' | 'saved' | 'error' | 'conflict'; serverRevision: number | null; mutationId: string | null; message?: string; attempts?: number; syncedAt?: number }
+export const setSync = (id: string, patch: Partial<SyncState>) => syncStore.set(m => ({ ...m, [id]: { state: 'local', serverRevision: null, mutationId: null, ...m[id], ...patch } }))
 const validSync = (v: unknown): v is Record<string, SyncState> => isRecord(v)
 export const syncStore = createStore<Record<string, SyncState>>('sync', {}, validSync)
 
