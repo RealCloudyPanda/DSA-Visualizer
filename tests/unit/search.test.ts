@@ -41,6 +41,6 @@ describe('search', () => {
   it('groups by format in canonical order', () => {
     const g = groupByFormat(idx)
     expect(g[0]![0]).toBe('LeetCode')
-    expect(g.reduce((t, [, a]) => t + a.length, 0)).toBe(208)
+    expect(g.reduce((t, [, a]) => t + a.length, 0)).toBe(268)
   })
 })

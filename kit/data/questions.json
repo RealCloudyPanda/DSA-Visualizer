@@ -7,7 +7,12 @@
     "minutes": 20,
     "url": "https://leetcode.com/problems/two-sum/",
     "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
-    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=KLlXCFG5TnA",
+      "title": "Two Sum",
+      "channel": "NeetCode"
+    }
   },
   {
     "id": "valid-anagram",
@@ -17,7 +22,12 @@
     "minutes": 25,
     "url": "https://leetcode.com/problems/valid-anagram/",
     "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
-    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=9UtInBqnCgA",
+      "title": "Valid Anagram",
+      "channel": "NeetCode"
+    }
   },
   {
     "id": "group-anagrams",
@@ -27,7 +37,12 @@
     "minutes": 30,
     "url": "https://leetcode.com/problems/group-anagrams/",
     "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
-    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=vzdNOK2oB2E",
+      "title": "Group Anagrams",
+      "channel": "NeetCode"
+    }
   },
   {
     "id": "longest-consecutive-sequence",
@@ -37,7 +52,12 @@
     "minutes": 35,
     "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
     "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
-    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=P6RZZMu_maU",
+      "title": "Longest Consecutive Sequence",
+      "channel": "NeetCode"
+    }
   },
   {
     "id": "top-k-frequent-elements",
@@ -157,7 +177,12 @@
     "minutes": 20,
     "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
     "prompt": "Solve on LeetCode. Explain exactly when the left edge moves.",
-    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=1pkOgXD63yU",
+      "title": "Best Time To Buy And Sell Stock",
+      "channel": "NeetCode"
+    }
   },
   {
     "id": "longest-substring-without-repeating-characters",
@@ -327,7 +352,12 @@
     "minutes": 30,
     "url": "https://leetcode.com/problems/linked-list-cycle/",
     "prompt": "Solve on LeetCode. Trace head and tail changes on a singleton.",
-    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=gBTe7lFR3vc",
+      "title": "Linked List Cycle",
+      "channel": "NeetCode"
+    }
   },
   {
     "id": "add-two-numbers",
@@ -1970,5 +2000,630 @@
     "minutes": 15,
     "prompt": "A burst causes a sequence gap in quotes. Which operations pause until state is consistent?",
     "check": "Name the invariant, walk through one failure trace and propose a measurable test. Invalidate affected symbols, buffer deltas and resume after a sequenced snapshot."
+  },
+  {
+    "id": "contains-duplicate",
+    "title": "Contains Duplicate",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/contains-duplicate/",
+    "prompt": "Solve on LeetCode. When can a repeated value end the scan?",
+    "check": "Trace a small example that answers this question: When can a repeated value end the scan? Compare the time and space costs against a baseline.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=3OamzN90kPg",
+      "title": "Contains Duplicate",
+      "channel": "NeetCode"
+    }
+  },
+  {
+    "id": "word-pattern",
+    "title": "Word Pattern",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/word-pattern/",
+    "prompt": "Solve on LeetCode. Can two symbols share a word?",
+    "check": "Trace a small example that answers this question: Can two symbols share a word? Compare the time and space costs against a baseline.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=W_akoecmCbM",
+      "title": "Word Pattern",
+      "channel": "NeetCode"
+    }
+  },
+  {
+    "id": "isomorphic-strings",
+    "title": "Isomorphic Strings",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/isomorphic-strings/",
+    "prompt": "Solve on LeetCode. Test a many-to-one mapping.",
+    "check": "Trace a small example that answers this question: Test a many-to-one mapping. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "find-pivot-index",
+    "title": "Find Pivot Index",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/find-pivot-index/",
+    "prompt": "Solve on LeetCode. Derive the right sum without another array.",
+    "check": "Trace a small example that answers this question: Derive the right sum without another array. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "subarray-sums-divisible-by-k",
+    "title": "Subarray Sums Divisible By K",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/subarray-sums-divisible-by-k/",
+    "prompt": "Solve on LeetCode. How should negative remainders be normalized?",
+    "check": "Trace a small example that answers this question: How should negative remainders be normalized? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "continuous-subarray-sum",
+    "title": "Continuous Subarray Sum",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/continuous-subarray-sum/",
+    "prompt": "Solve on LeetCode. Test a matching remainder only one position away.",
+    "check": "Trace a small example that answers this question: Test a matching remainder only one position away. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "container-with-most-water",
+    "title": "Container With Most Water",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/container-with-most-water/",
+    "prompt": "Solve on LeetCode. Prove why the shorter wall can move.",
+    "check": "Trace a small example that answers this question: Prove why the shorter wall can move. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "two-sum-ii-input-array-is-sorted",
+    "title": "Two Sum II Input Array Is Sorted",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+    "prompt": "Solve on LeetCode. Which sum comparison rules out a whole row?",
+    "check": "Trace a small example that answers this question: Which sum comparison rules out a whole row? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "sort-colors",
+    "title": "Sort Colors",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/sort-colors/",
+    "prompt": "Solve on LeetCode. What remains unchecked after swapping with the right edge?",
+    "check": "Trace a small example that answers this question: What remains unchecked after swapping with the right edge? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "longest-repeating-character-replacement",
+    "title": "Longest Repeating Character Replacement",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+    "prompt": "Solve on LeetCode. Explain the maximum-frequency bound.",
+    "check": "Trace a small example that answers this question: Explain the maximum-frequency bound. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "permutation-in-string",
+    "title": "Permutation In String",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/permutation-in-string/",
+    "prompt": "Solve on LeetCode. How does an outgoing character affect the deficit?",
+    "check": "Trace a small example that answers this question: How does an outgoing character affect the deficit? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "minimum-size-subarray-sum",
+    "title": "Minimum Size Subarray Sum",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+    "prompt": "Solve on LeetCode. Why does shrinking require positive numbers?",
+    "check": "Trace a small example that answers this question: Why does shrinking require positive numbers? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "evaluate-reverse-polish-notation",
+    "title": "Evaluate Reverse Polish Notation",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+    "prompt": "Solve on LeetCode. Trace division with negative operands.",
+    "check": "Trace a small example that answers this question: Trace division with negative operands. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "car-fleet",
+    "title": "Car Fleet",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/car-fleet/",
+    "prompt": "Solve on LeetCode. What happens when two cars meet at the destination?",
+    "check": "Trace a small example that answers this question: What happens when two cars meet at the destination? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "asteroid-collision",
+    "title": "Asteroid Collision",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/asteroid-collision/",
+    "prompt": "Solve on LeetCode. Which signs can collide across the stack boundary?",
+    "check": "Trace a small example that answers this question: Which signs can collide across the stack boundary? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "find-minimum-in-rotated-sorted-array",
+    "title": "Find Minimum In Rotated Sorted Array",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+    "prompt": "Solve on LeetCode. Which half retains the pivot on each comparison?",
+    "check": "Trace a small example that answers this question: Which half retains the pivot on each comparison? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "median-of-two-sorted-arrays",
+    "title": "Median Of Two Sorted Arrays",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/median-of-two-sorted-arrays/",
+    "prompt": "Solve on LeetCode. Write the two inequalities for a valid partition.",
+    "check": "Trace a small example that answers this question: Write the two inequalities for a valid partition. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "search-a-2d-matrix",
+    "title": "Search A 2D Matrix",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/search-a-2d-matrix/",
+    "prompt": "Solve on LeetCode. Map a flat index to a row and column.",
+    "check": "Trace a small example that answers this question: Map a flat index to a row and column. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "remove-nth-node-from-end-of-list",
+    "title": "Remove Nth Node From End Of List",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+    "prompt": "Solve on LeetCode. Trace removal of the first node.",
+    "check": "Trace a small example that answers this question: Trace removal of the first node. Compare the time and space costs against a baseline.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=XVuQxVej6y8",
+      "title": "Remove Nth Node From End Of List",
+      "channel": "NeetCode"
+    }
+  },
+  {
+    "id": "reorder-list",
+    "title": "Reorder List",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/reorder-list/",
+    "prompt": "Solve on LeetCode. Where must you break the list to prevent a cycle?",
+    "check": "Trace a small example that answers this question: Where must you break the list to prevent a cycle? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "copy-list-with-random-pointer",
+    "title": "Copy List With Random Pointer",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/copy-list-with-random-pointer/",
+    "prompt": "Solve on LeetCode. How do forward random references resolve?",
+    "check": "Trace a small example that answers this question: How do forward random references resolve? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "interval-list-intersections",
+    "title": "Interval List Intersections",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/interval-list-intersections/",
+    "prompt": "Solve on LeetCode. Which endpoint determines the next interval?",
+    "check": "Trace a small example that answers this question: Which endpoint determines the next interval? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "merge-sorted-array",
+    "title": "Merge Sorted Array",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/merge-sorted-array/",
+    "prompt": "Solve on LeetCode. Why is writing from the back safe?",
+    "check": "Trace a small example that answers this question: Why is writing from the back safe? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "minimum-interval-to-include-each-query",
+    "title": "Minimum Interval To Include Each Query",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/minimum-interval-to-include-each-query/",
+    "prompt": "Solve on LeetCode. Which expired intervals can remain buried in the heap?",
+    "check": "Trace a small example that answers this question: Which expired intervals can remain buried in the heap? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "invert-binary-tree",
+    "title": "Invert Binary Tree",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/invert-binary-tree/",
+    "prompt": "Solve on LeetCode. Trace a node with only a left child.",
+    "check": "Trace a small example that answers this question: Trace a node with only a left child. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "same-tree",
+    "title": "Same Tree",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/same-tree/",
+    "prompt": "Solve on LeetCode. Why is matching traversal order insufficient?",
+    "check": "Trace a small example that answers this question: Why is matching traversal order insufficient? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "lowest-common-ancestor-of-a-binary-search-tree",
+    "title": "Lowest Common Ancestor Of A Binary Search Tree",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/",
+    "prompt": "Solve on LeetCode. What if the ancestor is one of the inputs?",
+    "check": "Trace a small example that answers this question: What if the ancestor is one of the inputs? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "k-closest-points-to-origin",
+    "title": "K Closest Points To Origin",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/k-closest-points-to-origin/",
+    "prompt": "Solve on LeetCode. How can you compare distances without square roots?",
+    "check": "Trace a small example that answers this question: How can you compare distances without square roots? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "kth-largest-element-in-a-stream",
+    "title": "Kth Largest Element In A Stream",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/kth-largest-element-in-a-stream/",
+    "prompt": "Solve on LeetCode. What does the heap root represent before k arrivals?",
+    "check": "Trace a small example that answers this question: What does the heap root represent before k arrivals? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "find-k-pairs-with-smallest-sums",
+    "title": "Find K Pairs With Smallest Sums",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/find-k-pairs-with-smallest-sums/",
+    "prompt": "Solve on LeetCode. How do you avoid inserting a pair twice?",
+    "check": "Trace a small example that answers this question: How do you avoid inserting a pair twice? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "pacific-atlantic-water-flow",
+    "title": "Pacific Atlantic Water Flow",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/pacific-atlantic-water-flow/",
+    "prompt": "Solve on LeetCode. Reverse the direction of flow from each ocean.",
+    "check": "Trace a small example that answers this question: Reverse the direction of flow from each ocean. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "surrounded-regions",
+    "title": "Surrounded Regions",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/surrounded-regions/",
+    "prompt": "Solve on LeetCode. Which cells are safe to mark before the first traversal?",
+    "check": "Trace a small example that answers this question: Which cells are safe to mark before the first traversal? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "max-area-of-island",
+    "title": "Max Area Of Island",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/max-area-of-island/",
+    "prompt": "Solve on LeetCode. When is a cell counted and marked?",
+    "check": "Trace a small example that answers this question: When is a cell counted and marked? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "word-ladder",
+    "title": "Word Ladder",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/word-ladder/",
+    "prompt": "Solve on LeetCode. Why does the first encounter give the shortest chain?",
+    "check": "Trace a small example that answers this question: Why does the first encounter give the shortest chain? Compare the time and space costs against a baseline.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=h9iTnkgv05E",
+      "title": "Word Ladder",
+      "channel": "NeetCode"
+    }
+  },
+  {
+    "id": "keys-and-rooms",
+    "title": "Keys And Rooms",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/keys-and-rooms/",
+    "prompt": "Solve on LeetCode. How do repeated keys affect the queue?",
+    "check": "Trace a small example that answers this question: How do repeated keys affect the queue? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "minimum-height-trees",
+    "title": "Minimum Height Trees",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/minimum-height-trees/",
+    "prompt": "Solve on LeetCode. What survives repeated leaf removal?",
+    "check": "Trace a small example that answers this question: What survives repeated leaf removal? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "accounts-merge",
+    "title": "Accounts Merge",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/accounts-merge/",
+    "prompt": "Solve on LeetCode. Why is a shared name insufficient evidence?",
+    "check": "Trace a small example that answers this question: Why is a shared name insufficient evidence? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "swim-in-rising-water",
+    "title": "Swim In Rising Water",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/swim-in-rising-water/",
+    "prompt": "Solve on LeetCode. What replaces addition when extending a path?",
+    "check": "Trace a small example that answers this question: What replaces addition when extending a path? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "reconstruct-itinerary",
+    "title": "Reconstruct Itinerary",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/reconstruct-itinerary/",
+    "prompt": "Solve on LeetCode. When should a visited airport enter the final result?",
+    "check": "Trace a small example that answers this question: When should a visited airport enter the final result? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "combination-sum-ii",
+    "title": "Combination Sum II",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/combination-sum-ii/",
+    "prompt": "Solve on LeetCode. At which recursion depth should equal choices be skipped?",
+    "check": "Trace a small example that answers this question: At which recursion depth should equal choices be skipped? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "subsets-ii",
+    "title": "Subsets II",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/subsets-ii/",
+    "prompt": "Solve on LeetCode. Distinguish repeated choices from duplicate outputs.",
+    "check": "Trace a small example that answers this question: Distinguish repeated choices from duplicate outputs. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "palindrome-partitioning",
+    "title": "Palindrome Partitioning",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/palindrome-partitioning/",
+    "prompt": "Solve on LeetCode. Which substring results can be reused?",
+    "check": "Trace a small example that answers this question: Which substring results can be reused? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "replace-words",
+    "title": "Replace Words",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/replace-words/",
+    "prompt": "Solve on LeetCode. Why stop at the first terminal node?",
+    "check": "Trace a small example that answers this question: Why stop at the first terminal node? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "longest-palindromic-substring",
+    "title": "Longest Palindromic Substring",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/longest-palindromic-substring/",
+    "prompt": "Solve on LeetCode. Cover both even and odd centers.",
+    "check": "Trace a small example that answers this question: Cover both even and odd centers. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "encode-and-decode-tinyurl",
+    "title": "Encode And Decode Tinyurl",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/encode-and-decode-tinyurl/",
+    "prompt": "Solve on LeetCode. How would you handle a key collision?",
+    "check": "Trace a small example that answers this question: How would you handle a key collision? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "jump-game-ii",
+    "title": "Jump Game II",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/jump-game-ii/",
+    "prompt": "Solve on LeetCode. When does a new frontier cost another jump?",
+    "check": "Trace a small example that answers this question: When does a new frontier cost another jump? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "hand-of-straights",
+    "title": "Hand Of Straights",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/hand-of-straights/",
+    "prompt": "Solve on LeetCode. Why start with the smallest unused value?",
+    "check": "Trace a small example that answers this question: Why start with the smallest unused value? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "merge-triplets-to-form-target-triplet",
+    "title": "Merge Triplets To Form Target Triplet",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/merge-triplets-to-form-target-triplet/",
+    "prompt": "Solve on LeetCode. Which triples can never contribute?",
+    "check": "Trace a small example that answers this question: Which triples can never contribute? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "house-robber-ii",
+    "title": "House Robber II",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/house-robber-ii/",
+    "prompt": "Solve on LeetCode. Split the ring into two valid lines.",
+    "check": "Trace a small example that answers this question: Split the ring into two valid lines. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "decode-ways",
+    "title": "Decode Ways",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/decode-ways/",
+    "prompt": "Solve on LeetCode. Check a leading zero and an internal zero.",
+    "check": "Trace a small example that answers this question: Check a leading zero and an internal zero. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "maximum-product-subarray",
+    "title": "Maximum Product Subarray",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/maximum-product-subarray/",
+    "prompt": "Solve on LeetCode. When does the smallest product become useful?",
+    "check": "Trace a small example that answers this question: When does the smallest product become useful? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "interleaving-string",
+    "title": "Interleaving String",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/interleaving-string/",
+    "prompt": "Solve on LeetCode. Why is the third index redundant?",
+    "check": "Trace a small example that answers this question: Why is the third index redundant? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "target-sum",
+    "title": "Target Sum",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/target-sum/",
+    "prompt": "Solve on LeetCode. Check how a zero changes the number of assignments.",
+    "check": "Trace a small example that answers this question: Check how a zero changes the number of assignments. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "coin-change-ii",
+    "title": "Coin Change II",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/coin-change-ii/",
+    "prompt": "Solve on LeetCode. Which loop order avoids counting permutations?",
+    "check": "Trace a small example that answers this question: Which loop order avoids counting permutations? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "reverse-bits",
+    "title": "Reverse Bits",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/reverse-bits/",
+    "prompt": "Solve on LeetCode. How many shifts are required for leading zeros?",
+    "check": "Trace a small example that answers this question: How many shifts are required for leading zeros? Compare the time and space costs against a baseline.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=UcoN6UjAI64",
+      "title": "Reverse Bits",
+      "channel": "NeetCode"
+    }
+  },
+  {
+    "id": "number-of-1-bits",
+    "title": "Number Of 1 Bits",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/number-of-1-bits/",
+    "prompt": "Solve on LeetCode. Show how subtraction clears one set bit.",
+    "check": "Trace a small example that answers this question: Show how subtraction clears one set bit. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "sum-of-two-integers",
+    "title": "Sum Of Two Integers",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/sum-of-two-integers/",
+    "prompt": "Solve on LeetCode. How does the carry move to the next position?",
+    "check": "Trace a small example that answers this question: How does the carry move to the next position? Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "design-twitter",
+    "title": "Design Twitter",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/design-twitter/",
+    "prompt": "Solve on LeetCode. Merge recent posts without sorting all history.",
+    "check": "Trace a small example that answers this question: Merge recent posts without sorting all history. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "rotate-image",
+    "title": "Rotate Image",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/rotate-image/",
+    "prompt": "Solve on LeetCode. Track a corner through transpose and reflection.",
+    "check": "Trace a small example that answers this question: Track a corner through transpose and reflection. Compare the time and space costs against a baseline."
+  },
+  {
+    "id": "spiral-matrix",
+    "title": "Spiral Matrix",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/spiral-matrix/",
+    "prompt": "Solve on LeetCode. What breaks when a single column remains?",
+    "check": "Trace a small example that answers this question: What breaks when a single column remains? Compare the time and space costs against a baseline."
   }
 ]

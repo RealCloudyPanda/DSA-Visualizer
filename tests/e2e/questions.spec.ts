@@ -35,3 +35,13 @@ test('code drafts restore after reload', async ({ page }) => {
   await page.reload()
   await expect(page.locator('textarea.code').first()).toHaveValue(/def two_sum/)
 })
+
+test('reader links a curated walkthrough or falls back to search', async ({ page }) => {
+  await page.goto('/questions/two-sum')
+  const curated = page.getByRole('link', { name: /^Watch walkthrough: .+ · NeetCode/ })
+  await expect(curated).toHaveAttribute('href', /^https:\/\/www\.youtube\.com\/watch\?v=/)
+  await expect(curated).toHaveAttribute('target', '_blank')
+  await expect(curated).toHaveAttribute('rel', 'noopener noreferrer')
+  await page.goto('/questions/feed')
+  await expect(page.getByRole('link', { name: /search/ }).first()).toHaveAttribute('href', /results\?search_query=/)
+})

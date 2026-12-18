@@ -5,11 +5,11 @@ import { VISUALIZER_FOR } from '@/lib/catalog/visualizers'
 import { readdirSync } from 'node:fs'
 
 describe('catalog', () => {
-  it('seeds 208 questions and 37 roadmaps with unique IDs', () => {
+  it('seeds 268 questions and 38 roadmaps with unique IDs', () => {
     const qs = catalog.questions()
-    expect(qs).toHaveLength(208)
-    expect(new Set(qs.map(q => q.id)).size).toBe(208)
-    expect(catalog.roadmaps()).toHaveLength(37)
+    expect(qs).toHaveLength(268)
+    expect(new Set(qs.map(q => q.id)).size).toBe(268)
+    expect(catalog.roadmaps()).toHaveLength(38)
   })
 
   it('keeps checks out of list payloads', () => {

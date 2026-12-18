@@ -1,5 +1,273 @@
 [
   {
+    "id": "coding-2027",
+    "title": "2027 coding track",
+    "kind": "Track",
+    "note": "160 coding problems for the 2027 recruiting cycle. Start with fast screens, then work through data structures, graphs and optimization. Independent study plan.",
+    "stages": [
+      {
+        "title": "Hashing",
+        "items": [
+          "two-sum",
+          "valid-anagram",
+          "contains-duplicate",
+          "word-pattern",
+          "isomorphic-strings",
+          "group-anagrams",
+          "longest-consecutive-sequence",
+          "top-k-frequent-elements"
+        ]
+      },
+      {
+        "title": "Two pointers",
+        "items": [
+          "valid-palindrome",
+          "move-zeroes",
+          "container-with-most-water",
+          "two-sum-ii-input-array-is-sorted",
+          "sort-colors",
+          "valid-palindrome-ii",
+          "3sum",
+          "trapping-rain-water"
+        ]
+      },
+      {
+        "title": "Windows",
+        "items": [
+          "best-time-to-buy-and-sell-stock",
+          "longest-substring-without-repeating-characters",
+          "longest-repeating-character-replacement",
+          "permutation-in-string",
+          "minimum-size-subarray-sum",
+          "find-all-anagrams-in-a-string",
+          "minimum-window-substring",
+          "sliding-window-maximum"
+        ]
+      },
+      {
+        "title": "Prefix sums",
+        "items": [
+          "range-sum-query-immutable",
+          "product-of-array-except-self",
+          "find-pivot-index",
+          "subarray-sums-divisible-by-k",
+          "continuous-subarray-sum",
+          "subarray-sum-equals-k",
+          "contiguous-array",
+          "corporate-flight-bookings"
+        ]
+      },
+      {
+        "title": "Stacks",
+        "items": [
+          "valid-parentheses",
+          "min-stack",
+          "evaluate-reverse-polish-notation",
+          "car-fleet",
+          "asteroid-collision",
+          "minimum-remove-to-make-valid-parentheses",
+          "daily-temperatures",
+          "largest-rectangle-in-histogram"
+        ]
+      },
+      {
+        "title": "Binary search",
+        "items": [
+          "binary-search",
+          "search-insert-position",
+          "find-minimum-in-rotated-sorted-array",
+          "median-of-two-sorted-arrays",
+          "search-a-2d-matrix",
+          "search-in-rotated-sorted-array",
+          "koko-eating-bananas",
+          "time-based-key-value-store"
+        ]
+      },
+      {
+        "title": "Intervals",
+        "items": [
+          "merge-intervals",
+          "insert-interval",
+          "interval-list-intersections",
+          "merge-sorted-array",
+          "minimum-interval-to-include-each-query",
+          "non-overlapping-intervals",
+          "my-calendar-i",
+          "minimum-number-of-arrows-to-burst-balloons"
+        ]
+      },
+      {
+        "title": "Linked structures",
+        "items": [
+          "reverse-linked-list",
+          "merge-two-sorted-lists",
+          "remove-nth-node-from-end-of-list",
+          "reorder-list",
+          "copy-list-with-random-pointer",
+          "linked-list-cycle",
+          "add-two-numbers",
+          "lru-cache"
+        ]
+      },
+      {
+        "title": "Trees",
+        "items": [
+          "maximum-depth-of-binary-tree",
+          "diameter-of-binary-tree",
+          "invert-binary-tree",
+          "same-tree",
+          "lowest-common-ancestor-of-a-binary-search-tree",
+          "binary-tree-level-order-traversal",
+          "validate-binary-search-tree",
+          "binary-tree-maximum-path-sum"
+        ]
+      },
+      {
+        "title": "Heaps",
+        "items": [
+          "last-stone-weight",
+          "kth-largest-element-in-an-array",
+          "k-closest-points-to-origin",
+          "kth-largest-element-in-a-stream",
+          "find-k-pairs-with-smallest-sums",
+          "reorganize-string",
+          "merge-k-sorted-lists",
+          "find-median-from-data-stream"
+        ]
+      },
+      {
+        "title": "Grid traversal",
+        "items": [
+          "flood-fill",
+          "number-of-islands",
+          "pacific-atlantic-water-flow",
+          "surrounded-regions",
+          "max-area-of-island",
+          "rotting-oranges",
+          "01-matrix",
+          "shortest-path-in-binary-matrix"
+        ]
+      },
+      {
+        "title": "Graph dependencies",
+        "items": [
+          "clone-graph",
+          "course-schedule",
+          "word-ladder",
+          "keys-and-rooms",
+          "minimum-height-trees",
+          "course-schedule-ii",
+          "find-eventual-safe-states",
+          "parallel-courses-iii"
+        ]
+      },
+      {
+        "title": "Connectivity and cost",
+        "items": [
+          "number-of-provinces",
+          "redundant-connection",
+          "accounts-merge",
+          "swim-in-rising-water",
+          "reconstruct-itinerary",
+          "network-delay-time",
+          "cheapest-flights-within-k-stops",
+          "min-cost-to-connect-all-points"
+        ]
+      },
+      {
+        "title": "Backtracking",
+        "items": [
+          "subsets",
+          "permutations",
+          "combination-sum-ii",
+          "subsets-ii",
+          "palindrome-partitioning",
+          "combination-sum",
+          "word-search",
+          "n-queens"
+        ]
+      },
+      {
+        "title": "Tries and strings",
+        "items": [
+          "longest-common-prefix",
+          "implement-trie-prefix-tree",
+          "replace-words",
+          "longest-palindromic-substring",
+          "encode-and-decode-tinyurl",
+          "search-suggestions-system",
+          "design-add-and-search-words-data-structure",
+          "word-search-ii"
+        ]
+      },
+      {
+        "title": "Greedy",
+        "items": [
+          "maximum-subarray",
+          "jump-game",
+          "jump-game-ii",
+          "hand-of-straights",
+          "merge-triplets-to-form-target-triplet",
+          "gas-station",
+          "partition-labels",
+          "task-scheduler"
+        ]
+      },
+      {
+        "title": "Linear DP",
+        "items": [
+          "climbing-stairs",
+          "house-robber",
+          "house-robber-ii",
+          "decode-ways",
+          "maximum-product-subarray",
+          "coin-change",
+          "word-break",
+          "longest-increasing-subsequence"
+        ]
+      },
+      {
+        "title": "Multidimensional DP",
+        "items": [
+          "unique-paths",
+          "partition-equal-subset-sum",
+          "interleaving-string",
+          "target-sum",
+          "coin-change-ii",
+          "longest-common-subsequence",
+          "edit-distance",
+          "maximum-profit-in-job-scheduling"
+        ]
+      },
+      {
+        "title": "Bits and numeric reasoning",
+        "items": [
+          "single-number",
+          "counting-bits",
+          "reverse-bits",
+          "number-of-1-bits",
+          "sum-of-two-integers",
+          "missing-number",
+          "powx-n",
+          "random-pick-with-weight"
+        ]
+      },
+      {
+        "title": "Simulation and APIs",
+        "items": [
+          "walking-robot-simulation",
+          "minimum-penalty-for-a-shop",
+          "design-twitter",
+          "rotate-image",
+          "spiral-matrix",
+          "design-memory-allocator",
+          "number-of-orders-in-the-backlog",
+          "design-a-text-editor"
+        ]
+      }
+    ]
+  },
+  {
     "id": "pattern-100",
     "title": "Pattern 100",
     "kind": "Track",

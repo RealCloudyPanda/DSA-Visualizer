@@ -22,8 +22,17 @@ describe('catalog api', () => {
     expect(page.items).toHaveLength(40)
     expect(page.nextCursor).toBe(40)
     expect(page.items.some(q => 'check' in q)).toBe(false)
-    const last = await pub.catalog.list({ cursor: 200, limit: 40 })
-    expect(last.nextCursor).toBeNull()
+    const ids = page.items.map(q => q.id)
+    let cursor = page.nextCursor
+    while (cursor !== null) {
+      expect(cursor).toBe(ids.length)
+      const batch = await pub.catalog.list({ cursor, limit: 40 })
+      expect(batch.items.length).toBeGreaterThan(0)
+      ids.push(...batch.items.map(q => q.id))
+      cursor = batch.nextCursor
+    }
+    expect(ids).toHaveLength(268)
+    expect(new Set(ids).size).toBe(ids.length)
     expect('check' in (await pub.catalog.byId({ id: 'two-sum' }))).toBe(false)
     expect((await pub.catalog.byId({ id: 'two-sum', reveal: true }) as { check: string }).check).toBeTruthy()
     await expect(pub.catalog.list({ cursor: 0, limit: 500 })).rejects.toThrow()
