@@ -19,7 +19,9 @@
     "manifest": "tsx scripts/manifest.ts",
     "manifest:check": "tsx scripts/manifest.ts --check",
     "legacy:dev": "vite --config legacy/vite.config.ts",
-    "legacy:build": "vite build --config legacy/vite.config.ts"
+    "legacy:build": "vite build --config legacy/vite.config.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx scripts/migrate.ts"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.6.3",
