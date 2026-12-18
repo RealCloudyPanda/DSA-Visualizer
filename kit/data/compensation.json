@@ -1,0 +1,107 @@
+[
+  {
+    "company": "Google",
+    "level": "L3",
+    "usd": 209000,
+    "basis": "First-year TC average",
+    "source": "https://www.levels.fyi/companies/google/salaries/software-engineer/levels/l3?showRegionDropdown=true"
+  },
+  {
+    "company": "Meta",
+    "level": "E3",
+    "usd": 195000,
+    "basis": "Annual TC average",
+    "source": "https://www.levels.fyi/companies/meta/salaries/software-engineer?country=US"
+  },
+  {
+    "company": "Apple",
+    "level": "ICT2",
+    "usd": 185000,
+    "basis": "Annual TC average",
+    "source": "https://www.levels.fyi/companies/apple/salaries/software-engineer/levels/ict2/locations/united-states"
+  },
+  {
+    "company": "Bloomberg",
+    "level": "Software-Engineer",
+    "usd": 199000,
+    "basis": "Annual TC average",
+    "source": "https://www.levels.fyi/companies/bloomberg/salaries/software-engineer/levels/software-engineer/locations/united-states"
+  },
+  {
+    "company": "Airbnb",
+    "level": "G7",
+    "usd": 201000,
+    "basis": "Annual TC average",
+    "source": "https://www.levels.fyi/companies/airbnb/salaries/software-engineer/levels/g7"
+  },
+  {
+    "company": "DoorDash",
+    "level": "E3",
+    "usd": 194000,
+    "basis": "First-year TC average",
+    "source": "https://www.levels.fyi/companies/doordash/salaries/software-engineer/levels/e3/locations/united-states"
+  },
+  {
+    "company": "Roblox",
+    "level": "IC1",
+    "usd": 245000,
+    "basis": "First-year TC average",
+    "source": "https://www.levels.fyi/companies/roblox/salaries/software-engineer/levels/ic1/locations/united-states"
+  },
+  {
+    "company": "Stripe",
+    "level": "L1",
+    "usd": 221000,
+    "basis": "Annual TC average",
+    "source": "https://www.levels.fyi/companies/stripe/salaries/software-engineer/levels/l1"
+  },
+  {
+    "company": "Snowflake",
+    "level": "IC1",
+    "usd": 236000,
+    "basis": "Annual TC average",
+    "source": "https://www.levels.fyi/companies/snowflake/salaries/software-engineer/levels/ic1"
+  },
+  {
+    "company": "Nvidia",
+    "level": "IC2",
+    "usd": 219000,
+    "basis": "First-year TC average",
+    "source": "https://www.levels.fyi/companies/nvidia/salaries/software-engineer/levels/ic2"
+  },
+  {
+    "company": "Databricks",
+    "level": "Entry",
+    "usd": 246875,
+    "basis": "2025 entry-level report TC",
+    "source": "https://www.levels.fyi/2025/"
+  },
+  {
+    "company": "OpenAI",
+    "level": "Entry",
+    "usd": 245000,
+    "basis": "2025 entry-level report TC",
+    "source": "https://www.levels.fyi/2025/"
+  },
+  {
+    "company": "Jane Street",
+    "level": "Entry",
+    "usd": 350000,
+    "basis": "2025 entry-level report TC",
+    "source": "https://www.levels.fyi/2025/"
+  },
+  {
+    "company": "Two Sigma",
+    "level": "Entry",
+    "usd": 263000,
+    "basis": "2025 entry-level report TC",
+    "source": "https://www.levels.fyi/2025/"
+  },
+  {
+    "company": "Citadel",
+    "level": "Graduate",
+    "usd": 235000,
+    "basis": "US graduate base range minimum",
+    "source": "https://www.citadel.com/careers/details/software-engineer-university-graduate-us/?jr_id=6a8878be25fc4e7ae3db087d"
+  }
+]

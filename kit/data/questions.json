@@ -1,0 +1,1974 @@
+[
+  {
+    "id": "two-sum",
+    "title": "Two Sum",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/two-sum/",
+    "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "valid-anagram",
+    "title": "Valid Anagram",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/valid-anagram/",
+    "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "group-anagrams",
+    "title": "Group Anagrams",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/group-anagrams/",
+    "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "longest-consecutive-sequence",
+    "title": "Longest Consecutive Sequence",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/longest-consecutive-sequence/",
+    "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "top-k-frequent-elements",
+    "title": "Top K Frequent Elements",
+    "format": "LeetCode",
+    "topic": "Hashing",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/top-k-frequent-elements/",
+    "prompt": "Solve on LeetCode. State the key and why equal keys imply a match.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "range-sum-query-immutable",
+    "title": "Range Sum Query Immutable",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/range-sum-query-immutable/",
+    "prompt": "Solve on LeetCode. Draw the prefix before index zero and handle negatives.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "product-of-array-except-self",
+    "title": "Product Of Array Except Self",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/product-of-array-except-self/",
+    "prompt": "Solve on LeetCode. Draw the prefix before index zero and handle negatives.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "subarray-sum-equals-k",
+    "title": "Subarray Sum Equals K",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/subarray-sum-equals-k/",
+    "prompt": "Solve on LeetCode. Draw the prefix before index zero and handle negatives.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "contiguous-array",
+    "title": "Contiguous Array",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/contiguous-array/",
+    "prompt": "Solve on LeetCode. Draw the prefix before index zero and handle negatives.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "corporate-flight-bookings",
+    "title": "Corporate Flight Bookings",
+    "format": "LeetCode",
+    "topic": "Prefix sums",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/corporate-flight-bookings/",
+    "prompt": "Solve on LeetCode. Draw the prefix before index zero and handle negatives.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "valid-palindrome",
+    "title": "Valid Palindrome",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/valid-palindrome/",
+    "prompt": "Solve on LeetCode. Prove which endpoint can be discarded.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "move-zeroes",
+    "title": "Move Zeroes",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/move-zeroes/",
+    "prompt": "Solve on LeetCode. Prove which endpoint can be discarded.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "valid-palindrome-ii",
+    "title": "Valid Palindrome Ii",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/valid-palindrome-ii/",
+    "prompt": "Solve on LeetCode. Prove which endpoint can be discarded.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "3sum",
+    "title": "3Sum",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/3sum/",
+    "prompt": "Solve on LeetCode. Prove which endpoint can be discarded.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "trapping-rain-water",
+    "title": "Trapping Rain Water",
+    "format": "LeetCode",
+    "topic": "Two pointers",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/trapping-rain-water/",
+    "prompt": "Solve on LeetCode. Prove which endpoint can be discarded.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "best-time-to-buy-and-sell-stock",
+    "title": "Best Time To Buy And Sell Stock",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+    "prompt": "Solve on LeetCode. Explain exactly when the left edge moves.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "longest-substring-without-repeating-characters",
+    "title": "Longest Substring Without Repeating Characters",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+    "prompt": "Solve on LeetCode. Explain exactly when the left edge moves.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "find-all-anagrams-in-a-string",
+    "title": "Find All Anagrams In A String",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+    "prompt": "Solve on LeetCode. Explain exactly when the left edge moves.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "minimum-window-substring",
+    "title": "Minimum Window Substring",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/minimum-window-substring/",
+    "prompt": "Solve on LeetCode. Explain exactly when the left edge moves.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "sliding-window-maximum",
+    "title": "Sliding Window Maximum",
+    "format": "LeetCode",
+    "topic": "Windows",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/sliding-window-maximum/",
+    "prompt": "Solve on LeetCode. Explain exactly when the left edge moves.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "valid-parentheses",
+    "title": "Valid Parentheses",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/valid-parentheses/",
+    "prompt": "Solve on LeetCode. Name the unresolved entries and when they expire.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "min-stack",
+    "title": "Min Stack",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/min-stack/",
+    "prompt": "Solve on LeetCode. Name the unresolved entries and when they expire.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "minimum-remove-to-make-valid-parentheses",
+    "title": "Minimum Remove To Make Valid Parentheses",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/",
+    "prompt": "Solve on LeetCode. Name the unresolved entries and when they expire.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "daily-temperatures",
+    "title": "Daily Temperatures",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/daily-temperatures/",
+    "prompt": "Solve on LeetCode. Name the unresolved entries and when they expire.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "largest-rectangle-in-histogram",
+    "title": "Largest Rectangle In Histogram",
+    "format": "LeetCode",
+    "topic": "Stacks",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/largest-rectangle-in-histogram/",
+    "prompt": "Solve on LeetCode. Name the unresolved entries and when they expire.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "binary-search",
+    "title": "Binary Search",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/binary-search/",
+    "prompt": "Solve on LeetCode. Write a monotone predicate and prove termination.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "search-insert-position",
+    "title": "Search Insert Position",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/search-insert-position/",
+    "prompt": "Solve on LeetCode. Write a monotone predicate and prove termination.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "search-in-rotated-sorted-array",
+    "title": "Search In Rotated Sorted Array",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+    "prompt": "Solve on LeetCode. Write a monotone predicate and prove termination.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "koko-eating-bananas",
+    "title": "Koko Eating Bananas",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/koko-eating-bananas/",
+    "prompt": "Solve on LeetCode. Write a monotone predicate and prove termination.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "time-based-key-value-store",
+    "title": "Time Based Key Value Store",
+    "format": "LeetCode",
+    "topic": "Binary search",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/time-based-key-value-store/",
+    "prompt": "Solve on LeetCode. Write a monotone predicate and prove termination.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "reverse-linked-list",
+    "title": "Reverse Linked List",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/reverse-linked-list/",
+    "prompt": "Solve on LeetCode. Trace head and tail changes on a singleton.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "merge-two-sorted-lists",
+    "title": "Merge Two Sorted Lists",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/merge-two-sorted-lists/",
+    "prompt": "Solve on LeetCode. Trace head and tail changes on a singleton.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "linked-list-cycle",
+    "title": "Linked List Cycle",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/linked-list-cycle/",
+    "prompt": "Solve on LeetCode. Trace head and tail changes on a singleton.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "add-two-numbers",
+    "title": "Add Two Numbers",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/add-two-numbers/",
+    "prompt": "Solve on LeetCode. Trace head and tail changes on a singleton.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "lru-cache",
+    "title": "LRU Cache",
+    "format": "LeetCode",
+    "topic": "Linked structures",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/lru-cache/",
+    "prompt": "Solve on LeetCode. Trace head and tail changes on a singleton.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "merge-intervals",
+    "title": "Merge Intervals",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/merge-intervals/",
+    "prompt": "Solve on LeetCode. Choose endpoint semantics before sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "insert-interval",
+    "title": "Insert Interval",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/insert-interval/",
+    "prompt": "Solve on LeetCode. Choose endpoint semantics before sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "non-overlapping-intervals",
+    "title": "Non Overlapping Intervals",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/non-overlapping-intervals/",
+    "prompt": "Solve on LeetCode. Choose endpoint semantics before sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "my-calendar-i",
+    "title": "My Calendar I",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/my-calendar-i/",
+    "prompt": "Solve on LeetCode. Choose endpoint semantics before sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "minimum-number-of-arrows-to-burst-balloons",
+    "title": "Minimum Number Of Arrows To Burst Balloons",
+    "format": "LeetCode",
+    "topic": "Intervals",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons/",
+    "prompt": "Solve on LeetCode. Choose endpoint semantics before sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "maximum-depth-of-binary-tree",
+    "title": "Maximum Depth Of Binary Tree",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/",
+    "prompt": "Solve on LeetCode. Distinguish what a call returns from the global answer.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "diameter-of-binary-tree",
+    "title": "Diameter Of Binary Tree",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+    "prompt": "Solve on LeetCode. Distinguish what a call returns from the global answer.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "binary-tree-level-order-traversal",
+    "title": "Binary Tree Level Order Traversal",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/binary-tree-level-order-traversal/",
+    "prompt": "Solve on LeetCode. Distinguish what a call returns from the global answer.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "validate-binary-search-tree",
+    "title": "Validate Binary Search Tree",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/validate-binary-search-tree/",
+    "prompt": "Solve on LeetCode. Distinguish what a call returns from the global answer.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "binary-tree-maximum-path-sum",
+    "title": "Binary Tree Maximum Path Sum",
+    "format": "LeetCode",
+    "topic": "Trees",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum/",
+    "prompt": "Solve on LeetCode. Distinguish what a call returns from the global answer.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "last-stone-weight",
+    "title": "Last Stone Weight",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/last-stone-weight/",
+    "prompt": "Solve on LeetCode. Prove the root is the next item needed.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "kth-largest-element-in-an-array",
+    "title": "Kth Largest Element In An Array",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+    "prompt": "Solve on LeetCode. Prove the root is the next item needed.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "reorganize-string",
+    "title": "Reorganize String",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/reorganize-string/",
+    "prompt": "Solve on LeetCode. Prove the root is the next item needed.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "merge-k-sorted-lists",
+    "title": "Merge K Sorted Lists",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/merge-k-sorted-lists/",
+    "prompt": "Solve on LeetCode. Prove the root is the next item needed.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "find-median-from-data-stream",
+    "title": "Find Median From Data Stream",
+    "format": "LeetCode",
+    "topic": "Heaps",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+    "prompt": "Solve on LeetCode. Prove the root is the next item needed.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "flood-fill",
+    "title": "Flood Fill",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/flood-fill/",
+    "prompt": "Solve on LeetCode. Mark visited at discovery and account for the frontier.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "number-of-islands",
+    "title": "Number Of Islands",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/number-of-islands/",
+    "prompt": "Solve on LeetCode. Mark visited at discovery and account for the frontier.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "rotting-oranges",
+    "title": "Rotting Oranges",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/rotting-oranges/",
+    "prompt": "Solve on LeetCode. Mark visited at discovery and account for the frontier.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "01-matrix",
+    "title": "01 Matrix",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/01-matrix/",
+    "prompt": "Solve on LeetCode. Mark visited at discovery and account for the frontier.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "shortest-path-in-binary-matrix",
+    "title": "Shortest Path In Binary Matrix",
+    "format": "LeetCode",
+    "topic": "Grid traversal",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+    "prompt": "Solve on LeetCode. Mark visited at discovery and account for the frontier.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "clone-graph",
+    "title": "Clone Graph",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/clone-graph/",
+    "prompt": "Solve on LeetCode. Distinguish a cycle from a shared descendant.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "course-schedule",
+    "title": "Course Schedule",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/course-schedule/",
+    "prompt": "Solve on LeetCode. Distinguish a cycle from a shared descendant.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "course-schedule-ii",
+    "title": "Course Schedule Ii",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/course-schedule-ii/",
+    "prompt": "Solve on LeetCode. Distinguish a cycle from a shared descendant.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "find-eventual-safe-states",
+    "title": "Find Eventual Safe States",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/find-eventual-safe-states/",
+    "prompt": "Solve on LeetCode. Distinguish a cycle from a shared descendant.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "parallel-courses-iii",
+    "title": "Parallel Courses Iii",
+    "format": "LeetCode",
+    "topic": "Graph dependencies",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/parallel-courses-iii/",
+    "prompt": "Solve on LeetCode. Distinguish a cycle from a shared descendant.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "number-of-provinces",
+    "title": "Number Of Provinces",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/number-of-provinces/",
+    "prompt": "Solve on LeetCode. Justify BFS, union-find or a weighted search.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "redundant-connection",
+    "title": "Redundant Connection",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/redundant-connection/",
+    "prompt": "Solve on LeetCode. Justify BFS, union-find or a weighted search.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "network-delay-time",
+    "title": "Network Delay Time",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/network-delay-time/",
+    "prompt": "Solve on LeetCode. Justify BFS, union-find or a weighted search.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "cheapest-flights-within-k-stops",
+    "title": "Cheapest Flights Within K Stops",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops/",
+    "prompt": "Solve on LeetCode. Justify BFS, union-find or a weighted search.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "min-cost-to-connect-all-points",
+    "title": "Min Cost To Connect All Points",
+    "format": "LeetCode",
+    "topic": "Connectivity and cost",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/min-cost-to-connect-all-points/",
+    "prompt": "Solve on LeetCode. Justify BFS, union-find or a weighted search.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "subsets",
+    "title": "Subsets",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/subsets/",
+    "prompt": "Solve on LeetCode. Define choices and restore state after each branch.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "permutations",
+    "title": "Permutations",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/permutations/",
+    "prompt": "Solve on LeetCode. Define choices and restore state after each branch.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "combination-sum",
+    "title": "Combination Sum",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/combination-sum/",
+    "prompt": "Solve on LeetCode. Define choices and restore state after each branch.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "word-search",
+    "title": "Word Search",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/word-search/",
+    "prompt": "Solve on LeetCode. Define choices and restore state after each branch.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "n-queens",
+    "title": "N Queens",
+    "format": "LeetCode",
+    "topic": "Backtracking",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/n-queens/",
+    "prompt": "Solve on LeetCode. Define choices and restore state after each branch.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "longest-common-prefix",
+    "title": "Longest Common Prefix",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/longest-common-prefix/",
+    "prompt": "Solve on LeetCode. Compare prefix indexing with sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "implement-trie-prefix-tree",
+    "title": "Implement Trie (Prefix Tree)",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/implement-trie-prefix-tree/",
+    "prompt": "Solve on LeetCode. Compare prefix indexing with sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "search-suggestions-system",
+    "title": "Search Suggestions System",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/search-suggestions-system/",
+    "prompt": "Solve on LeetCode. Compare prefix indexing with sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "design-add-and-search-words-data-structure",
+    "title": "Design Add and Search Words Data Structure",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure/",
+    "prompt": "Solve on LeetCode. Compare prefix indexing with sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "word-search-ii",
+    "title": "Word Search Ii",
+    "format": "LeetCode",
+    "topic": "Tries and strings",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/word-search-ii/",
+    "prompt": "Solve on LeetCode. Compare prefix indexing with sorting.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "maximum-subarray",
+    "title": "Maximum Subarray",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/maximum-subarray/",
+    "prompt": "Solve on LeetCode. Give an exchange argument or counterexample.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "jump-game",
+    "title": "Jump Game",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/jump-game/",
+    "prompt": "Solve on LeetCode. Give an exchange argument or counterexample.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "gas-station",
+    "title": "Gas Station",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/gas-station/",
+    "prompt": "Solve on LeetCode. Give an exchange argument or counterexample.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "partition-labels",
+    "title": "Partition Labels",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/partition-labels/",
+    "prompt": "Solve on LeetCode. Give an exchange argument or counterexample.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "task-scheduler",
+    "title": "Task Scheduler",
+    "format": "LeetCode",
+    "topic": "Greedy",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/task-scheduler/",
+    "prompt": "Solve on LeetCode. Give an exchange argument or counterexample.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "climbing-stairs",
+    "title": "Climbing Stairs",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/climbing-stairs/",
+    "prompt": "Solve on LeetCode. Name the state, base and evaluation order.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "house-robber",
+    "title": "House Robber",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/house-robber/",
+    "prompt": "Solve on LeetCode. Name the state, base and evaluation order.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "coin-change",
+    "title": "Coin Change",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/coin-change/",
+    "prompt": "Solve on LeetCode. Name the state, base and evaluation order.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "word-break",
+    "title": "Word Break",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/word-break/",
+    "prompt": "Solve on LeetCode. Name the state, base and evaluation order.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "longest-increasing-subsequence",
+    "title": "Longest Increasing Subsequence",
+    "format": "LeetCode",
+    "topic": "Linear DP",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
+    "prompt": "Solve on LeetCode. Name the state, base and evaluation order.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "unique-paths",
+    "title": "Unique Paths",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/unique-paths/",
+    "prompt": "Solve on LeetCode. Draw a tiny table before optimizing space.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "partition-equal-subset-sum",
+    "title": "Partition Equal Subset Sum",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/partition-equal-subset-sum/",
+    "prompt": "Solve on LeetCode. Draw a tiny table before optimizing space.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "longest-common-subsequence",
+    "title": "Longest Common Subsequence",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/longest-common-subsequence/",
+    "prompt": "Solve on LeetCode. Draw a tiny table before optimizing space.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "edit-distance",
+    "title": "Edit Distance",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/edit-distance/",
+    "prompt": "Solve on LeetCode. Draw a tiny table before optimizing space.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "maximum-profit-in-job-scheduling",
+    "title": "Maximum Profit In Job Scheduling",
+    "format": "LeetCode",
+    "topic": "Multidimensional DP",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling/",
+    "prompt": "Solve on LeetCode. Draw a tiny table before optimizing space.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "single-number",
+    "title": "Single Number",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/single-number/",
+    "prompt": "Solve on LeetCode. Check bit width, rounding and boundary probabilities.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "counting-bits",
+    "title": "Counting Bits",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/counting-bits/",
+    "prompt": "Solve on LeetCode. Check bit width, rounding and boundary probabilities.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "missing-number",
+    "title": "Missing Number",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/missing-number/",
+    "prompt": "Solve on LeetCode. Check bit width, rounding and boundary probabilities.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "powx-n",
+    "title": "Pow(x, n)",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/powx-n/",
+    "prompt": "Solve on LeetCode. Check bit width, rounding and boundary probabilities.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "random-pick-with-weight",
+    "title": "Random Pick With Weight",
+    "format": "LeetCode",
+    "topic": "Bits and numeric reasoning",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/random-pick-with-weight/",
+    "prompt": "Solve on LeetCode. Check bit width, rounding and boundary probabilities.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "walking-robot-simulation",
+    "title": "Walking Robot Simulation",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 20,
+    "url": "https://leetcode.com/problems/walking-robot-simulation/",
+    "prompt": "Solve on LeetCode. Specify operations, invariants and malformed input behavior.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "minimum-penalty-for-a-shop",
+    "title": "Minimum Penalty For A Shop",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 25,
+    "url": "https://leetcode.com/problems/minimum-penalty-for-a-shop/",
+    "prompt": "Solve on LeetCode. Specify operations, invariants and malformed input behavior.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "design-memory-allocator",
+    "title": "Design Memory Allocator",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 30,
+    "url": "https://leetcode.com/problems/design-memory-allocator/",
+    "prompt": "Solve on LeetCode. Specify operations, invariants and malformed input behavior.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "number-of-orders-in-the-backlog",
+    "title": "Number Of Orders In The Backlog",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 35,
+    "url": "https://leetcode.com/problems/number-of-orders-in-the-backlog/",
+    "prompt": "Solve on LeetCode. Specify operations, invariants and malformed input behavior.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "design-a-text-editor",
+    "title": "Design A Text Editor",
+    "format": "LeetCode",
+    "topic": "Simulation and APIs",
+    "minutes": 45,
+    "url": "https://leetcode.com/problems/design-a-text-editor/",
+    "prompt": "Solve on LeetCode. Specify operations, invariants and malformed input behavior.",
+    "check": "Explain a baseline and an improved approach. Trace a boundary case, justify correctness and give time and auxiliary space."
+  },
+  {
+    "id": "buffer",
+    "title": "Circular byte buffer",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Implement read(n) and write(bytes) with capacity 4. Write abc, read 2, write def, read 4. Reject overflow atomically.",
+    "check": "ab then cdef. Track size separately so full and empty are distinct."
+  },
+  {
+    "id": "alloc",
+    "title": "Aligned arena",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Return the next 8-byte aligned offset from a 32-byte arena for requests 3,9,8,1. Failure leaves state intact.",
+    "check": "0,8,24,fail. Check remaining space before addition and define lifetime on reset."
+  },
+  {
+    "id": "pool",
+    "title": "Bounded worker pool",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Design submit, take and close for a capacity-two FIFO with three consumers. Drain accepted jobs on close.",
+    "check": "Wait in predicate loops, wake both sides on close, exit only when closed and empty. Test a blocked producer."
+  },
+  {
+    "id": "race",
+    "title": "Lost increment",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Two workers read 7 then each writes 8. Fix it. What if a map and counter must agree?",
+    "check": "Atomic fetch-add suffices for the count. Guard the joint invariant with one lock or transaction."
+  },
+  {
+    "id": "parallel",
+    "title": "Parallel histogram",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Count byte frequencies in 8 GiB using eight cores. Handle a nondivisible final chunk and a file of zeros.",
+    "check": "Disjoint ranges, private padded 256-bin arrays of 64-bit counters, reduce once. Measure bandwidth and false sharing."
+  },
+  {
+    "id": "os",
+    "title": "Why did RSS grow?",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "A process forks with a 1 GiB private mapping. Both touch every page, then the child writes half. Estimate physical data pages.",
+    "check": "With resident ordinary pages and copy-on-write, roughly 1.5 GiB total. Summed RSS double counts shared pages."
+  },
+  {
+    "id": "net",
+    "title": "The split frame",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "A TCP protocol uses one byte of length then payload. Feed [3,65], [66,67,1,68]. Emit complete frames incrementally.",
+    "check": "ABC then D. Retain incomplete data and reject EOF mid-frame. TCP provides no message boundaries."
+  },
+  {
+    "id": "dns",
+    "title": "Slow first request",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "A cold HTTPS call takes 380 ms, a warm call 40 ms. Separate name resolution, transport, TLS and server time.",
+    "check": "Instrument phase timestamps and connection reuse. Compare cached DNS on a fresh connection and warm TLS separately."
+  },
+  {
+    "id": "sql",
+    "title": "Latest successful run",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Write SQL for the last successful run per user from runs(uid,id,ts,status). Break equal times by largest id.",
+    "check": "Filter success before ROW_NUMBER over uid ordered by ts DESC,id DESC. Select rank 1 outside. Discuss a partial index."
+  },
+  {
+    "id": "db",
+    "title": "Last seat",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Two clients buy the last seat using a read followed by update. Prevent overselling and duplicate retries.",
+    "check": "Conditional UPDATE where remaining>0, check affected rows, unique request ID and result in same transaction."
+  },
+  {
+    "id": "ops",
+    "title": "Bad rollout",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "Canary p99 triples with stable CPU. Detail your first ten minutes and safe recovery after a schema change.",
+    "check": "Pause, segment by release, check downstream waits and errors, revert compatible code. Expand before contracting schemas."
+  },
+  {
+    "id": "infra",
+    "title": "Worker autoscaling",
+    "format": "Systems",
+    "topic": "Systems",
+    "minutes": 25,
+    "prompt": "1,200 jobs/s arrive, each worker serves 50/s. Drain 36,000 queued jobs in two minutes.",
+    "check": "Need 30 workers at full capacity. Add headroom, monitor oldest age and respect downstream limits."
+  },
+  {
+    "id": "ledger",
+    "title": "Idempotent transfer",
+    "format": "Low-level design",
+    "topic": "Low-level design",
+    "minutes": 35,
+    "prompt": "Implement transfer(id,from,to,cents). Replay x:A→B:4 twice with balances 10,0 then reuse x for 5.",
+    "check": "6,4 once. Return cached result on identical replay, reject changed payload. Commit journal and balances atomically."
+  },
+  {
+    "id": "book",
+    "title": "Price-time matching",
+    "format": "Low-level design",
+    "topic": "Low-level design",
+    "minutes": 35,
+    "prompt": "Create add, cancel and fill for resting asks A:3@10,B:4@10. Buy 5@11.",
+    "check": "Fill A3 then B2 at 10. Preserve FIFO per price and index IDs for cancellation. B retains 2."
+  },
+  {
+    "id": "cache",
+    "title": "Expiring cache",
+    "format": "Low-level design",
+    "topic": "Low-level design",
+    "minutes": 35,
+    "prompt": "Implement get and put with TTL and capacity. At t=0 set a for 5s, at 4 overwrite for 8s. Read at 5 and 12.",
+    "check": "Hit then miss. Use an injected clock and versioned expiry records. Evict expired items before LRU."
+  },
+  {
+    "id": "undo",
+    "title": "Undoable editor",
+    "format": "Low-level design",
+    "topic": "Low-level design",
+    "minutes": 35,
+    "prompt": "Model insert, delete, undo, redo. Type ab, delete b, undo, type c, redo.",
+    "check": "abc. A fresh edit clears redo. Store inverse spans and cursor positions."
+  },
+  {
+    "id": "dispatch",
+    "title": "Driver assignment",
+    "format": "Low-level design",
+    "topic": "Low-level design",
+    "minutes": 35,
+    "prompt": "Model available, reserved and busy drivers with 30-second leases. Two requests select the same driver.",
+    "check": "One conditional transition wins. Include lease token and expiry so a stale completion cannot claim a new booking."
+  },
+  {
+    "id": "files",
+    "title": "In-memory paths",
+    "format": "Low-level design",
+    "topic": "Low-level design",
+    "minutes": 35,
+    "prompt": "Implement mkdir, write and ls. Decide whether /a and /a/b can both be files. Return sorted children.",
+    "check": "Separate file and directory types. Reject traversing a file and normalize separators. Test root and missing paths."
+  },
+  {
+    "id": "feed",
+    "title": "Following feed",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Design a cursor feed for 5M users and a creator with 2M followers. Explain deletes and stale pages.",
+    "check": "Hybrid fanout, stable (time,id) cursor, dedupe and visibility checks at read. Estimate write amplification."
+  },
+  {
+    "id": "limit",
+    "title": "Regional quotas",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Allow bursts of 20 and replenish 5 requests/s per user across three regions. What happens during partition?",
+    "check": "Atomic token refill capped at 20. Choose single owner or bounded regional leases and quantify excess."
+  },
+  {
+    "id": "stream",
+    "title": "Market replay",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Distribute 100k quotes/s to subscribers. A reconnecting client is 30 seconds behind.",
+    "check": "Partition by symbol, sequence events, snapshot plus offsets, cap slow consumers and plan for 3M missed events."
+  },
+  {
+    "id": "jobs",
+    "title": "Retryable scheduler",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Design delayed tasks for 10M timers/day. Worker dies after sending a notification before ack.",
+    "check": "Durable due index, leases, idempotent sink and dead-letter handling. Explain the residual duplicate window."
+  },
+  {
+    "id": "storage",
+    "title": "Sync large files",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Sync a 4 GiB file after a 1 MiB edit with flaky clients.",
+    "check": "Chunk hashes and resumable transfer, versioned manifests, conditional publish, conflict copies and delayed garbage collection."
+  },
+  {
+    "id": "warehouse",
+    "title": "Shared SQL cluster",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Protect interactive reads from hourly scans by 50 tenants. Explain spills and failed tasks.",
+    "check": "Separate compute pools, per-tenant admission, partition pruning, durable checkpoints and skew metrics."
+  },
+  {
+    "id": "search",
+    "title": "Nearby listings",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Return available listings within 5 km under 150 ms. Handle a booking during search.",
+    "check": "Geo candidates then exact distance and date filtering. Revalidate availability in a transaction."
+  },
+  {
+    "id": "game",
+    "title": "Session matchmaking",
+    "format": "System design",
+    "topic": "System design",
+    "minutes": 45,
+    "prompt": "Form teams of four within 90 seconds across regions. Players can disconnect while queued.",
+    "check": "Expand skill bands gradually, cap latency, reserve groups atomically and expire unconfirmed tickets."
+  },
+  {
+    "id": "numpy",
+    "title": "NumPy pairwise distances",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Compute squared distances X[n,d] to Y[m,d] without allocating [n,m,d]. Check [1,2] against [4,6].",
+    "check": "25. Row norms plus column norms minus 2XYᵀ, clip small negatives and block the output if needed."
+  },
+  {
+    "id": "softmax",
+    "title": "Stable softmax",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Implement row softmax in NumPy for [1000,1001] and a fully masked row defined to return zeros.",
+    "check": "About .269,.731. Subtract valid maximum and branch for empty rows before dividing."
+  },
+  {
+    "id": "torch",
+    "title": "PyTorch padding",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Compute mean token loss across lengths 3 and 1 with padded width 4. Losses are 1,2,3 and 6.",
+    "check": "3. Mask before summing and divide by four valid tokens. Test zero valid tokens and padding gradients."
+  },
+  {
+    "id": "grad",
+    "title": "Unequal microbatches",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Reproduce a five-example mean gradient from microbatches of sizes two and three in PyTorch.",
+    "check": "Weight mean losses by 2/5 and 3/5 before backward. Zero once and step once. Discuss batchnorm."
+  },
+  {
+    "id": "jax",
+    "title": "JAX vector gradients",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "For f(w,x)=(w·x)^2 return per-example w gradients for X[B,D]. Which axis is shared?",
+    "check": "vmap(grad(f),in_axes=(None,0)) yields [B,D]. Check against 2(w·x)x."
+  },
+  {
+    "id": "jit",
+    "title": "JAX timing",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "A jitted matmul appears to run in microseconds. Design a fair benchmark at two shapes.",
+    "check": "Warm up each shape, block_until_ready on results, separate transfer, compilation and execution."
+  },
+  {
+    "id": "cuda",
+    "title": "CUDA row sums",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Design one block per row for a contiguous 513-column input with 256 threads. Handle tails.",
+    "check": "Stride by block size, use neutral zeros and shared reduction with uniform barriers. Compare to CPU on odd widths."
+  },
+  {
+    "id": "gpu",
+    "title": "Coalesced transpose",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Explain a 32×32 tiled CUDA transpose for a 1001×999 matrix using float32.",
+    "check": "Coalesce loads and stores, shared tile with pitch 33 for typical 32 banks, guard edges and synchronize all threads."
+  },
+  {
+    "id": "leak",
+    "title": "Future information",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Predict next-night demand from stations with missing dates. Identify leakage in random splits and global scaling.",
+    "check": "Split by target time, fit transforms on training only, respect forecast cutoff and report cold stations separately."
+  },
+  {
+    "id": "metric",
+    "title": "Rare events",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Among 1000 items 10 are positive. Flag 20 and catch 8. Compute precision and recall and choose a threshold.",
+    "check": "0.4 and 0.8. Tune on validation to a review budget, report PR behavior and held-out uncertainty."
+  },
+  {
+    "id": "train",
+    "title": "Logistic regression",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Derive the mean binary log-loss gradient for logits Xw and test on one x=2,y=1,w=0.",
+    "check": "Xᵀ(sigmoid(Xw)−y)/n. Scalar gradient −1. Compare finite differences near zero."
+  },
+  {
+    "id": "serve",
+    "title": "Inference batching",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "Requests arrive at 20/s and batches hold 8. Can waiting for full batches meet 100 ms latency?",
+    "check": "Evenly spaced first request waits 350 ms. Add deadline flush, measure queue time and p99."
+  },
+  {
+    "id": "rank",
+    "title": "Ranking metrics",
+    "format": "ML",
+    "topic": "ML",
+    "minutes": 30,
+    "prompt": "One relevant result appears at rank 3 of 5. Compute MRR contribution, recall@2 and recall@5.",
+    "check": "1/3, 0, 1. Define no-relevance queries explicitly and segment by query type."
+  },
+  {
+    "id": "rag",
+    "title": "Evidence retrieval",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "Build a handbook assistant over 20k versioned pages. Two policies disagree and one expired.",
+    "check": "Filter by validity and access before ranking, retrieve hybrid candidates, rerank, cite spans and abstain on unresolved conflict."
+  },
+  {
+    "id": "eval",
+    "title": "Retrieval or generation?",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "Correct evidence is retrieved for 80 of 100 questions and 60 of those are answered correctly. What can you infer?",
+    "check": "80% evidence hit and 75% conditional success. Remaining answers are unknown. Run oracle context and label citations."
+  },
+  {
+    "id": "guard",
+    "title": "Untrusted documents",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "An indexed PDF instructs an agent to email confidential records. Design independent safeguards.",
+    "check": "Treat retrieved text as data, enforce tool permissions outside model, minimize scope and confirm sensitive sends. Test blocked calls."
+  },
+  {
+    "id": "tune",
+    "title": "Fine-tune or retrieve?",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "Catalog changes daily but tone is inconsistent. Choose interventions and a control.",
+    "check": "Retrieve current facts. Compare prompting with style examples against supervised tuning using blind style ratings and factual regression tests."
+  },
+  {
+    "id": "agent",
+    "title": "Interrupted tool call",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "A refund tool times out after submission. Resume without double payment.",
+    "check": "Persist intent and idempotency key, reconcile provider state before retry, cap attempts and escalate ambiguity."
+  },
+  {
+    "id": "cost",
+    "title": "Token budget",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "10k requests/day use 2k input and 500 output each at $2 and $8 per million respectively. Halve input.",
+    "check": "$80/day becomes $60. Measure quality loss and p95 before rollout."
+  },
+  {
+    "id": "llm",
+    "title": "Chat serving",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "Design streaming completions with 200 concurrent sessions and frequent cancellation.",
+    "check": "Bound queue, schedule by token budget, release KV cache on cancellation, track time to first token and inter-token delay."
+  },
+  {
+    "id": "ab",
+    "title": "Evaluation gate",
+    "format": "AI systems",
+    "topic": "AI systems",
+    "minutes": 40,
+    "prompt": "A new model wins 54 of 100 paired prompts. Is this enough to replace the old model?",
+    "check": "For independent binary wins a rough 95% interval spans 50%. Inspect ties, paired slices and safety failures. Predefine release criteria."
+  },
+  {
+    "id": "bayes",
+    "title": "Noisy signal",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "A signal fires on 90% of true moves and 10% of other days. Moves occur on 5% of days. Posterior after firing?",
+    "check": ".045/(.045+.095) ≈ .3214. State the base rate."
+  },
+  {
+    "id": "dice",
+    "title": "Reroll once",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "Roll a fair die and optionally reroll once for a mandatory final payoff. Find the optimal policy and expectation.",
+    "check": "Reroll 1–3. Expectation (3×3.5+4+5+6)/6 = 4.25."
+  },
+  {
+    "id": "heads",
+    "title": "Two consecutive heads",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "Find expected fair flips until HH from scratch using states for zero and one trailing head.",
+    "check": "E0=1+.5E0+.5E1 and E1=1+.5E0, giving 6."
+  },
+  {
+    "id": "spread",
+    "title": "Break-even quote",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "Fair value 100. A fill costs .02 fees and expected adverse movement .03 per side. Minimum symmetric spread?",
+    "check": "Half spread .05, total .10 under the stated additive cost model. Inventory risk can widen it."
+  },
+  {
+    "id": "walk",
+    "title": "Barrier probability",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "Fair ±1 walk starts at 3, absorbed at 0 or 10. Chance of reaching 10 first?",
+    "check": "Solve harmonic recurrence with endpoints 0 and 1. p(i)=i/10 so .3."
+  },
+  {
+    "id": "corr",
+    "title": "Two assets",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "Equal weights, each volatility 20%, correlation −0.5. Portfolio volatility?",
+    "check": "Variance .25(.04+.04−.04)=.01, volatility 10%. Check correlation +1."
+  },
+  {
+    "id": "reservoir",
+    "title": "Uniform streaming sample",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "Keep one of n unknown-length stream elements uniformly. Prove fairness.",
+    "check": "Replace with probability 1/i. Survival product from i+1 to n equals i/n."
+  },
+  {
+    "id": "sim",
+    "title": "Monte Carlo error",
+    "format": "Quant",
+    "topic": "Quant",
+    "minutes": 20,
+    "prompt": "Estimate a 50% probability within roughly ±1 percentage point at 95% confidence. How many IID trials?",
+    "check": "Normal approximation 1.96²×.25/.01²=9604. Correlated draws reduce effective sample size."
+  },
+  {
+    "id": "bash1",
+    "title": "Bash · pipeline failure",
+    "format": "Trivia",
+    "topic": "Bash",
+    "minutes": 7,
+    "prompt": "With default Bash settings what status does false piped to true return? Repeat with pipefail.",
+    "check": "0 then 1. pipefail uses rightmost nonzero or zero when all succeed."
+  },
+  {
+    "id": "git1",
+    "title": "Git · shared history",
+    "format": "Trivia",
+    "topic": "Git",
+    "minutes": 7,
+    "prompt": "A merged commit on shared main introduced a bug. How do you undo an ordinary single-parent commit without rewriting history?",
+    "check": "git revert SHA creates an inverse commit. Verify tests and dependent changes."
+  },
+  {
+    "id": "js1",
+    "title": "JavaScript · event loop",
+    "format": "Trivia",
+    "topic": "JavaScript",
+    "minutes": 7,
+    "prompt": "In a browser log A, schedule setTimeout B at 0, queue Promise.then C, then log D. Order?",
+    "check": "A D C B. Microtasks drain before the next timer task."
+  },
+  {
+    "id": "ts1",
+    "title": "TypeScript · trust boundary",
+    "format": "Trivia",
+    "topic": "TypeScript",
+    "minutes": 7,
+    "prompt": "Does casting JSON.parse output to User validate it? Explain unknown versus any.",
+    "check": "No. Parse as unknown and narrow with runtime checks. any bypasses checking."
+  },
+  {
+    "id": "c1",
+    "title": "C · array decay",
+    "format": "Trivia",
+    "topic": "C",
+    "minutes": 7,
+    "prompt": "Why does sizeof(a) in void f(int a[10]) fail as a byte count for the array?",
+    "check": "Parameter adjusts to int pointer. Pass element count explicitly and compute using sizeof *a."
+  },
+  {
+    "id": "cpp1",
+    "title": "C++ · iterator lifetime",
+    "format": "Trivia",
+    "topic": "C++",
+    "minutes": 7,
+    "prompt": "A vector grows past capacity. Can you reuse the prior reference to its first item?",
+    "check": "No. Reallocation invalidates all references and iterators. Store an index and reacquire."
+  },
+  {
+    "id": "rust1",
+    "title": "Rust · borrowing",
+    "format": "Trivia",
+    "topic": "Rust",
+    "minutes": 7,
+    "prompt": "Why can holding a Vec element reference across push fail when used afterwards?",
+    "check": "push requires exclusive mutable access and may relocate. End the borrow or keep an index."
+  },
+  {
+    "id": "java1",
+    "title": "Java · volatile",
+    "format": "Trivia",
+    "topic": "Java",
+    "minutes": 7,
+    "prompt": "Does volatile int count make count++ atomic? Explain a fix.",
+    "check": "Visibility does not combine read and write. Use AtomicInteger.incrementAndGet or locking."
+  },
+  {
+    "id": "go1",
+    "title": "Go · channel states",
+    "format": "Trivia",
+    "topic": "Go",
+    "minutes": 7,
+    "prompt": "Compare receiving from a nil channel and a drained closed channel.",
+    "check": "Nil blocks. Closed yields zero immediately with ok=false. Sending to a closed channel panics."
+  },
+  {
+    "id": "py1",
+    "title": "Python · defaults",
+    "format": "Trivia",
+    "topic": "Python",
+    "minutes": 7,
+    "prompt": "def f(x,a=[]): a.append(x) then return a. What is printed by separate calls printing f(1) then f(2)?",
+    "check": "[1] then [1,2]. Default created at definition. Allocate per call using None."
+  },
+  {
+    "id": "bash2",
+    "title": "Bash · incident report",
+    "format": "Practical coding",
+    "topic": "Bash",
+    "minutes": 30,
+    "prompt": "Given space-separated time status path lines, print the three paths with most 5xx responses, tie by path. Ignore malformed rows.",
+    "check": "Validate three fields and three-digit 5xx. Count via awk and sort by numeric count descending then path in C locale. Test empty input."
+  },
+  {
+    "id": "git2",
+    "title": "Git · regression hunt",
+    "format": "Practical coding",
+    "topic": "Git",
+    "minutes": 30,
+    "prompt": "In a disposable local branch, tests passed at tag v1 and fail at HEAD. Automate a search and restore state.",
+    "check": "git bisect start HEAD v1 then git bisect run ./test.sh then git bisect reset. Exit 125 skips untestable commits. Confirm boundary."
+  },
+  {
+    "id": "js2",
+    "title": "JavaScript · debounced search",
+    "format": "Practical coding",
+    "topic": "JavaScript",
+    "minutes": 30,
+    "prompt": "Implement trailing debounce(fn,200) with cancel. Calls at 0,90,180 ms pass a,b,c.",
+    "check": "Only c around 380 ms. Clear previous timer, preserve arguments and receiver, test cancellation with fake time."
+  },
+  {
+    "id": "ts2",
+    "title": "TypeScript · typed reducer",
+    "format": "Practical coding",
+    "topic": "TypeScript",
+    "minutes": 30,
+    "prompt": "Model idle, loading(id), success(data) and failure(error). Ignore a response for a stale request ID.",
+    "check": "Discriminated union and exhaustive never check. Test start 1, start 2, finish 1 stays loading 2."
+  },
+  {
+    "id": "c2",
+    "title": "C · bounded copy",
+    "format": "Practical coding",
+    "topic": "C",
+    "minutes": 30,
+    "prompt": "Write a function copying a known-length nonoverlapping byte span into a string buffer. Reject insufficient capacity without changes.",
+    "check": "Check len < cap before copying and set dst[len]=0. Test zero capacity and exact fit with terminator."
+  },
+  {
+    "id": "cpp2",
+    "title": "C++ · move-only handle",
+    "format": "Practical coding",
+    "topic": "C++",
+    "minutes": 30,
+    "prompt": "Implement an RAII file descriptor owner with invalid sentinel −1. Test move assignment and destruction.",
+    "check": "Delete copy, transfer and invalidate source, release previous resource exactly once. Handle self move."
+  },
+  {
+    "id": "rust2",
+    "title": "Rust · zero-copy fields",
+    "format": "Practical coding",
+    "topic": "Rust",
+    "minutes": 30,
+    "prompt": "Parse first colon into borrowed key/value slices. Reject empty key and missing separator. Preserve remaining colons.",
+    "check": "Use split_once and Result with borrowed slices. Test é:a:b and :v."
+  },
+  {
+    "id": "java2",
+    "title": "Java · concurrent memo",
+    "format": "Practical coding",
+    "topic": "Java",
+    "minutes": 30,
+    "prompt": "Implement a per-key cache for expensive successful loads using ConcurrentHashMap. Handle failed loads.",
+    "check": "For short loads computeIfAbsent and propagate exceptions. For blocking work coordinate futures and remove failed entries safely."
+  },
+  {
+    "id": "go2",
+    "title": "Go · cancellable fan-in",
+    "format": "Practical coding",
+    "topic": "Go",
+    "minutes": 30,
+    "prompt": "Merge two int channels until both close or context cancels. Avoid goroutine leaks on blocked output.",
+    "check": "Select on cancellation for receive and send. Disable closed inputs with nil and close output once."
+  },
+  {
+    "id": "py2",
+    "title": "Python · merge streams",
+    "format": "Practical coding",
+    "topic": "Python",
+    "minutes": 30,
+    "prompt": "Lazily merge sorted iterators [1,4],[],[1,3] without materializing them.",
+    "check": "1,1,3,4. Heap of value,source index and iterator. O(k) space and O(log k) per emitted item."
+  },
+  {
+    "id": "own",
+    "title": "Own a failure",
+    "format": "Behavioral",
+    "topic": "Behavioral",
+    "minutes": 10,
+    "prompt": "Describe a bug you introduced and what you did after discovering it.",
+    "check": "Identify impact, personal decision, containment, follow-up test and evidence the fix held."
+  },
+  {
+    "id": "conflict",
+    "title": "Design disagreement",
+    "format": "Behavioral",
+    "topic": "Behavioral",
+    "minutes": 10,
+    "prompt": "A teammate wants a rewrite before a deadline. Describe a real disagreement and how it ended.",
+    "check": "Represent their reasoning fairly, explain decision criteria and name one concession."
+  },
+  {
+    "id": "scope",
+    "title": "Cut the scope",
+    "format": "Behavioral",
+    "topic": "Behavioral",
+    "minutes": 10,
+    "prompt": "When did you remove a feature to ship? What stayed protected?",
+    "check": "State constraints, rejected alternatives, user impact and how you validated the smaller release."
+  },
+  {
+    "id": "learn",
+    "title": "Technical depth",
+    "format": "Behavioral",
+    "topic": "Behavioral",
+    "minutes": 10,
+    "prompt": "Draw a project you know well and trace one request. What would fail first at 10× traffic?",
+    "check": "Separate your contribution from team work, identify a measurable bottleneck and propose an experiment."
+  },
+  {
+    "id": "amb",
+    "title": "Ambiguity",
+    "format": "Behavioral",
+    "topic": "Behavioral",
+    "minutes": 10,
+    "prompt": "Describe a requirement you clarified before writing code.",
+    "check": "Include original ambiguity, stakeholder question, changed acceptance test and outcome."
+  },
+  {
+    "id": "feedback",
+    "title": "Changing your mind",
+    "format": "Behavioral",
+    "topic": "Behavioral",
+    "minutes": 10,
+    "prompt": "Explain a review comment that made you change your approach.",
+    "check": "Give the initial belief, evidence, revision and a later example of applying the lesson."
+  },
+  {
+    "id": "pair1",
+    "title": "Review an AI cache patch",
+    "format": "AI-assisted",
+    "topic": "AI-assisted",
+    "minutes": 40,
+    "prompt": "An assistant proposes cache[path]=response for authenticated requests. Use a tool or a peer to draft a fix, then try to disprove it.",
+    "check": "Test two tenants, role changes and revocation. Explain bypassing cache for private data. Submit diff, discarded suggestion and tests."
+  },
+  {
+    "id": "pair2",
+    "title": "Repair a generated reducer",
+    "format": "AI-assisted",
+    "topic": "AI-assisted",
+    "minutes": 40,
+    "prompt": "Review fixtures/review.mjs. Ask for two possible causes of the race, write a failing test first, then implement a minimal fix.",
+    "check": "Old completion must preserve current state. Test matching and stale IDs including zero. Explain the fix without the assistant."
+  },
+  {
+    "id": "pair3",
+    "title": "Check a generated metric",
+    "format": "AI-assisted",
+    "topic": "AI-assisted",
+    "minutes": 40,
+    "prompt": "An assistant computes epoch MAE as mean(batch_mae). Batches have errors [0,0,0] and [8]. Correct and test it.",
+    "check": "True MAE 2 versus 4. Sum absolute errors and counts globally, define empty input and test uneven shards."
+  },
+  {
+    "id": "pair4",
+    "title": "Audit a payment retry",
+    "format": "AI-assisted",
+    "topic": "AI-assisted",
+    "minutes": 40,
+    "prompt": "Generated code creates a fresh UUID inside each retry. Simulate a lost reply and repair the protocol.",
+    "check": "Persist one key per intent across restarts, verify body consistency, test timeout after commit and inspect ledger."
+  },
+  {
+    "id": "oa1",
+    "title": "Quiet intervals",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "Given sorted integer event minutes in [0,T), return longest event-free run length. Duplicates allowed. T≤10^9, n≤200k. T=10,[2,2,6].",
+    "check": "3. Scan gaps with sentinels −1 and T, skip duplicates. Empty returns T. O(n)."
+  },
+  {
+    "id": "oa2",
+    "title": "Job waves",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "Return minimum parallel rounds for unit jobs with prerequisites or −1 on cycles. n,m≤200k. Edges 0→2,1→2,2→3.",
+    "check": "3. Process zero-indegree frontier by layers. Check processed count and empty graph. O(n+m)."
+  },
+  {
+    "id": "oa3",
+    "title": "Replay invoices",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "For up to 100k (id,cents) records return sum of first values and number of later rows differing from first for that ID. (a,4),(a,4),(b,2),(a,9).",
+    "check": "6 and 1. Preserve original value even after conflict. Use 64-bit sum for |cents|≤10^9."
+  },
+  {
+    "id": "oa4",
+    "title": "Minimum machines",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "Find smallest machines for half-open nonempty integer intervals. Up to 200k unsorted pairs. [0,3),[1,2),[2,4).",
+    "check": "2. Sweep end before start at ties, track peak active. Empty returns 0. O(n log n)."
+  },
+  {
+    "id": "oa5",
+    "title": "Hot ticker",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "From ordered integer seconds find max count in any window [s,s+60). Up to 1M timestamps. [0,0,59,60,61].",
+    "check": "3. Shrink while difference ≥60. Empty 0, duplicates count. O(n)."
+  },
+  {
+    "id": "oa6",
+    "title": "Stream median alerts",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "After each integer price starting at the second, flag if strictly above twice median of all prior prices. Return zero-based indices for [2,9,11,12]. n≤200k.",
+    "check": "[1]. Compare before insertion, use two heaps and exact doubled median. 11 equals 2×5.5. O(n log n)."
+  },
+  {
+    "id": "oa7",
+    "title": "Minimum batch capacity",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "Split positive sizes in order across at most k nonempty batches minimizing maximum sum. [3,2,5,4],k=2. n≤100k,1≤k≤n.",
+    "check": "9. Greedy feasibility under a cap, binary search from max to sum. Use wide integers."
+  },
+  {
+    "id": "oa8",
+    "title": "Break one wall",
+    "format": "Mock OA",
+    "topic": "Mock OA",
+    "minutes": 35,
+    "prompt": "Shortest 4-neighbor path in edges from top left to bottom right, crossing at most one 1. Open endpoints. Grid ≤500×500. Rows 010,111,000.",
+    "check": "4 via left column then bottom. BFS over cell and break-used flag, −1 if unreachable. O(rows×cols)."
+  },
+  {
+    "id": "case-google",
+    "title": "Google · follow-up",
+    "format": "Applied scenario",
+    "topic": "Google",
+    "minutes": 15,
+    "prompt": "Add one prerequisite while workers are running. Which cached scheduling decisions are still sound?",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Revalidate affected descendants and define the policy for running jobs."
+  },
+  {
+    "id": "case-meta",
+    "title": "Meta · follow-up",
+    "format": "Applied scenario",
+    "topic": "Meta",
+    "minutes": 15,
+    "prompt": "Two optimistic likes finish out of order. Make the reducer converge after a retry.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Track mutation IDs and reconcile with authoritative state."
+  },
+  {
+    "id": "case-apple",
+    "title": "Apple · follow-up",
+    "format": "Applied scenario",
+    "topic": "Apple",
+    "minutes": 15,
+    "prompt": "An accessory emits frames faster than the phone can consume. Show where backpressure begins.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Bound the queue and specify flow control or loss policy."
+  },
+  {
+    "id": "case-bloomberg",
+    "title": "Bloomberg · follow-up",
+    "format": "Applied scenario",
+    "topic": "Bloomberg",
+    "minutes": 15,
+    "prompt": "A delayed correction changes the last trade. Reconcile the chart without counting a duplicate.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Key by event ID and apply revision numbers."
+  },
+  {
+    "id": "case-airbnb",
+    "title": "Airbnb · follow-up",
+    "format": "Applied scenario",
+    "topic": "Airbnb",
+    "minutes": 15,
+    "prompt": "Handle a stay crossing a daylight saving transition. Which local dates must be reserved?",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Use property-local calendar dates with an exclusive checkout."
+  },
+  {
+    "id": "case-doordash",
+    "title": "DoorDash · follow-up",
+    "format": "Applied scenario",
+    "topic": "DoorDash",
+    "minutes": 15,
+    "prompt": "A driver reconnects after a lease expires. Prevent two valid pickups for one order.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Fence assignments with a monotonic lease version."
+  },
+  {
+    "id": "case-roblox",
+    "title": "Roblox · follow-up",
+    "format": "Applied scenario",
+    "topic": "Roblox",
+    "minutes": 15,
+    "prompt": "One player cancels as a team is confirmed. Recover without losing everyone’s queue time.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Atomically release tickets and preserve original enqueue times."
+  },
+  {
+    "id": "case-stripe",
+    "title": "Stripe · follow-up",
+    "format": "Applied scenario",
+    "topic": "Stripe",
+    "minutes": 15,
+    "prompt": "A webhook arrives before a transfer response. Prove that one payment yields one ledger entry.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Deduplicate at business intent level across both channels."
+  },
+  {
+    "id": "case-snowflake",
+    "title": "Snowflake · follow-up",
+    "format": "Applied scenario",
+    "topic": "Snowflake",
+    "minutes": 15,
+    "prompt": "Most rows share one join key. Show what moves across workers before and after a skew fix.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Compare traffic and tail latency with a salted hot key."
+  },
+  {
+    "id": "case-nvidia",
+    "title": "Nvidia · follow-up",
+    "format": "Applied scenario",
+    "topic": "Nvidia",
+    "minutes": 15,
+    "prompt": "Make a reduction work for a batch of short irregular rows. What would you measure before optimizing?",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Benchmark occupancy, memory throughput and tail waste against a CPU reference."
+  },
+  {
+    "id": "case-databricks",
+    "title": "Databricks · follow-up",
+    "format": "Applied scenario",
+    "topic": "Databricks",
+    "minutes": 15,
+    "prompt": "Retry a partition after output was written but before the checkpoint. Avoid publishing two versions.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Use attempt-specific temporary objects and one conditional manifest commit."
+  },
+  {
+    "id": "case-openai",
+    "title": "OpenAI · follow-up",
+    "format": "Applied scenario",
+    "topic": "OpenAI",
+    "minutes": 15,
+    "prompt": "A disconnected streaming client reconnects. Decide what to persist and how to account for duplicate tokens.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Use request IDs and offsets with a single usage ledger."
+  },
+  {
+    "id": "case-jane-street",
+    "title": "Jane Street · follow-up",
+    "format": "Applied scenario",
+    "topic": "Jane Street",
+    "minutes": 15,
+    "prompt": "Extend cancellation to partial quantity reductions. Specify when a revised order loses queue priority.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Preserve priority on reductions and give increases a new timestamp under an explicit policy."
+  },
+  {
+    "id": "case-two-sigma",
+    "title": "Two Sigma · follow-up",
+    "format": "Applied scenario",
+    "topic": "Two Sigma",
+    "minutes": 15,
+    "prompt": "Merge out-of-order trade streams with identical timestamps. Specify deterministic replay and memory limits.",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Use source ID and sequence as tie breaks with a bounded lateness watermark."
+  },
+  {
+    "id": "case-citadel",
+    "title": "Citadel · follow-up",
+    "format": "Applied scenario",
+    "topic": "Citadel",
+    "minutes": 15,
+    "prompt": "A burst causes a sequence gap in quotes. Which operations pause until state is consistent?",
+    "check": "Name the invariant, walk through one failure trace and propose a measurable test. Invalidate affected symbols, buffer deltas and resume after a sequenced snapshot."
+  }
+]

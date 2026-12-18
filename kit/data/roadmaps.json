@@ -1,0 +1,1575 @@
+[
+  {
+    "id": "pattern-100",
+    "title": "Pattern 100",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Hashing",
+        "items": [
+          "two-sum",
+          "valid-anagram",
+          "group-anagrams",
+          "longest-consecutive-sequence",
+          "top-k-frequent-elements"
+        ]
+      },
+      {
+        "title": "Prefix sums",
+        "items": [
+          "range-sum-query-immutable",
+          "product-of-array-except-self",
+          "subarray-sum-equals-k",
+          "contiguous-array",
+          "corporate-flight-bookings"
+        ]
+      },
+      {
+        "title": "Two pointers",
+        "items": [
+          "valid-palindrome",
+          "move-zeroes",
+          "valid-palindrome-ii",
+          "3sum",
+          "trapping-rain-water"
+        ]
+      },
+      {
+        "title": "Windows",
+        "items": [
+          "best-time-to-buy-and-sell-stock",
+          "longest-substring-without-repeating-characters",
+          "find-all-anagrams-in-a-string",
+          "minimum-window-substring",
+          "sliding-window-maximum"
+        ]
+      },
+      {
+        "title": "Stacks",
+        "items": [
+          "valid-parentheses",
+          "min-stack",
+          "minimum-remove-to-make-valid-parentheses",
+          "daily-temperatures",
+          "largest-rectangle-in-histogram"
+        ]
+      },
+      {
+        "title": "Binary search",
+        "items": [
+          "binary-search",
+          "search-insert-position",
+          "search-in-rotated-sorted-array",
+          "koko-eating-bananas",
+          "time-based-key-value-store"
+        ]
+      },
+      {
+        "title": "Linked structures",
+        "items": [
+          "reverse-linked-list",
+          "merge-two-sorted-lists",
+          "linked-list-cycle",
+          "add-two-numbers",
+          "lru-cache"
+        ]
+      },
+      {
+        "title": "Intervals",
+        "items": [
+          "merge-intervals",
+          "insert-interval",
+          "non-overlapping-intervals",
+          "my-calendar-i",
+          "minimum-number-of-arrows-to-burst-balloons"
+        ]
+      },
+      {
+        "title": "Trees",
+        "items": [
+          "maximum-depth-of-binary-tree",
+          "diameter-of-binary-tree",
+          "binary-tree-level-order-traversal",
+          "validate-binary-search-tree",
+          "binary-tree-maximum-path-sum"
+        ]
+      },
+      {
+        "title": "Heaps",
+        "items": [
+          "last-stone-weight",
+          "kth-largest-element-in-an-array",
+          "reorganize-string",
+          "merge-k-sorted-lists",
+          "find-median-from-data-stream"
+        ]
+      },
+      {
+        "title": "Grid traversal",
+        "items": [
+          "flood-fill",
+          "number-of-islands",
+          "rotting-oranges",
+          "01-matrix",
+          "shortest-path-in-binary-matrix"
+        ]
+      },
+      {
+        "title": "Graph dependencies",
+        "items": [
+          "clone-graph",
+          "course-schedule",
+          "course-schedule-ii",
+          "find-eventual-safe-states",
+          "parallel-courses-iii"
+        ]
+      },
+      {
+        "title": "Connectivity and cost",
+        "items": [
+          "number-of-provinces",
+          "redundant-connection",
+          "network-delay-time",
+          "cheapest-flights-within-k-stops",
+          "min-cost-to-connect-all-points"
+        ]
+      },
+      {
+        "title": "Backtracking",
+        "items": [
+          "subsets",
+          "permutations",
+          "combination-sum",
+          "word-search",
+          "n-queens"
+        ]
+      },
+      {
+        "title": "Tries and strings",
+        "items": [
+          "longest-common-prefix",
+          "implement-trie-prefix-tree",
+          "search-suggestions-system",
+          "design-add-and-search-words-data-structure",
+          "word-search-ii"
+        ]
+      },
+      {
+        "title": "Greedy",
+        "items": [
+          "maximum-subarray",
+          "jump-game",
+          "gas-station",
+          "partition-labels",
+          "task-scheduler"
+        ]
+      },
+      {
+        "title": "Linear DP",
+        "items": [
+          "climbing-stairs",
+          "house-robber",
+          "coin-change",
+          "word-break",
+          "longest-increasing-subsequence"
+        ]
+      },
+      {
+        "title": "Multidimensional DP",
+        "items": [
+          "unique-paths",
+          "partition-equal-subset-sum",
+          "longest-common-subsequence",
+          "edit-distance",
+          "maximum-profit-in-job-scheduling"
+        ]
+      },
+      {
+        "title": "Bits and numeric reasoning",
+        "items": [
+          "single-number",
+          "counting-bits",
+          "missing-number",
+          "powx-n",
+          "random-pick-with-weight"
+        ]
+      },
+      {
+        "title": "Simulation and APIs",
+        "items": [
+          "walking-robot-simulation",
+          "minimum-penalty-for-a-shop",
+          "design-memory-allocator",
+          "number-of-orders-in-the-backlog",
+          "design-a-text-editor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "first-40",
+    "title": "First 40",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Hashing",
+        "items": [
+          "two-sum",
+          "valid-anagram"
+        ]
+      },
+      {
+        "title": "Prefix sums",
+        "items": [
+          "range-sum-query-immutable",
+          "product-of-array-except-self"
+        ]
+      },
+      {
+        "title": "Two pointers",
+        "items": [
+          "valid-palindrome",
+          "move-zeroes"
+        ]
+      },
+      {
+        "title": "Windows",
+        "items": [
+          "best-time-to-buy-and-sell-stock",
+          "longest-substring-without-repeating-characters"
+        ]
+      },
+      {
+        "title": "Stacks",
+        "items": [
+          "valid-parentheses",
+          "min-stack"
+        ]
+      },
+      {
+        "title": "Binary search",
+        "items": [
+          "binary-search",
+          "search-insert-position"
+        ]
+      },
+      {
+        "title": "Linked structures",
+        "items": [
+          "reverse-linked-list",
+          "merge-two-sorted-lists"
+        ]
+      },
+      {
+        "title": "Intervals",
+        "items": [
+          "merge-intervals",
+          "insert-interval"
+        ]
+      },
+      {
+        "title": "Trees",
+        "items": [
+          "maximum-depth-of-binary-tree",
+          "diameter-of-binary-tree"
+        ]
+      },
+      {
+        "title": "Heaps",
+        "items": [
+          "last-stone-weight",
+          "kth-largest-element-in-an-array"
+        ]
+      },
+      {
+        "title": "Grid traversal",
+        "items": [
+          "flood-fill",
+          "number-of-islands"
+        ]
+      },
+      {
+        "title": "Graph dependencies",
+        "items": [
+          "clone-graph",
+          "course-schedule"
+        ]
+      },
+      {
+        "title": "Connectivity and cost",
+        "items": [
+          "number-of-provinces",
+          "redundant-connection"
+        ]
+      },
+      {
+        "title": "Backtracking",
+        "items": [
+          "subsets",
+          "permutations"
+        ]
+      },
+      {
+        "title": "Tries and strings",
+        "items": [
+          "longest-common-prefix",
+          "implement-trie-prefix-tree"
+        ]
+      },
+      {
+        "title": "Greedy",
+        "items": [
+          "maximum-subarray",
+          "jump-game"
+        ]
+      },
+      {
+        "title": "Linear DP",
+        "items": [
+          "climbing-stairs",
+          "house-robber"
+        ]
+      },
+      {
+        "title": "Multidimensional DP",
+        "items": [
+          "unique-paths",
+          "partition-equal-subset-sum"
+        ]
+      },
+      {
+        "title": "Bits and numeric reasoning",
+        "items": [
+          "single-number",
+          "counting-bits"
+        ]
+      },
+      {
+        "title": "Simulation and APIs",
+        "items": [
+          "walking-robot-simulation",
+          "minimum-penalty-for-a-shop"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "new-grad-essentials",
+    "title": "New grad essentials",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Explain a solution",
+        "items": [
+          "two-sum",
+          "valid-palindrome",
+          "valid-parentheses",
+          "binary-search"
+        ]
+      },
+      {
+        "title": "Work with state",
+        "items": [
+          "merge-intervals",
+          "longest-substring-without-repeating-characters",
+          "lru-cache"
+        ]
+      },
+      {
+        "title": "Traverse",
+        "items": [
+          "binary-tree-level-order-traversal",
+          "number-of-islands",
+          "course-schedule"
+        ]
+      },
+      {
+        "title": "Timed pair",
+        "items": [
+          "oa1",
+          "oa2"
+        ]
+      },
+      {
+        "title": "Practical",
+        "items": [
+          "git1",
+          "bash1",
+          "sql",
+          "net"
+        ]
+      },
+      {
+        "title": "Reflect",
+        "items": [
+          "own",
+          "learn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "systems-engineering",
+    "title": "Systems engineering",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Memory",
+        "items": [
+          "buffer",
+          "alloc",
+          "os"
+        ]
+      },
+      {
+        "title": "Coordination",
+        "items": [
+          "race",
+          "pool",
+          "parallel"
+        ]
+      },
+      {
+        "title": "Transport",
+        "items": [
+          "net",
+          "dns"
+        ]
+      },
+      {
+        "title": "Persistence",
+        "items": [
+          "sql",
+          "db"
+        ]
+      },
+      {
+        "title": "Operations",
+        "items": [
+          "infra",
+          "ops"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "object-design",
+    "title": "Object design",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "State",
+        "items": [
+          "undo",
+          "cache",
+          "files"
+        ]
+      },
+      {
+        "title": "Atomic operations",
+        "items": [
+          "ledger",
+          "dispatch",
+          "book"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "architecture",
+    "title": "Architecture",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Capacity",
+        "items": [
+          "limit",
+          "jobs"
+        ]
+      },
+      {
+        "title": "State",
+        "items": [
+          "storage",
+          "stream",
+          "warehouse"
+        ]
+      },
+      {
+        "title": "Product",
+        "items": [
+          "feed",
+          "search",
+          "game"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ml-engineering",
+    "title": "ML engineering",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Math",
+        "items": [
+          "numpy",
+          "softmax",
+          "train"
+        ]
+      },
+      {
+        "title": "Experiment",
+        "items": [
+          "leak",
+          "metric",
+          "rank"
+        ]
+      },
+      {
+        "title": "Autodiff",
+        "items": [
+          "torch",
+          "grad",
+          "jax",
+          "jit"
+        ]
+      },
+      {
+        "title": "Hardware",
+        "items": [
+          "cuda",
+          "gpu",
+          "serve"
+        ]
+      },
+      {
+        "title": "Review",
+        "items": [
+          "pair3"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai-engineering",
+    "title": "AI engineering",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Grounding",
+        "items": [
+          "rag",
+          "eval"
+        ]
+      },
+      {
+        "title": "Adaptation",
+        "items": [
+          "tune",
+          "ab"
+        ]
+      },
+      {
+        "title": "Production",
+        "items": [
+          "llm",
+          "cost",
+          "guard",
+          "agent"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "quant-reasoning",
+    "title": "Quant reasoning",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Conditioning",
+        "items": [
+          "bayes",
+          "dice",
+          "heads"
+        ]
+      },
+      {
+        "title": "Processes",
+        "items": [
+          "walk",
+          "reservoir",
+          "sim"
+        ]
+      },
+      {
+        "title": "Markets",
+        "items": [
+          "corr",
+          "spread",
+          "book",
+          "stream"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai-with-review",
+    "title": "AI with review",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Debug",
+        "items": [
+          "pair2",
+          "pair3"
+        ]
+      },
+      {
+        "title": "Trust boundaries",
+        "items": [
+          "pair1",
+          "pair4"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "behavioral-stories",
+    "title": "Behavioral stories",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Decisions",
+        "items": [
+          "amb",
+          "scope",
+          "conflict"
+        ]
+      },
+      {
+        "title": "Reflection",
+        "items": [
+          "own",
+          "feedback",
+          "learn"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-assessments",
+    "title": "Mock assessments",
+    "kind": "Track",
+    "stages": [
+      {
+        "title": "Scheduling · 70 min",
+        "items": [
+          "oa1",
+          "oa2"
+        ]
+      },
+      {
+        "title": "Commerce · 70 min",
+        "items": [
+          "oa3",
+          "oa4"
+        ]
+      },
+      {
+        "title": "Markets · 70 min",
+        "items": [
+          "oa5",
+          "oa6"
+        ]
+      },
+      {
+        "title": "Throughput · 70 min",
+        "items": [
+          "oa7",
+          "oa8"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bash-practice",
+    "title": "Bash practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "bash1",
+          "bash2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "git-practice",
+    "title": "Git practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "git1",
+          "git2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "javascript-practice",
+    "title": "JavaScript practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "js1",
+          "js2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "typescript-practice",
+    "title": "TypeScript practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "ts1",
+          "ts2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c-practice",
+    "title": "C practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "c1",
+          "c2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "c++-practice",
+    "title": "C++ practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "cpp1",
+          "cpp2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rust-practice",
+    "title": "Rust practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "rust1",
+          "rust2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "java-practice",
+    "title": "Java practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "java1",
+          "java2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "go-practice",
+    "title": "Go practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "go1",
+          "go2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "python-practice",
+    "title": "Python practice",
+    "kind": "Language",
+    "stages": [
+      {
+        "title": "Explain then implement",
+        "items": [
+          "py1",
+          "py2"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "google",
+    "title": "Google",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "longest-consecutive-sequence",
+          "3sum",
+          "course-schedule",
+          "shortest-path-in-binary-matrix"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa2",
+          "oa8"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "amb"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "limit"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-google"
+        ]
+      }
+    ],
+    "note": "Engineering practice selection.",
+    "snapshotMatches": [
+      "longest-consecutive-sequence",
+      "3sum"
+    ],
+    "sourceFolder": "Google"
+  },
+  {
+    "id": "meta",
+    "title": "Meta",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "valid-palindrome-ii",
+          "minimum-remove-to-make-valid-parentheses",
+          "kth-largest-element-in-an-array",
+          "subarray-sum-equals-k"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "pair2"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "feedback"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "feed"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-meta"
+        ]
+      }
+    ],
+    "note": "AI coding pilot documented. Verify your invitation.",
+    "snapshotMatches": [
+      "valid-palindrome-ii",
+      "minimum-remove-to-make-valid-parentheses",
+      "kth-largest-element-in-an-array",
+      "subarray-sum-equals-k"
+    ],
+    "sourceFolder": "Meta"
+  },
+  {
+    "id": "apple",
+    "title": "Apple",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "group-anagrams",
+          "merge-intervals",
+          "number-of-islands",
+          "lru-cache"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "buffer",
+          "net"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "learn"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "c2",
+          "os"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-apple"
+        ]
+      }
+    ],
+    "note": "Device systems emphasis.",
+    "snapshotMatches": [
+      "group-anagrams",
+      "merge-intervals",
+      "number-of-islands",
+      "lru-cache"
+    ],
+    "sourceFolder": "Apple"
+  },
+  {
+    "id": "bloomberg",
+    "title": "Bloomberg",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "two-sum",
+          "add-two-numbers",
+          "merge-intervals",
+          "longest-substring-without-repeating-characters"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa5",
+          "cache"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "own"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "stream"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-bloomberg"
+        ]
+      }
+    ],
+    "note": "Market data engineering emphasis.",
+    "snapshotMatches": [
+      "two-sum",
+      "add-two-numbers",
+      "merge-intervals",
+      "longest-substring-without-repeating-characters"
+    ],
+    "sourceFolder": "Bloomberg"
+  },
+  {
+    "id": "airbnb",
+    "title": "Airbnb",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "house-robber",
+          "merge-k-sorted-lists",
+          "maximum-profit-in-job-scheduling",
+          "cheapest-flights-within-k-stops"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa4",
+          "db"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "conflict"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "search"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-airbnb"
+        ]
+      }
+    ],
+    "note": "Marketplace emphasis.",
+    "snapshotMatches": [
+      "house-robber",
+      "merge-k-sorted-lists",
+      "maximum-profit-in-job-scheduling",
+      "cheapest-flights-within-k-stops"
+    ],
+    "sourceFolder": "Airbnb"
+  },
+  {
+    "id": "doordash",
+    "title": "DoorDash",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "koko-eating-bananas",
+          "search-suggestions-system",
+          "binary-tree-maximum-path-sum",
+          "maximum-profit-in-job-scheduling"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa7",
+          "dispatch"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "scope"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "search"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-doordash"
+        ]
+      }
+    ],
+    "note": "Dispatch emphasis.",
+    "snapshotMatches": [
+      "koko-eating-bananas",
+      "search-suggestions-system",
+      "binary-tree-maximum-path-sum",
+      "maximum-profit-in-job-scheduling"
+    ],
+    "sourceFolder": "DoorDash"
+  },
+  {
+    "id": "roblox",
+    "title": "Roblox",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "reorganize-string",
+          "course-schedule-ii",
+          "task-scheduler",
+          "implement-trie-prefix-tree"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa2",
+          "oa8"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "amb"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "game"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-roblox"
+        ]
+      }
+    ],
+    "note": "Multiplayer emphasis.",
+    "snapshotMatches": [
+      "reorganize-string",
+      "course-schedule-ii",
+      "task-scheduler",
+      "implement-trie-prefix-tree"
+    ],
+    "sourceFolder": "Roblox"
+  },
+  {
+    "id": "stripe",
+    "title": "Stripe",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "minimum-penalty-for-a-shop",
+          "merge-intervals",
+          "cheapest-flights-within-k-stops",
+          "time-based-key-value-store"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa3",
+          "ledger"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "own"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "pair4"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-stripe"
+        ]
+      }
+    ],
+    "note": "Payments emphasis. AI review is optional rehearsal.",
+    "snapshotMatches": [
+      "minimum-penalty-for-a-shop",
+      "merge-intervals",
+      "cheapest-flights-within-k-stops"
+    ],
+    "sourceFolder": "Stripe"
+  },
+  {
+    "id": "snowflake",
+    "title": "Snowflake",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "find-all-anagrams-in-a-string",
+          "course-schedule-ii",
+          "parallel-courses-iii",
+          "minimum-window-substring"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "sql",
+          "parallel"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "learn"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "warehouse"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-snowflake"
+        ]
+      }
+    ],
+    "note": "Data infrastructure emphasis.",
+    "snapshotMatches": [
+      "find-all-anagrams-in-a-string",
+      "course-schedule-ii",
+      "parallel-courses-iii",
+      "minimum-window-substring"
+    ],
+    "sourceFolder": "Snowflake"
+  },
+  {
+    "id": "nvidia",
+    "title": "NVIDIA",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "group-anagrams",
+          "search-in-rotated-sorted-array",
+          "merge-k-sorted-lists",
+          "lru-cache"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "alloc",
+          "parallel",
+          "cpp2"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "learn"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "cuda",
+          "gpu"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-nvidia"
+        ]
+      }
+    ],
+    "note": "Systems first. GPU extension for relevant roles.",
+    "snapshotMatches": [
+      "group-anagrams",
+      "search-in-rotated-sorted-array",
+      "merge-k-sorted-lists",
+      "lru-cache"
+    ],
+    "sourceFolder": "Nvidia"
+  },
+  {
+    "id": "databricks",
+    "title": "Databricks",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "find-all-anagrams-in-a-string",
+          "time-based-key-value-store",
+          "rotting-oranges",
+          "shortest-path-in-binary-matrix"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "files",
+          "pool"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "conflict"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "jobs",
+          "warehouse"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-databricks"
+        ]
+      }
+    ],
+    "note": "Broad backend guide includes implementation and systems.",
+    "snapshotMatches": [
+      "find-all-anagrams-in-a-string",
+      "time-based-key-value-store",
+      "rotting-oranges",
+      "shortest-path-in-binary-matrix"
+    ],
+    "sourceFolder": "Databricks"
+  },
+  {
+    "id": "openai",
+    "title": "OpenAI",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "rotting-oranges",
+          "time-based-key-value-store",
+          "design-memory-allocator",
+          "lru-cache"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "cache",
+          "pool"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "feedback"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "llm",
+          "eval",
+          "guard"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-openai"
+        ]
+      }
+    ],
+    "note": "AI serving extension for relevant roles.",
+    "snapshotMatches": [
+      "rotting-oranges",
+      "time-based-key-value-store",
+      "design-memory-allocator",
+      "lru-cache"
+    ],
+    "sourceFolder": "OpenAI"
+  },
+  {
+    "id": "jane-street",
+    "title": "Jane Street",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "add-two-numbers",
+          "design-a-text-editor",
+          "lru-cache",
+          "number-of-orders-in-the-backlog"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "undo",
+          "book"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "amb"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "dice",
+          "walk"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-jane-street"
+        ]
+      }
+    ],
+    "note": "Collaborative coding first. Probability extension for quant roles.",
+    "snapshotMatches": [
+      "add-two-numbers",
+      "design-a-text-editor",
+      "lru-cache",
+      "number-of-orders-in-the-backlog"
+    ],
+    "sourceFolder": "Jane Street"
+  },
+  {
+    "id": "two-sigma",
+    "title": "Two Sigma",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "random-pick-with-weight",
+          "number-of-islands",
+          "merge-k-sorted-lists",
+          "parallel-courses-iii"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa5",
+          "reservoir"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "learn"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "leak",
+          "sim"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-two-sigma"
+        ]
+      }
+    ],
+    "note": "Engineering first. Statistics extension for research roles.",
+    "snapshotMatches": [
+      "random-pick-with-weight",
+      "number-of-islands",
+      "merge-k-sorted-lists",
+      "parallel-courses-iii"
+    ],
+    "sourceFolder": "Two Sigma"
+  },
+  {
+    "id": "citadel",
+    "title": "Citadel",
+    "kind": "Company",
+    "stages": [
+      {
+        "title": "Coding",
+        "items": [
+          "time-based-key-value-store",
+          "sliding-window-maximum",
+          "find-median-from-data-stream",
+          "number-of-orders-in-the-backlog"
+        ]
+      },
+      {
+        "title": "Applied practice",
+        "items": [
+          "oa6",
+          "book"
+        ]
+      },
+      {
+        "title": "Project discussion",
+        "items": [
+          "own"
+        ]
+      },
+      {
+        "title": "Optional role extension",
+        "items": [
+          "cpp2",
+          "stream"
+        ]
+      },
+      {
+        "title": "Stretch scenario",
+        "items": [
+          "case-citadel"
+        ]
+      }
+    ],
+    "note": "Campus coding focus. Low latency extension.",
+    "snapshotMatches": [
+      "time-based-key-value-store",
+      "sliding-window-maximum",
+      "find-median-from-data-stream",
+      "number-of-orders-in-the-backlog"
+    ],
+    "sourceFolder": "Citadel"
+  }
+]
