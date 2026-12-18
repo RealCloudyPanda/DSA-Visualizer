@@ -22,7 +22,7 @@ export function Player() {
   const [playing, setPlaying] = useState(false)
   const [speed, setSpeed] = useState(2)
   const [filter, setFilter] = useState('')
-  const pending = useRef<{ input: string | null; step: number } | null>(null)
+  const pending = useRef<{ id: string; input: string | null; step: number } | null>(null)
   const reduced = useReducedMotion()
 
   const run = useCallback((a: Algo, text: string, at = 0) => {
@@ -44,7 +44,7 @@ export function Player() {
   useEffect(() => {
     const read = () => {
       const l = parseLegacyHash(window.location.hash, known)
-      if (l) { pending.current = { input: l.input, step: l.step }; setId(l.id) }
+      if (l) { pending.current = l; setId(l.id) }
     }
     read()
     window.addEventListener('hashchange', read)
@@ -57,8 +57,8 @@ export function Player() {
     LOADERS[id]?.().then(m => {
       if (!live) return
       const a = m.default
-      const p = pending.current
-      pending.current = null
+      const p = pending.current?.id === id ? pending.current : null
+      if (p) pending.current = null
       const text = p?.input ?? a.input
       setAlgo(a)
       setInput(text)
