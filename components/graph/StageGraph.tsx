@@ -37,7 +37,7 @@ export default function StageGraph({ stages, active, onSelect }: { stages: Graph
   return (
     <ReactFlow nodes={nodes} edges={edges} nodeTypes={nodeTypes} fitView fitViewOptions={{ padding: 0.15 }} minZoom={0.3} maxZoom={1.5}
       nodesDraggable={false} nodesConnectable={false} elementsSelectable={false} panOnScroll={false} zoomOnScroll={false} preventScrolling={false}
-      proOptions={{ hideAttribution: false }} colorMode="dark" aria-label="Stage diagram">
+      proOptions={{ hideAttribution: false }} aria-label="Stage diagram">
       <Background gap={24} size={1} color="#2a3048" />
       <Controls showInteractive={false} position="bottom-right" />
     </ReactFlow>
