@@ -46,7 +46,7 @@ export function ReviewPanel({ id, kind, onDone }: { id: string; kind: RubricKind
         <span className="mono">{verdict ? `${verdict.total}/${verdict.max} · ${verdict.passed ? 'pass' : 'not yet'} · ${verdict.strength} · revisit in ${verdict.revisitDays}d` : `${Object.keys(scores).length}/${rubric.length} scored`}</span>
         <button type="button" className="btn primary" disabled={!verdict} onClick={save}>Save review</button>
       </div>
-      {verdict && !verdict.passed && <p className="small">{verdict.gate}</p>}
+      {verdict?.gate && <p className="small">{verdict.gate}</p>}
       {saved && <p className="notice info" role="status">{saved}</p>}
     </section>
   )
