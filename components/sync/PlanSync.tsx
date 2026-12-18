@@ -5,6 +5,7 @@ import { useTRPCClient } from '@/lib/trpc/client'
 import { plansStore, setSync, syncStore } from '@/lib/store/plans'
 import { prefsStore } from '@/lib/store/session'
 import { uid } from '@/lib/plans/ops'
+import { useOnline } from '@/components/hooks/useOnline'
 import type { Plan } from '@/lib/plans/schema'
 
 const MAX_AUTO = 3
@@ -19,11 +20,12 @@ export function PlanSync() {
   const plans = plansStore.use()
   const sync = syncStore.use()
   const prefs = prefsStore.use()
+  const online = useOnline()
   const inflight = useRef(new Set<string>())
   const timers = useRef(new Map<string, ReturnType<typeof setTimeout>>())
 
   useEffect(() => {
-    if (!prefs.sync) return
+    if (!prefs.sync || !online) return
     for (const plan of Object.values(plans)) {
       const s = sync[plan.id]
       if (s?.state === 'conflict') continue
@@ -47,14 +49,15 @@ export function PlanSync() {
         setSync(plan.id, { state: latest && latest.updatedAt !== plan.updatedAt ? 'local' : 'saved', serverRevision: res.revision, mutationId: null, attempts: 0, syncedAt: plan.updatedAt, message: undefined })
       } catch (e) {
         const code = codeOf(e)
-        if (code === 'CONFLICT') setSync(plan.id, { state: 'conflict', mutationId: null, message: 'This roadmap changed on the server since your last sync.' })
+        if (!navigator.onLine) setSync(plan.id, { state: 'local', message: undefined })
+        else if (code === 'CONFLICT') setSync(plan.id, { state: 'conflict', mutationId: null, message: 'This roadmap changed on the server since your last sync.' })
         else if (code === 'NOT_FOUND') setSync(plan.id, { state: 'local', serverRevision: null, mutationId: null })
         else setSync(plan.id, { state: 'error', attempts: (prev?.attempts ?? 0) + 1, message: code === 'BAD_REQUEST' ? 'The server rejected this roadmap.' : 'Could not reach the server.' })
       } finally {
         inflight.current.delete(plan.id)
       }
     }
-  }, [plans, sync, prefs.sync, client])
+  }, [plans, sync, prefs.sync, online, client])
 
   useEffect(() => () => { for (const t of timers.current.values()) clearTimeout(t) }, [])
   return null
