@@ -23,11 +23,11 @@ All screenshots are in [docs/screenshots](docs/screenshots), captured at 1440 px
   - LeetCode problems open on LeetCode in a new tab. Each question links to a NeetCode or YouTube walkthrough search.
   - Code questions get a plain-text scratchpad. Design, behavioral, trivia and AI-assisted questions get structured worksheets.
 - **Patterns.** Original templates for each pattern: when to reach for it, the invariant, a skeleton and pitfalls.
-- **Your roadmaps.** A full editor: create from a template, copy, or import. You can rename items, reorder them by drag and drop or the keyboard, move them between sections, mark sections optional, undo and redo, export and import JSON, and archive or delete. Roadmaps sync to the server when it is enabled, with conflict handling.
+- **Your roadmaps.** A full editor: create from a template, copy, or import. You can rename items, reorder them by drag and drop or the keyboard, move them between sections, mark sections optional, undo and redo, export and import JSON, and archive or delete. Roadmaps sync to the server when it is enabled, with conflict handling. Offline edits stay on the device and sync when the connection returns.
 - **Mock assessments.** Two problems and a 70-minute timer, with a warning at 5 minutes. When time runs out the attempt freezes as a read-only snapshot, and only then do the checks and rubric unlock. An untimed practice mode is also available.
 - **Rubric.** Each criterion scores 0 to 2. A pass needs at least 6 of 8 with no zero on a gating criterion. You pick a revisit in 1, 3 or 7 days.
 - **AI drill.** AI-assisted questions come with an inert code fixture to review. Nothing calls a model.
-- **Visualizer.** 52 algorithms with play, step, scrub and speed controls, highlighted code, live variables, custom input, and shareable links that open at a given step. The old `#id` links still work.
+- **Visualizer.** 52 algorithms with play, step, scrub and speed controls, swipe to step on touch screens, highlighted code, live variables, custom input, and shareable links that open at a given step. The old `#id` links still work.
 - **Settings.**
   - Toggle server sync, set ambient volume, step sounds and motion.
   - Check storage health, export all data, import data from the legacy app, or erase local data.
@@ -61,23 +61,28 @@ npm run legacy:build      # builds dist/ for GitHub Pages
 
 | Variable | Purpose |
 |---|---|
-| `NIGHTSHIFT_SESSION_SECRET` | Required in production for server sync. Must be at least 32 characters. It signs the anonymous guest cookie. Public catalog reads work without it. |
+| `NIGHTSHIFT_SESSION_SECRET` | Required in production for server sync. Must be at least 32 characters. It signs the anonymous guest cookie. Public catalog reads work without it. CI and Playwright use a throwaway value. |
 | `DATABASE_URL` | Postgres for synced roadmaps. If it is unset, embedded PGlite is used. |
 | `NIGHTSHIFT_PGLITE_DIR` | Where PGlite stores its data. If it is unset, the data lives in memory. |
 
 ## Measured performance
 
-These numbers are from a local production build (`next start`) in headless Chromium on a desktop machine, with a cold cache and no throttling. Real networks will be slower.
+Lighthouse 12, mobile preset (simulated 150 ms RTT, 1.6 Mbps down, 4× CPU slowdown), against `next start` on a local production build. Each row is the median of three runs.
 
-| Page | TTFB | FCP | Load | Transferred |
+| Page | Score | LCP | TBT | CLS |
 |---|---|---|---|---|
-| `/` | 29 ms | 152 ms | 178 ms | 295 KB |
-| `/questions` | 6 ms | 56 ms | 87 ms | 430 KB |
-| `/questions/two-sum` | 73 ms | 168 ms | 188 ms | 355 KB |
-| `/visualizer` | 4 ms | 76 ms | 95 ms | 552 KB |
-| `/roadmaps` | 6 ms | 60 ms | 84 ms | 341 KB |
+| `/` | 92 | 3.3 s | 24 ms | 0 |
+| `/questions` | 90 | 3.5 s | 119 ms | 0 |
+| `/questions/two-sum` | 95 | 2.8 s | 59 ms | 0 |
+| `/roadmaps/google` | 89 | 2.8 s | 323 ms | 0 |
+| `/visualizer` | 95 | 3.0 s | 27 ms | 0 |
 
-Client chunks total 1.9 MB uncompressed across all routes. Of the 50 routes, all but the API are prerendered.
+Against the kit budgets:
+
+- **CLS ≤ 0.1 and TBT ≤ 200 ms** are met everywhere except TBT on the React Flow roadmap pages.
+- **LCP ≤ 2.5 s is missed** on every page. Most of the time goes to render delay under the 4× CPU slowdown; unthrottled desktop LCP is under 200 ms.
+- **Initial JS ≤ 170 KB is missed.** Home ships about 215 KB compressed. React DOM, the Next runtime and zod account for most of it. GSAP and Lenis load after first paint, and the simulators are not part of the home bundle (an e2e test checks this).
+- `/questions` renders its list on the client because the URL filters read `useSearchParams`, so its LCP waits for hydration.
 
 ## Hosting
 
@@ -96,7 +101,7 @@ GitHub Pages serves the legacy Vite visualizer. `deploy.yml` builds it with `npm
 - **No code runs.** Scratchpads are plain text and nothing grades your solution. The app never claims a test passed.
 - **Scores are your own.** Rubric scores come from you, and self-checks are a standard to compare against, not an answer key.
 - **Progress is stored per device** in localStorage (`ns:v1:` keys). Only your roadmaps sync to the server, and only when sync is enabled. Use Settings › Export to back up your data.
-- **Company roadmaps** are practice selections based on dated public research notes, not known live interview questions.
+- **Company roadmaps** are practice selections based on dated public research notes, not known live interview questions. Each page shows why the company is listed, with the source and date of its pay data.
 - **The visualize button** only appears on questions with a verified visualizer mapping.
 
 ## Credits
