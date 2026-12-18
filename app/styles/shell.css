@@ -1,4 +1,4 @@
-.site-header { position: sticky; top: 0; z-index: 50; height: var(--header); background: #0c0e19cc; backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); border-bottom: 1px solid #ffffff0d }
+.site-header { position: sticky; top: 0; z-index: 50; height: var(--header); background: #0c0e19f2; backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); border-bottom: 1px solid #ffffff0d }
 .header-row { height: 100%; display: flex; align-items: center; gap: 24px }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 750; letter-spacing: -.03em; font-size: 18px; min-height: 44px }
 .brand img { border-radius: 8px }
