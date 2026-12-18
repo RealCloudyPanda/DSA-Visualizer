@@ -1,0 +1,24 @@
+.reader { padding-top: 28px }
+.reader-head { padding-bottom: 20px; border-bottom: 1px solid var(--line-soft); margin-bottom: 24px }
+.reader-head h1 { font-size: clamp(30px, 4.5vw, 48px) }
+.reader-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start }
+.reader-side { position: sticky; top: calc(var(--header) + 16px) }
+.prompt { font-size: 18px; color: var(--text); max-width: 70ch }
+.statusbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap }
+.sm-select { min-height: 36px; padding: 4px 10px; width: auto }
+.check-text { color: var(--text); font-size: 16px; max-width: 70ch }
+.crit { border: 0; margin: 0; padding: 0; display: grid; gap: 8px }
+.crit-levels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px }
+.level { display: grid; grid-template-columns: auto 1fr; gap: 4px 8px; align-items: start; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); cursor: pointer; font-size: 13px; color: var(--muted); min-height: 44px; transition: border-color .2s, background .2s }
+.level input { position: absolute; opacity: 0; pointer-events: none }
+.level .mono { color: var(--text); font-size: 15px }
+.level.on { border-color: var(--cyan); background: #82e1ff10; color: var(--text) }
+.level:has(input:focus-visible) { box-shadow: var(--focus) }
+.codeblock { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #0e1120 }
+.codeblock-head { padding: 4px 6px 4px 12px; border-bottom: 1px solid var(--line-soft) }
+.codeblock pre { margin: 0; padding: 14px; overflow: auto; max-height: 460px; font: 13px/1.6 var(--mono); color: #d7defa }
+@media (max-width: 960px) {
+  .reader-grid { grid-template-columns: 1fr }
+  .reader-side { position: static }
+  .crit-levels { grid-template-columns: 1fr }
+}
