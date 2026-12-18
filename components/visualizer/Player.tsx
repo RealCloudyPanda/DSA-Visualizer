@@ -2,7 +2,8 @@
 
 import Link from 'next/link'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useReducedMotion } from 'motion/react'
+import { useReduced } from '@/components/hooks/useReduced'
+import { prefsStore } from '@/lib/store/session'
 import type { Algo, Frame } from '@/legacy/src/core'
 import { LOADERS, VISUALIZERS } from '@/lib/visualizers/manifest'
 import { MAX_INPUT, clampStep, legacyHash, parseLegacyHash } from '@/lib/visualizers/hash'
@@ -23,7 +24,23 @@ export function Player() {
   const [speed, setSpeed] = useState(2)
   const [filter, setFilter] = useState('')
   const pending = useRef<{ id: string; input: string | null; step: number } | null>(null)
-  const reduced = useReducedMotion()
+  const reduced = useReduced()
+  const { sfx } = prefsStore.use()
+  const audio = useRef<AudioContext | null>(null)
+
+  useEffect(() => {
+    if (!sfx || !frames.length) return
+    try {
+      const ctx = audio.current ??= new AudioContext()
+      const o = ctx.createOscillator(), g = ctx.createGain()
+      o.frequency.value = 320 + 480 * (step / Math.max(1, frames.length - 1))
+      g.gain.setValueAtTime(0.04, ctx.currentTime)
+      g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 0.08)
+      o.connect(g).connect(ctx.destination)
+      o.start()
+      o.stop(ctx.currentTime + 0.09)
+    } catch { audio.current = null }
+  }, [step, sfx, frames.length])
 
   const run = useCallback((a: Algo, text: string, at = 0) => {
     setPlaying(false)
