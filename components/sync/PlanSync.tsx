@@ -52,7 +52,7 @@ export function PlanSync() {
         if (!navigator.onLine) setSync(plan.id, { state: 'local', message: undefined })
         else if (code === 'CONFLICT') setSync(plan.id, { state: 'conflict', mutationId: null, message: 'This roadmap changed on the server since your last sync.' })
         else if (code === 'NOT_FOUND') setSync(plan.id, { state: 'local', serverRevision: null, mutationId: null })
-        else setSync(plan.id, { state: 'error', attempts: (prev?.attempts ?? 0) + 1, message: code === 'BAD_REQUEST' ? 'The server rejected this roadmap.' : 'Could not reach the server.' })
+        else setSync(plan.id, { state: 'error', attempts: (prev?.attempts ?? 0) + 1, message: code === 'BAD_REQUEST' ? 'The server rejected this roadmap.' : code ? 'The server could not save this roadmap. Your copy is safe on this device.' : 'Could not reach the server.' })
       } finally {
         inflight.current.delete(plan.id)
       }
