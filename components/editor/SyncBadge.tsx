@@ -6,6 +6,7 @@ import { savePlan, setSync, syncStore } from '@/lib/store/plans'
 import { prefsStore } from '@/lib/store/session'
 import { duplicate } from '@/lib/plans/ops'
 import type { Plan } from '@/lib/plans/schema'
+import { useOnline } from '@/components/hooks/useOnline'
 
 const LABEL = { local: 'Saved on this device', pending: 'Syncing…', saved: 'Synced', error: 'Sync failed', conflict: 'Sync conflict' } as const
 
@@ -15,9 +16,11 @@ export function SyncBadge({ plan }: { plan: Plan }) {
   const s = syncStore.use()[plan.id]
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState('')
+  const online = useOnline()
 
   if (!prefs.sync) return <span className="tag" role="status">Saved on this device</span>
   const state = s?.state ?? 'local'
+  if (!online && state !== 'saved' && state !== 'conflict') return <span className="tag sync-local" role="status">Offline · saved on this device, will sync when you reconnect</span>
 
   const reloadServer = async () => {
     setBusy(true)
