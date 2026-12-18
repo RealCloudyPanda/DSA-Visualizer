@@ -1,8 +1,9 @@
 import { createStore } from './create'
 import { isRecord } from './storage'
-import { planSchema, type Plan } from '@/lib/plans/schema'
+import type { Plan } from '@/lib/plans/schema'
+import { isPlan } from '@/lib/plans/guard'
 
-const validPlans = (v: unknown): v is Record<string, Plan> => isRecord(v) && Object.values(v).every(p => planSchema.safeParse(p).success)
+const validPlans = (v: unknown): v is Record<string, Plan> => isRecord(v) && Object.values(v).every(isPlan)
 export const plansStore = createStore<Record<string, Plan>>('plans', {}, validPlans)
 
 export type SyncState = { state: 'local' | 'pending' | 'saved' | 'error' | 'conflict'; serverRevision: number | null; mutationId: string | null; message?: string; attempts?: number; syncedAt?: number }
