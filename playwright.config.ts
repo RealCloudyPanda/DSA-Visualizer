@@ -12,5 +12,5 @@ export default defineConfig({
     { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1440, height: 900 } } },
     { name: 'mobile', use: { ...devices['Pixel 7'], viewport: { width: 390, height: 844 } } },
   ],
-  webServer: { command: `npx next start -p ${port}`, url: `http://localhost:${port}`, reuseExistingServer: !process.env.CI, timeout: 120_000 },
+  webServer: { command: `npx next start -p ${port}`, url: `http://localhost:${port}`, reuseExistingServer: !process.env.CI, env: { NIGHTSHIFT_SESSION_SECRET: process.env.NIGHTSHIFT_SESSION_SECRET ?? 'local-e2e-secret-that-is-at-least-32-chars' }, timeout: 120_000 },
 })
