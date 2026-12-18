@@ -30,7 +30,7 @@ export function Switcher({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup
       <div className="switcher">
         <div className="tabs" role="tablist" aria-label="Roadmap groups">
           {TABS.map(t => (
-            <button key={t.key} type="button" role="tab" className="chip" aria-selected={!query && tab === t.key} aria-pressed={!query && tab === t.key} onClick={() => { setTab(t.key); setQ('') }}>
+            <button key={t.key} type="button" role="tab" className="chip" aria-selected={!query && tab === t.key} onClick={() => { setTab(t.key); setQ('') }}>
               {t.label} <span className="mono">{roadmaps.filter(r => r.kind === t.key).length}</span>
             </button>
           ))}
