@@ -7,6 +7,7 @@ import { SmoothScroll } from '@/components/SmoothScroll'
 import { SilkPointer } from '@/components/SilkPointer'
 import { TrpcProvider } from '@/lib/trpc/client'
 import { LegacyMigration } from '@/components/LegacyMigration'
+import { PlanSync } from '@/components/sync/PlanSync'
 
 export const metadata: Metadata = {
   title: { default: 'Nightshift', template: '%s · Nightshift' },
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Header />
           <main id="main" tabIndex={-1}>{children}</main>
           <Footer />
+          <PlanSync />
         </TrpcProvider>
         <SmoothScroll />
         <SilkPointer />
