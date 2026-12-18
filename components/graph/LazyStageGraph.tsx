@@ -12,9 +12,11 @@ export function LazyStageGraph(props: { stages: GraphStage[]; active: number | n
   useEffect(() => {
     const el = ref.current
     if (!el) return
-    const io = new IntersectionObserver(([e]) => { if (e?.isIntersecting) { setShow(true); io.disconnect() } }, { rootMargin: '200px' })
+    let idle = 0
+    const later = (fn: () => void) => (typeof window.requestIdleCallback === 'function' ? window.requestIdleCallback(fn, { timeout: 2000 }) : Number(globalThis.setTimeout(fn, 300)))
+    const io = new IntersectionObserver(([e]) => { if (e?.isIntersecting) { io.disconnect(); idle = later(() => setShow(true)) } }, { rootMargin: '200px' })
     io.observe(el)
-    return () => io.disconnect()
+    return () => { io.disconnect(); if (typeof window.cancelIdleCallback === 'function') window.cancelIdleCallback(idle); else globalThis.clearTimeout(idle) }
   }, [])
   return <div ref={ref} className="tree-wrap">{show && <StageGraph {...props} />}</div>
 }
