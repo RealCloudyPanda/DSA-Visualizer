@@ -1,7 +1,6 @@
 'use client'
 
 import Link from 'next/link'
-import { motion, useReducedMotion } from 'motion/react'
 import { progressStore } from '@/lib/store/progress'
 import { roadProgress, pct, hours } from '@/lib/progress'
 import type { QLookup, RoadmapLite } from '@/lib/catalog/lite'
@@ -17,7 +16,6 @@ const FEATURED: { id: string; role: string; blurb: string }[] = [
 
 export function Choices({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup: QLookup }) {
   const progress = progressStore.use()
-  const reduce = useReducedMotion()
   return (
     <section className="wrap" aria-label="Start a roadmap">
       <div className="choices">
@@ -26,14 +24,14 @@ export function Choices({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup:
           if (!r) return null
           const p = roadProgress(r.stages, progress, lookup)
           return (
-            <motion.div key={f.id} initial={reduce ? false : { opacity: 0, y: 16 }} whileInView={reduce ? undefined : { opacity: 1, y: 0 }} viewport={{ once: true, margin: '-40px' }} transition={{ duration: 0.6, delay: i * 0.05 }}>
+            <div key={f.id} className="rise" style={{ '--i': i } as React.CSSProperties}>
               <Link href={`/roadmaps/${r.id}`} className="card choice">
                 <span className="row between"><span className="tag cyan">{f.role}</span><span className="meta mono">{r.count} q · {hours(r.minutes)}</span></span>
                 <h3>{r.title}</h3>
                 <p style={{ fontSize: 14 }}>{f.blurb}</p>
                 <span className="bar" aria-hidden="true"><i style={{ width: `${pct(p.coreDone, p.coreTotal)}%` }} /></span>
               </Link>
-            </motion.div>
+            </div>
           )
         })}
       </div>
