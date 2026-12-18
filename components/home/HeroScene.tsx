@@ -17,25 +17,12 @@ export function HeroScene({ variant }: { variant: 'wide' | 'narrow' }) {
   useEffect(() => {
     const el = root.current
     if (!el || !motionOk) return
-    let ctx: { revert: () => void } | undefined
-    let gone = false
-    import('gsap').then(({ default: gsap }) => {
-      if (gone) return
-      ctx = gsap.context(() => {
-      const tl = gsap.timeline({ repeat: -1 })
-      tl.fromTo('.halo', { opacity: 0.35, scale: 0.94 }, { opacity: 0.75, scale: 1.06, duration: 4.5, ease: 'sine.inOut', yoyo: true, repeat: 1 }, 0)
-      gsap.utils.toArray<SVGPathElement>('.steam path').forEach((p, i) => {
-        tl.fromTo(p, { opacity: 0, y: 6, scaleY: 0.85 }, { opacity: 0.55, y: -4, scaleY: 1, duration: 2.6, ease: 'sine.out' }, i * 1.4)
-          .to(p, { opacity: 0, y: -16, duration: 2.4, ease: 'sine.in' }, i * 1.4 + 2.6)
-      })
-      const io = new IntersectionObserver(([e]) => { if (e?.isIntersecting && !document.hidden) tl.play(); else tl.pause() })
-      io.observe(el)
-      const onVis = () => { if (document.hidden) tl.pause(); else tl.play() }
-      document.addEventListener('visibilitychange', onVis)
-      return () => { io.disconnect(); document.removeEventListener('visibilitychange', onVis) }
-      }, el)
-    })
-    return () => { gone = true; ctx?.revert() }
+    let seen = false
+    const sync = () => { if (seen && !document.hidden) el.dataset.play = ''; else delete el.dataset.play }
+    const io = new IntersectionObserver(([e]) => { seen = Boolean(e?.isIntersecting); sync() })
+    io.observe(el)
+    document.addEventListener('visibilitychange', sync)
+    return () => { io.disconnect(); document.removeEventListener('visibilitychange', sync); delete el.dataset.play }
   }, [motionOk])
 
   return (
