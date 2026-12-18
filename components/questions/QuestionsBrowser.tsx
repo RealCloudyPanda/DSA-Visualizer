@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { usePathname, useRouter, useSearchParams } from 'next/navigation'
+import { usePathname } from 'next/navigation'
 import { useDeferredValue, useEffect, useMemo, useState } from 'react'
 import { FilterBar } from './FilterBar'
 import { useScrollRestore } from './useScrollRestore'
@@ -11,12 +11,10 @@ import type { QuestionMeta } from '@/lib/catalog/types'
 
 const PAGE = 40
 
-export function QuestionsBrowser({ questions, roadmaps, languages }: { questions: QuestionMeta[]; roadmaps: { id: string; title: string; kind: string }[]; languages: string[] }) {
-  const router = useRouter()
+export function QuestionsBrowser({ questions, roadmaps, languages, initial }: { questions: QuestionMeta[]; roadmaps: { id: string; title: string; kind: string }[]; languages: string[]; initial: string }) {
   const pathname = usePathname()
-  const params = useSearchParams()
-  const [f, setF] = useState<Filters>(() => parseFilters(new URLSearchParams(params.toString())))
-  const [limit, setLimit] = useState(() => Math.max(PAGE, Math.min(1000, Number(params.get('n')) || PAGE)))
+  const [f, setF] = useState<Filters>(() => parseFilters(new URLSearchParams(initial)))
+  const [limit, setLimit] = useState(() => Math.max(PAGE, Math.min(1000, Number(new URLSearchParams(initial).get('n')) || PAGE)))
   const progress = progressStore.use()
   const index = useMemo(() => buildIndex(questions), [questions])
   const deferred = useDeferredValue(f)
@@ -31,10 +29,10 @@ export function QuestionsBrowser({ questions, roadmaps, languages }: { questions
       const qs = new URLSearchParams(key)
       if (limit > PAGE) qs.set('n', String(limit))
       const s = qs.toString()
-      if (s !== params.toString()) router.replace(s ? `${pathname}?${s}` : pathname, { scroll: false })
+      if (s !== window.location.search.replace(/^\?/, '')) window.history.replaceState(window.history.state, '', s ? `${pathname}?${s}` : pathname)
     }, 200)
     return () => clearTimeout(t)
-  }, [key, limit, pathname, router, params])
+  }, [key, limit, pathname])
 
   useScrollRestore(`questions?${key}`, true)
   const set = (next: Filters) => { setF(next); setLimit(PAGE) }
