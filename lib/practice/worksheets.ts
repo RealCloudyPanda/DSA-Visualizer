@@ -1,7 +1,8 @@
 import type { Format } from '@/lib/catalog/types'
+import { DRILL_FIELDS } from './drill'
 
 export type Field = { key: string; label: string; hint: string; rows?: number }
-export type Workspace = { kind: 'code' | 'worksheet' | 'recall'; fields: Field[]; external: boolean }
+export type Workspace = { kind: 'code' | 'worksheet' | 'recall'; fields: Field[]; external: boolean; drill?: boolean }
 
 const DESIGN: Field[] = [
   { key: 'requirements', label: 'Requirements', hint: 'Functional scope, scale numbers, latency and consistency targets.' },
@@ -25,12 +26,15 @@ const REASONING: Field[] = [
   { key: 'checks', label: 'Sanity checks', hint: 'Limits, edge cases or a quick simulation you would run.' },
 ]
 
+const DRILL: Field[] = DRILL_FIELDS.map(f => ({ key: f.key, label: f.label, hint: f.hint, rows: f.key === 'diff' || f.key === 'proposal' ? 8 : 4 }))
+
 const RECALL: Field[] = [{ key: 'recall', label: 'Answer from memory', hint: 'Write what you know before revealing the check.', rows: 6 }]
 
 export function workspaceFor(format: Format): Workspace {
   switch (format) {
     case 'LeetCode': return { kind: 'code', fields: [], external: true }
-    case 'Practical coding': case 'AI-assisted': case 'Mock OA': case 'Low-level design': return { kind: 'code', fields: [], external: false }
+    case 'AI-assisted': return { kind: 'worksheet', fields: DRILL, external: false, drill: true }
+    case 'Practical coding': case 'Mock OA': case 'Low-level design': return { kind: 'code', fields: [], external: false }
     case 'System design': case 'Systems': case 'AI systems': return { kind: 'worksheet', fields: DESIGN, external: false }
     case 'Behavioral': return { kind: 'worksheet', fields: STORY, external: false }
     case 'Trivia': return { kind: 'recall', fields: RECALL, external: false }

@@ -11,6 +11,7 @@ import { AddToPlan } from './AddToPlan'
 import { StatusBar } from './StatusBar'
 import { Notes } from './Notes'
 import { workspaceFor } from '@/lib/practice/worksheets'
+import { DrillFixture } from './DrillFixture'
 import { rubricFor } from '@/lib/practice/review'
 import { entryOf, patchProgress, progressStore } from '@/lib/store/progress'
 import { markVisit } from '@/lib/store/session'
@@ -76,6 +77,7 @@ export function QuestionView({ q, pattern, video, next, back, from, visualizer }
 
           <section className="stack" aria-labelledby="attempt">
             <h2 id="attempt" className="h3">{ws.kind === 'code' ? 'Your attempt' : ws.kind === 'recall' ? 'Recall first' : 'Worksheet'}</h2>
+            {ws.drill && <DrillFixture />}
             {ws.kind === 'code' ? <Scratchpad id={q.id} defaultLang={q.languages[0]} /> : <Worksheet id={q.id} fields={ws.fields} />}
             <div className="row">
               <button type="button" className="btn" onClick={startReview}>I’m done · review</button>
