@@ -11,7 +11,7 @@
 .vz-scrub { flex: 1; min-width: 140px; accent-color: var(--cyan) }
 .vz-msg { min-height: 44px; padding: 10px 14px; border-radius: var(--radius); background: #342255aa; border: 1px solid #82e1ff22 }
 .vz-body { display: grid; grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr); gap: 16px; align-items: start }
-.vz-views { display: grid; gap: 12px; min-width: 0 }
+.vz-views { display: grid; gap: 12px; min-width: 0; touch-action: pan-y }
 .vz-view { margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--graphite); overflow-x: auto }
 .vz-vtitle { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin-bottom: 8px }
 .vz-arr { display: flex; gap: 3px; align-items: flex-end }

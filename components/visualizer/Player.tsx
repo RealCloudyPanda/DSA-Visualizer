@@ -20,6 +20,7 @@ export function Player() {
   const [input, setInput] = useState('')
   const [frames, setFrames] = useState<Frame[]>([])
   const [step, setStep] = useState(0)
+  const touch = useRef<{ x: number; y: number } | null>(null)
   const [err, setErr] = useState('')
   const [playing, setPlaying] = useState(false)
   const [speed, setSpeed] = useState(2)
@@ -166,7 +167,7 @@ export function Player() {
               </div>
               <p className="vz-msg" aria-live="polite">{frame.msg}</p>
               <div className="vz-body">
-                <div className="vz-views">{frame.views.map((v, i) => <FrameView key={i} v={v} />)}</div>
+                <div className="vz-views" onTouchStart={e => { const t = e.touches[0]; touch.current = t ? { x: t.clientX, y: t.clientY } : null }} onTouchEnd={e => { const s = touch.current; const t = e.changedTouches[0]; touch.current = null; if (!s || !t) return; const dx = t.clientX - s.x; if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(t.clientY - s.y) * 1.5) return; setPlaying(false); setStep(v => clampStep(v + (dx < 0 ? 1 : -1), frames.length)) }}>{frame.views.map((v, i) => <FrameView key={i} v={v} />)}</div>
                 <div className="vz-aside stack">
                   <pre className="vz-code" aria-label="Pseudocode">{algo!.code.map((l, i) => <div key={i} className={i === frame.line ? 'hl' : undefined}>{l || ' '}</div>)}</pre>
                   {frame.vars && Object.keys(frame.vars).length > 0 && (
