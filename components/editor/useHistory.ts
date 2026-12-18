@@ -9,14 +9,15 @@ const LIMIT = 50
 export function useHistory(plan: Plan | undefined) {
   const past = useRef<Plan[]>([])
   const future = useRef<Plan[]>([])
-  const [, bump] = useState(0)
+  const [size, setSize] = useState({ past: 0, future: 0 })
+  const bump = () => setSize({ past: past.current.length, future: future.current.length })
 
   const apply = useCallback((next: Plan) => {
     if (!plan || next === plan) return
     past.current = [...past.current.slice(-(LIMIT - 1)), plan]
     future.current = []
     savePlan(next)
-    bump(n => n + 1)
+    bump()
   }, [plan])
 
   const undo = useCallback(() => {
@@ -25,7 +26,7 @@ export function useHistory(plan: Plan | undefined) {
     past.current = past.current.slice(0, -1)
     future.current = [plan, ...future.current]
     savePlan({ ...prev, updatedAt: Date.now() })
-    bump(n => n + 1)
+    bump()
   }, [plan])
 
   const redo = useCallback(() => {
@@ -34,8 +35,8 @@ export function useHistory(plan: Plan | undefined) {
     future.current = future.current.slice(1)
     past.current = [...past.current, plan]
     savePlan({ ...next, updatedAt: Date.now() })
-    bump(n => n + 1)
+    bump()
   }, [plan])
 
-  return { apply, undo, redo, canUndo: past.current.length > 0, canRedo: future.current.length > 0 }
+  return { apply, undo, redo, canUndo: size.past > 0, canRedo: size.future > 0 }
 }
