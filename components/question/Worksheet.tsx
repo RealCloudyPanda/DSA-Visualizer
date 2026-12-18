@@ -6,7 +6,8 @@ import { patchField, workspaceStore, wsOf } from '@/lib/store/workspace'
 
 function FieldBox({ id, field, value }: { id: string; field: Field; value: string }) {
   const [text, setText] = useState(value)
-  useEffect(() => { setText(value) }, [value])
+  const [seen, setSeen] = useState(value)
+  if (seen !== value) { setSeen(value); setText(value) }
   useEffect(() => {
     if (text === value) return
     const t = setTimeout(() => patchField(id, field.key, text), 350)
