@@ -9,6 +9,7 @@ import { cookieHeader, issue, readCookie, verify } from './session'
 export type Context = {
   getDb: () => Promise<Db>
   owner?: string
+  cookie?: string | null
   origin: string | null
   host: string | null
   secure: boolean
@@ -19,7 +20,7 @@ export function contextFrom(req: Request, resHeaders: Headers, getDb: () => Prom
   const url = new URL(req.url)
   return {
     getDb,
-    owner: verify(readCookie(req.headers.get('cookie'))),
+    cookie: req.headers.get('cookie'),
     origin: req.headers.get('origin'),
     host: req.headers.get('x-forwarded-host') ?? req.headers.get('host'),
     secure: url.protocol === 'https:',
@@ -52,7 +53,7 @@ const sameOrigin = t.middleware(({ ctx, type, next }) => {
 })
 
 export const ownerProcedure = t.procedure.use(sameOrigin).use(mapErrors).use(async ({ ctx, next }) => {
-  let owner = ctx.owner
+  let owner = ctx.owner ?? verify(readCookie(ctx.cookie ?? null))
   if (!owner) {
     const s = issue()
     owner = s.id
