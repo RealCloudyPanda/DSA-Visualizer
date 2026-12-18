@@ -49,12 +49,12 @@ export function Settings() {
   const [wipe, setWipe] = useState(false)
   const set = (patch: Partial<typeof prefs>) => prefsStore.set(p => ({ ...p, ...patch }))
 
-  if (!mounted) return <div className="section narrow"><p className="meta">Loading settings…</p></div>
+  if (!mounted) return <div className="wrap section narrow"><p className="meta">Loading settings…</p></div>
   const u = usage()
   const health = storageHealth()
 
   return (
-    <div className="section narrow stack settings">
+    <div className="wrap section narrow stack settings">
       <nav className="crumbs meta" aria-label="Breadcrumb"><Link href="/">Roadmaps</Link> / Settings</nav>
       <h1>Settings</h1>
 

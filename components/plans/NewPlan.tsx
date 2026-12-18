@@ -49,7 +49,7 @@ export function NewPlan({ roadmaps, lookup }: { roadmaps: RoadmapLite[]; lookup:
   const groups = (['Track', 'Company', 'Language'] as const).map(k => [k, roadmaps.filter(r => r.kind === k)] as const)
 
   return (
-    <div className="section narrow stack">
+    <div className="wrap section narrow stack">
       <nav className="crumbs meta" aria-label="Breadcrumb"><Link href="/">Roadmaps</Link> / New</nav>
       <h1>New roadmap</h1>
       <p className="meta">Private roadmaps are saved in this browser. Turn on sync in settings to keep a server copy.</p>

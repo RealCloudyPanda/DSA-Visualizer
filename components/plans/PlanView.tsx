@@ -9,9 +9,9 @@ import type { QLookup } from '@/lib/catalog/lite'
 export function PlanView({ id, lookup }: { id: string; lookup: QLookup }) {
   const mounted = useMounted()
   const plan = plansStore.use()[id]
-  if (!mounted) return <div className="section"><p className="meta">Loading roadmap…</p></div>
+  if (!mounted) return <div className="wrap section"><p className="meta">Loading roadmap…</p></div>
   if (!plan) return (
-    <div className="section empty">
+    <div className="wrap section empty">
       <h1>Roadmap not found on this device</h1>
       <p className="meta">Private roadmaps live in this browser.</p>
       <Link className="btn primary" href="/roadmaps/new">Create a roadmap</Link>

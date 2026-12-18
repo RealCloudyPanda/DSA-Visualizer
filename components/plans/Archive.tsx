@@ -11,7 +11,7 @@ export function Archive() {
   const plans = archivedPlans(plansStore.use())
   const [confirm, setConfirm] = useState<string | null>(null)
   return (
-    <div className="section narrow stack">
+    <div className="wrap section narrow stack">
       <nav className="crumbs meta" aria-label="Breadcrumb"><Link href="/">Roadmaps</Link> / Archived</nav>
       <h1>Archived roadmaps</h1>
       {!mounted ? <p className="meta">Loading…</p> : plans.length === 0 ? (

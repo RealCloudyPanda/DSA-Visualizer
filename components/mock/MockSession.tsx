@@ -37,7 +37,7 @@ export function MockSession({ roadmap, roadTitle, stage, stageTitle, questions }
   useEffect(() => { if (t && t.mock !== mock) { saveMock(t.mock); setAnnounce('Time is up. Your answers are frozen.') } }, [t, mock])
   useEffect(() => { if (t?.warn && !warned.current) { warned.current = true; setAnnounce('Five minutes remaining.') } }, [t?.warn])
 
-  if (!mounted) return <div className="section"><p className="meta">Loading mock…</p></div>
+  if (!mounted) return <div className="wrap section"><p className="meta">Loading mock…</p></div>
 
   const begin = () => { warned.current = false; saveMock(startMock(key, roadmap, stage, questions.map(q => q.id))); mockDraftsStore.set(s => ({ ...s, [key]: {} })); setConfirming(false); setNow(Date.now()) }
   const restart = () => { mocksStore.set(s => { const { [key]: _old, ...rest } = s; void _old; return rest }); setConfirming(true) }
@@ -47,7 +47,7 @@ export function MockSession({ roadmap, roadTitle, stage, stageTitle, questions }
   )
 
   if (!mock && !untimed) return (
-    <div className="section narrow stack">
+    <div className="wrap section narrow stack">
       {header}
       <h1>{stageTitle}</h1>
       <p className="meta">Two problems, {MOCK_MS / 60_000} minutes. A warning appears at five minutes. When time runs out your drafts are frozen and the self-checks unlock. Nothing is executed or graded automatically.</p>
@@ -63,7 +63,7 @@ export function MockSession({ roadmap, roadTitle, stage, stageTitle, questions }
   const textFor = (id: string) => (frozen ? mock.snapshot?.[id] ?? '' : mock ? drafts[id] ?? '' : loose[id] ?? '')
 
   return (
-    <div className="section stack mock">
+    <div className="wrap section stack mock">
       {header}
       <div className="mock-bar" role="timer" aria-live="off">
         <strong>{stageTitle}</strong>

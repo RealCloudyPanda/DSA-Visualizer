@@ -120,7 +120,7 @@ export function Player() {
   const frame = frames[step]
 
   return (
-    <div className="vz section">
+    <div className="vz wrap section">
       <nav className="crumbs meta" aria-label="Breadcrumb"><Link href="/">Roadmaps</Link> / Visualizer</nav>
       <div className="vz-layout">
         <aside className="vz-side card" aria-label="Visualizers">
