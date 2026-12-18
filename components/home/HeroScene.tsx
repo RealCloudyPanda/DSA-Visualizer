@@ -3,7 +3,6 @@
 import Image from 'next/image'
 import { useEffect, useRef } from 'react'
 import { useReduced } from '@/components/hooks/useReduced'
-import gsap from 'gsap'
 
 const STEAM = [
   'M0 60 C -6 48, 6 40, 0 28 S -6 10, 0 0',
@@ -18,7 +17,11 @@ export function HeroScene({ variant }: { variant: 'wide' | 'narrow' }) {
   useEffect(() => {
     const el = root.current
     if (!el || !motionOk) return
-    const ctx = gsap.context(() => {
+    let ctx: { revert: () => void } | undefined
+    let gone = false
+    import('gsap').then(({ default: gsap }) => {
+      if (gone) return
+      ctx = gsap.context(() => {
       const tl = gsap.timeline({ repeat: -1 })
       tl.fromTo('.halo', { opacity: 0.35, scale: 0.94 }, { opacity: 0.75, scale: 1.06, duration: 4.5, ease: 'sine.inOut', yoyo: true, repeat: 1 }, 0)
       gsap.utils.toArray<SVGPathElement>('.steam path').forEach((p, i) => {
@@ -30,14 +33,15 @@ export function HeroScene({ variant }: { variant: 'wide' | 'narrow' }) {
       const onVis = () => { if (document.hidden) tl.pause(); else tl.play() }
       document.addEventListener('visibilitychange', onVis)
       return () => { io.disconnect(); document.removeEventListener('visibilitychange', onVis) }
-    }, el)
-    return () => ctx.revert()
+      }, el)
+    })
+    return () => { gone = true; ctx?.revert() }
   }, [motionOk])
 
   return (
     <div ref={root} className={`scene scene-${variant}`} aria-hidden="true">
       <div className="scene-art">
-        <Image src="/studio.webp" alt="" fill priority={variant === 'wide'} sizes={variant === 'wide' ? '(max-width: 1220px) 100vw, 1180px' : '190vw'} />
+        <Image src="/studio.webp" alt="" fill priority sizes={variant === 'wide' ? '(max-width: 760px) 1px, (max-width: 1220px) 100vw, 1180px' : '(max-width: 760px) 150vw, 1px'} />
         {motionOk && (
           <>
             <span className="halo" />
