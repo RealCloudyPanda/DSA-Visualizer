@@ -8,5 +8,6 @@ const subscribe = (fn: () => void) => { const m = window.matchMedia(Q); m.addEve
 
 export function useReduced() {
   const system = useSyncExternalStore(subscribe, () => window.matchMedia(Q).matches, () => true)
-  return system || prefsStore.use().motion === 'reduce'
+  const { motion } = prefsStore.use()
+  return system || motion === 'reduce'
 }
