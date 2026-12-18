@@ -7,6 +7,7 @@ import { SmoothScroll } from '@/components/SmoothScroll'
 import { SilkPointer } from '@/components/SilkPointer'
 import { TrpcProvider } from '@/lib/trpc/client'
 import { LegacyMigration } from '@/components/LegacyMigration'
+import { MotionPref } from '@/components/MotionPref'
 import { PlanSync } from '@/components/sync/PlanSync'
 
 export const metadata: Metadata = {
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <SmoothScroll />
         <SilkPointer />
         <LegacyMigration />
+        <MotionPref />
       </body>
     </html>
   )
