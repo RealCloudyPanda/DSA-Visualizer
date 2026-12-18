@@ -1,0 +1,31 @@
+.road { padding-top: 28px }
+.crumbs { display: flex; gap: 8px; align-items: center; font-size: 14px; color: var(--faint); margin-bottom: 18px }
+.crumbs a { color: var(--muted); text-decoration: none }
+.crumbs a:hover { color: var(--text) }
+.road-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: end; padding-bottom: 28px; border-bottom: 1px solid var(--line-soft) }
+.road-head h1 { font-size: clamp(32px, 5vw, 52px) }
+.role-note { padding: 10px 14px; border-left: 3px solid var(--violet-hi); background: #342255aa; border-radius: 0 10px 10px 0; color: var(--text); max-width: 60ch }
+.progress-line { display: grid; grid-template-columns: minmax(120px, 360px) auto; gap: 12px; align-items: center }
+.road-actions { justify-content: end }
+.road-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 440px); gap: 28px; padding-top: 28px; align-items: start }
+.road-aside { position: sticky; top: calc(var(--header) + 16px); display: grid; gap: 8px }
+.road-aside .tree-wrap { height: 520px }
+.h3 { font-size: 20px }
+.small { font-size: 14px }
+.stages { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px }
+.stage { border: 1px solid var(--line-soft); border-radius: 14px; background: #151927; padding: 0 14px }
+.stage.optional { border-style: dashed }
+.stage summary { gap: 12px }
+.stage-num { color: var(--faint); font-size: 13px }
+.stage-title { flex: 1 }
+.stage-body { padding: 4px 0 14px; display: grid; gap: 10px }
+.guide { font-size: 13px; color: var(--faint) }
+.snapshot { border-color: #ffcf7a33 }
+@media (max-width: 960px) {
+  .road-head { grid-template-columns: 1fr }
+  .road-actions { justify-content: start }
+  .road-grid { grid-template-columns: 1fr }
+  .road-aside { position: static; order: -1 }
+  .road-aside .tree-wrap { height: 380px }
+  .progress-line { grid-template-columns: 1fr }
+}
