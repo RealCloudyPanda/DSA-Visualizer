@@ -31,3 +31,8 @@ p.meta, .empty .meta { text-transform: none; letter-spacing: 0; font-family: var
   .ed-meta { align-items: flex-start }
   .move-to { max-width: 90px }
 }
+.mock-bar { position: sticky; top: calc(var(--header) + 8px); z-index: 5; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: color-mix(in srgb, var(--ink) 88%, transparent); backdrop-filter: blur(12px) }
+.clock { font-family: var(--mono); font-size: 22px; font-variant-numeric: tabular-nums; color: var(--cyan) }
+.clock.warn { color: var(--warn) }
+.clock.done { color: var(--muted); font-size: 16px }
+.mock-q .prompt { white-space: pre-wrap; color: var(--muted); line-height: 1.6 }
