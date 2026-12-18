@@ -42,3 +42,5 @@ p.meta, .empty .meta { text-transform: none; letter-spacing: 0; font-family: var
 .kv dt { color: var(--faint) }
 .kv dd { margin: 0 }
 [data-motion='reduce'] *, [data-motion='reduce'] *::before, [data-motion='reduce'] *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important }
+.method summary { font-weight: 600 }
+.method .stack { margin-top: 10px; gap: 8px }
