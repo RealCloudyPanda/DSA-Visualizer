@@ -15,7 +15,8 @@ const SPEEDS = [1600, 900, 500, 250, 120]
 
 export function Player() {
   const [id, setId] = useState<string>(VISUALIZERS[0]!.id)
-  const [algo, setAlgo] = useState<Algo | null>(null)
+  const [loaded, setLoaded] = useState<{ id: string; algo: Algo } | null>(null)
+  const algo = loaded?.id === id ? loaded.algo : null
   const [input, setInput] = useState('')
   const [frames, setFrames] = useState<Frame[]>([])
   const [step, setStep] = useState(0)
@@ -70,14 +71,13 @@ export function Player() {
 
   useEffect(() => {
     let live = true
-    setAlgo(null)
     LOADERS[id]?.().then(m => {
       if (!live) return
       const a = m.default
       const p = pending.current?.id === id ? pending.current : null
       if (p) pending.current = null
       const text = p?.input ?? a.input
-      setAlgo(a)
+      setLoaded({ id, algo: a })
       setInput(text)
       run(a, text, p?.step ?? 0)
     }).catch(() => live && setErr('This visualizer failed to load.'))
@@ -92,8 +92,7 @@ export function Player() {
 
   useEffect(() => {
     if (!playing) return
-    if (step >= frames.length - 1) { setPlaying(false); return }
-    const t = setTimeout(() => setStep(s => s + 1), reduced ? Math.max(SPEEDS[speed]!, 500) : SPEEDS[speed])
+    const t = setTimeout(() => { if (step >= frames.length - 1) setPlaying(false); else setStep(s => s + 1) }, reduced ? Math.max(SPEEDS[speed]!, 500) : SPEEDS[speed])
     return () => clearTimeout(t)
   }, [playing, step, frames.length, speed, reduced])
 
