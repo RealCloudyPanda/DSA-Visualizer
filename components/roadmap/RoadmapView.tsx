@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useEffect, useState, type ReactNode } from 'react'
 import { LazyStageGraph } from '@/components/graph/LazyStageGraph'
 import { StageList, type ViewStage } from './StageList'
 import { progressStore } from '@/lib/store/progress'
@@ -24,8 +24,8 @@ export function RoadmapView({ road, lookup }: { road: ViewRoad; lookup: QLookup 
   const p = roadProgress(road.stages.map(s => ({ title: s.optional ? `Optional ${s.title}` : s.title, items: s.items })), progress, lookup)
   const corePct = pct(p.coreDone, p.coreTotal)
   const next = p.next ? lookup[p.next] : undefined
-  const graphStages = useMemo(() => road.stages.map(s => ({ title: s.title, total: s.items.length, done: s.items.filter(id => progress[id]?.status === 'solved').length, optional: s.optional })), [road.stages, progress])
-  const onSelect = useCallback((i: number) => { setOpen(o => new Set(o).add(i)); setFocus(i) }, [])
+  const graphStages = road.stages.map(s => ({ title: s.title, total: s.items.length, done: s.items.filter(id => progress[id]?.status === 'solved').length, optional: s.optional }))
+  const onSelect = (i: number) => { setOpen(o => new Set(o).add(i)); setFocus(i) }
   const company = road.kind === 'Company'
   const core = road.stages.map((s, i) => ({ s, i })).filter(x => !x.s.optional)
   const optional = road.stages.map((s, i) => ({ s, i })).filter(x => x.s.optional)
