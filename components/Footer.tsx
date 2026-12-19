@@ -7,6 +7,7 @@ export function Footer() {
         <span>Nightshift · Interview practice</span>
         <span className="row">
           <Link href="/privacy">Privacy</Link>
+          <Link href="/terms">Terms</Link>
           <Link href="/account">Account</Link>
           <Link href="/visualizer">Visualizers</Link>
           <Link href="/settings">Settings</Link>
