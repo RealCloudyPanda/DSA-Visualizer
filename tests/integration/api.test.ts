@@ -95,6 +95,20 @@ describe('plans api', () => {
     expect(hist).toHaveLength(1)
   })
 
+  it('erases every server row for one owner and nobody else', async () => {
+    const carol = factory(ctx('carol')), dave = factory(ctx('dave'))
+    let p = blankPlan('Carol'); p = addItems(p, p.sections[0]!.id, ['two-sum'])
+    await carol.plan.create({ plan: p, mutationId: 'carol-0001' })
+    await carol.attempt.record({ id: 'attempt-carol', questionId: 'two-sum', planId: p.id, startedAt: 1, submittedAt: 2, score: 4, mode: 'practice', clientMutationId: 'att-carol-01' })
+    await dave.plan.create({ plan: blankPlan('Dave'), mutationId: 'dave-00001' })
+    await expect(factory(ctx('carol', 'https://evil.example')).plan.eraseAll({ confirm: true })).rejects.toMatchObject({ code: 'FORBIDDEN' })
+    await carol.plan.eraseAll({ confirm: true })
+    expect(await carol.plan.list()).toEqual([])
+    const { progressRepo } = await import('@/server/repo/progress')
+    expect(await progressRepo(db, id => catalog.has(id)).attempts('carol', 'two-sum')).toEqual([])
+    expect(await dave.plan.list()).toHaveLength(1)
+  })
+
   it('keeps entry removal consistent', async () => {
     let p = blankPlan('Edit')
     p = addItems(p, p.sections[0]!.id, ['two-sum', 'git1'])
