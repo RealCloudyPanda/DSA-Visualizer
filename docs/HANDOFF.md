@@ -1,6 +1,6 @@
 # Nightshift release notes
 
-Branch nightshift, December 19, 2026. Deployed to https://nightshift-smoky.vercel.app. PR #1 is green and ready, but merging needs an account with write access to RealCloudyPanda/DSA-Visualizer. The home-performance and video branches are integrated and their worktrees removed.
+Branch nightshift, December 19, 2026. Deployed to https://nightshift-smoky.vercel.app. PR #1 brings this branch into main. The home-performance and video branches are integrated and their worktrees removed.
 
 ## Product and interface review
 
