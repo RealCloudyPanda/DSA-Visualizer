@@ -1,0 +1,30 @@
+.practice-links { display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 20px; padding-block:12px; border-bottom:1px solid var(--line-soft) }
+.practice-links a, .account-link, .map-toggle summary { display:flex; align-items:center; min-height:44px; font-weight:600; color:var(--muted); text-decoration:none }
+.account-link { justify-content:center; min-width:44px }
+.practice-links a:hover, .account-link:hover, .map-toggle summary:hover { color:var(--cyan) }
+.map-toggle summary { cursor:pointer; display:list-item; line-height:44px }
+.assist { border-block-start:1px solid var(--line-soft); padding:16px 0; overflow-wrap:anywhere; min-width:0 }
+.assist summary { cursor:pointer; padding-block:10px; color:var(--cyan); font-weight:600 }
+.assist textarea { min-height:140px }
+.assist pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:260px; overflow:auto; font:14px/1.6 var(--mono) }
+.assist a { min-height:44px; display:inline-flex; align-items:center }
+.policy { max-width:760px; line-height:1.7; gap:20px }
+.policy h2 { font-size:21px; margin-top:12px }
+body .meta { text-transform:none; letter-spacing:normal }
+body .next-up { padding:0; background:none; border:0; backdrop-filter:none }
+body .next-up strong { font-size:22px }
+body .road-grid:has(.map-toggle:not([open])) { grid-template-columns:minmax(0,1fr); gap:8px }
+body .road-grid:has(.map-toggle:not([open])) .road-aside { position:static; order:-1 }
+@media(max-width:760px) {
+  body .header-row { gap:2px }
+  body .nav-link { padding-inline:6px; font-size:13px }
+  .practice-links { display:grid; grid-template-columns:1fr 1fr; gap:0 8px; font-size:14px }
+}
+@media(max-width:370px) {
+  body .nav-link { padding-inline:4px; font-size:12px }
+  body .header-row { width:calc(100% - 12px) }
+}
+
+.btn, .chip { border-radius:8px }
+.btn::before, .card::before { display:none }
+.card { border-radius:12px }

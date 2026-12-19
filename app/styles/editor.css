@@ -1,0 +1,49 @@
+p.meta, .empty .meta { text-transform: none; letter-spacing: 0; font-family: var(--sans); font-size: 14px; color: var(--muted) }
+.section.narrow { max-width: 760px; margin-inline: auto }
+.spacer { flex: 1 }
+.ed-head { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 16px }
+.ed-name { font-size: clamp(22px, 3vw, 30px); font-weight: 600; background: transparent; border-color: transparent; padding-inline: 8px }
+.ed-name:hover, .ed-name:focus { border-color: var(--line) }
+.ed-meta { align-items: flex-end; gap: 8px }
+.ed-toolbar { position: sticky; top: calc(var(--header) + 8px); z-index: 5; padding: 8px; margin-bottom: 16px; border: 1px solid var(--line-soft); border-radius: var(--radius); background: color-mix(in srgb, var(--ink) 86%, transparent); backdrop-filter: blur(12px); flex-wrap: wrap; gap: 6px }
+.ed-grid { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 24px; align-items: start }
+.ed-sections { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px }
+.ed-section { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--graphite); padding: 12px }
+.ed-section.optional { border-style: dashed }
+.ed-section-head { display: flex; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 8px; flex-wrap: wrap }
+.ed-title { flex: 1; min-width: 160px; font-weight: 600 }
+.ed-items { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; min-height: 44px }
+.ed-item { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 10px; border: 1px solid transparent; background: #ffffff06; transition: background .2s var(--ease), border-color .2s var(--ease) }
+.ed-item:hover { background: #ffffff0c }
+.ed-item.over { border-color: var(--cyan); box-shadow: inset 0 2px 0 var(--cyan) }
+.ed-item .grip { cursor: grab; color: var(--faint); user-select: none; letter-spacing: -3px }
+.ed-item-title { flex: 1; min-width: 0; display: flex; gap: 8px; align-items: center; overflow: hidden; text-overflow: ellipsis }
+.ed-empty { padding: 12px; text-align: center; border: 1px dashed var(--line); border-radius: 10px; text-transform: none; letter-spacing: 0 }
+.move-to { max-width: 120px; padding: 4px 6px; font-size: 12px }
+.ed-picker { position: sticky; top: calc(var(--header) + 70px); max-height: calc(100dvh - var(--header) - 90px); overflow: auto }
+.sync { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: flex-end }
+.sync-saved { color: var(--good) }
+.sync-error, .sync-conflict { color: var(--bad) }
+.sync-pending { color: var(--cyan) }
+@media (max-width: 900px) {
+  .ed-grid { grid-template-columns: 1fr }
+  .ed-picker { position: static; max-height: none }
+  .ed-meta { align-items: flex-start }
+  .move-to { max-width: 90px }
+}
+.mock-bar { position: sticky; top: calc(var(--header) + 8px); z-index: 5; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--radius); background: color-mix(in srgb, var(--ink) 88%, transparent); backdrop-filter: blur(12px) }
+.clock { font-family: var(--mono); font-size: 22px; font-variant-numeric: tabular-nums; color: var(--cyan) }
+.clock.warn { color: var(--warn) }
+.clock.done { color: var(--muted); font-size: 16px }
+.mock-q .prompt { white-space: pre-wrap; color: var(--muted); line-height: 1.6 }
+.switch { display: flex; gap: 10px; align-items: center; cursor: pointer }
+.switch input { width: 18px; height: 18px; accent-color: var(--cyan) }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0 }
+.kv dt { color: var(--faint) }
+.kv dd { margin: 0 }
+[data-motion='reduce'] *, [data-motion='reduce'] *::before, [data-motion='reduce'] *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important }
+.method summary { font-weight: 600 }
+.method .stack { margin-top: 10px; gap: 8px }
+input[type=file].input { padding: 6px; cursor: pointer }
+input[type=file]::file-selector-button { margin-right: 12px; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--graphite); color: var(--text); font: inherit; cursor: pointer }
+input[type=file]::file-selector-button:hover { border-color: var(--muted) }

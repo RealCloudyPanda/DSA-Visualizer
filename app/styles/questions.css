@@ -1,0 +1,20 @@
+.qpage { padding-top: 32px; min-height: 100vh }
+.page-head { display: grid; gap: 10px; margin-bottom: 24px; max-width: 70ch }
+.page-head h1 { font-size: clamp(34px, 5vw, 52px) }
+.filters { display: grid; gap: 16px; padding: 18px; border-radius: 16px; background: #141826; border: 1px solid var(--line-soft) }
+.filter-group { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; min-width: 0 }
+.filter-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; align-items: start }
+.wrap-tight { gap: 6px }
+.results-head { padding: 18px 2px 10px; min-height: 60px }
+.group-title { font-size: 18px; display: flex; gap: 10px; align-items: baseline; padding-bottom: 8px; border-bottom: 1px solid var(--line-soft); margin-bottom: 4px }
+.qlist { list-style: none; margin: 0; padding: 0; display: grid }
+.qrow { display: grid; grid-template-columns: auto minmax(0, 1.4fr) minmax(0, 1fr) auto; gap: 14px; align-items: center; min-height: 52px; padding: 6px 10px; border-radius: 10px; color: var(--text); text-decoration: none; transition: background .2s }
+.qrow:hover { background: #ffffff07 }
+.qtitle { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.qtopic { color: var(--faint); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.qtags { gap: 6px; justify-content: end; flex-wrap: nowrap }
+@media (max-width: 640px) {
+  .qrow { grid-template-columns: auto minmax(0, 1fr) auto }
+  .qtopic { display: none }
+  .filters { padding: 14px }
+}

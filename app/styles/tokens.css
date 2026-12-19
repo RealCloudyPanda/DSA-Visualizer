@@ -1,0 +1,26 @@
+:root {
+  --ink: #0c0e19;
+  --graphite: #191d2b;
+  --graphite-2: #20253a;
+  --line: #2a3048;
+  --line-soft: #222839;
+  --violet: #342255;
+  --violet-hi: #bdaaff;
+  --cyan: #82e1ff;
+  --cyan-deep: #061330;
+  --text: #f1f5ff;
+  --muted: #bfc9df;
+  --faint: #8d97b0;
+  --good: #7ee2a8;
+  --warn: #ffcf7a;
+  --bad: #ff8f8f;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --col: 1180px;
+  --header: 72px;
+  --sans: Seravek, 'Gill Sans Nova', Ubuntu, Calibri, 'DejaVu Sans', source-sans-pro, system-ui, sans-serif;
+  --mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --focus: 0 0 0 3px var(--violet-hi);
+  color-scheme: dark;
+}
