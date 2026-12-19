@@ -9,6 +9,7 @@ import { progressStore } from '@/lib/store/progress'
 import { plansStore } from '@/lib/store/plans'
 import { LOADERS } from '@/lib/visualizers/manifest'
 import { useMounted } from '@/components/hooks/useMounted'
+import { useTRPCClient } from '@/lib/trpc/client'
 
 const known = (id: string) => id in LOADERS
 
@@ -47,6 +48,15 @@ export function Settings() {
   const plans = plansStore.use()
   const [legacyMsg, setLegacyMsg] = useState('')
   const [wipe, setWipe] = useState(false)
+  const [erasing, setErasing] = useState(false)
+  const trpcClient = useTRPCClient()
+  async function eraseEverything() {
+    setErasing(true)
+    // Server copies synced from this browser go first; local data is erased even when the server is unreachable.
+    try { await trpcClient.plan.eraseAll.mutate({ confirm: true }) } catch { /* offline or sync never used */ }
+    for (const k of Object.keys(localStorage)) if (k.startsWith(NS)) localStorage.removeItem(k)
+    location.reload()
+  }
   const set = (patch: Partial<typeof prefs>) => prefsStore.set(p => ({ ...p, ...patch }))
 
   if (!mounted) return <div className="wrap section narrow"><p className="meta">Loading settings…</p></div>
@@ -91,9 +101,9 @@ export function Settings() {
         {legacyMsg && <p className="notice info" role="status">{legacyMsg}</p>}
         {wipe ? (
           <div className="notice bad stack" role="alertdialog" aria-labelledby="wipe-t">
-            <p id="wipe-t">Erase all progress, notes, drafts and private roadmaps in this browser? Export first if you want a copy.</p>
+            <p id="wipe-t">Erase all progress, notes, drafts and private roadmaps in this browser, and any roadmap copies synced from it? Account backups are managed on the Account page. Export first if you want a copy.</p>
             <div className="row">
-              <button type="button" className="btn danger sm" autoFocus onClick={() => { for (const k of Object.keys(localStorage)) if (k.startsWith(NS)) localStorage.removeItem(k); location.reload() }}>Erase everything</button>
+              <button type="button" className="btn danger sm" autoFocus disabled={erasing} onClick={() => void eraseEverything()}>{erasing ? 'Erasing…' : 'Erase everything'}</button>
               <button type="button" className="btn ghost sm" onClick={() => setWipe(false)}>Cancel</button>
             </div>
           </div>
