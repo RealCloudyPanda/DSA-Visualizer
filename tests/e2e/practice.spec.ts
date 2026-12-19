@@ -47,7 +47,7 @@ test('GitHub commit uses selected repo and clears the credential', async ({ page
 })
 
 test('navigation and new pages fit the viewport', async ({ page }) => {
-  for (const url of ['/', '/privacy', '/account', '/roadmaps/coding-2027', '/questions/two-sum']) {
+  for (const url of ['/', '/privacy', '/terms', '/account', '/settings', '/roadmaps/coding-2027', '/questions/two-sum']) {
     const response = await page.goto(url)
     expect(response?.ok()).toBeTruthy()
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), url).toBe(true)
