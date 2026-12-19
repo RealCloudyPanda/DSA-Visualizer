@@ -1,6 +1,6 @@
 # Nightshift release notes
 
-Local branch nightshift, December 18, 2026. The hosted site and PR #1 still refer to the earlier build. The original home and video worktrees were preserved, including the uncommitted video browser test.
+Branch nightshift, December 19, 2026. Deployed to https://nightshift-smoky.vercel.app and merged through PR #1. The home-performance and video branches are integrated and their worktrees removed.
 
 ## Product and interface review
 
@@ -14,23 +14,25 @@ References include the supplied preview, [UX Planet](https://uxplanet.org/how-to
 - Where a browser model is already available, the new plan page can generate a draft and the question reader can request feedback. Elsewhere use the copy and paste workflow. Returned JSON must pass the same checks as a file import. No provider subscription tokens are exchanged. Read aloud uses browser speech. The app does not listen to candidates, run submissions or grade code.
 - Publish answer sends only the selected scratchpad to GitHub on confirmation. The repository must exist. Use a short-lived fine-grained token limited to that repository with Contents write access. The browser remembers the repository, never the token. Existing files at the same path are updated on the default branch. There is no unattended sync.
 
+The footer links a privacy notice and terms of use. Both pages describe the data actually stored and how to erase it.
+
 ## Accounts and deployment
 
-The dedicated Nightshift Neon project is in AWS US East. Managed Auth was enabled and the app migrations applied. The Vercel production environment had a guest signing secret and PGlite setting but no DATABASE_URL or managed auth configuration at review time. No production credentials were changed.
+The dedicated Nightshift Neon project is in AWS US East. Managed Auth was enabled and the app migrations applied. Vercel production now has DATABASE_URL (pooled Neon), NEON_AUTH_BASE_URL, a dedicated NEON_AUTH_COOKIE_SECRET and NIGHTSHIFT_OAUTH_PROVIDERS=google, alongside the existing guest signing secret. Guest sync and account backups are stored in Neon, so server copies survive restarts. Google sign-in uses Neon's shared development credentials, which show Neon branding on the consent screen.
 
 For local development with an authenticated Neon CLI, run `./scripts/neon-dev.ps1 -ProjectId small-mud-60152657` in PowerShell. This targets the shared Nightshift database, injects values into the process environment and generates a temporary cookie secret. Use a separate development project ID for isolated experiments. The normal development command retains the local database fallback.
 
-Before public sign-in:
+Remaining before a wider launch:
 
-1. Register production OAuth clients with Google and GitHub. Follow the [Neon provider setup](https://neon.com/docs/auth/guides/setup-oauth) for each callback URL. Shared Google credentials are for development. Check the exact trusted origin before changing domains.
-2. Configure the server-only database and cookie settings listed in the README on the Node host. Enable only configured providers. The account page stays in guest mode without the required configuration. Keep the auth cookie secret separate from the guest signing secret.
-3. Test callback, sign-out, backup, second-device restore and deletion with dedicated test accounts. Account snapshots and guest cookie sync have separate ownership. Erasing local storage does not erase cloud copies.
+1. Register your own Google OAuth client to replace the shared one, and a GitHub OAuth app to add GitHub sign-in (`neon neon-auth oauth-provider` with the client ID and secret, then add `github` to NIGHTSHIFT_OAUTH_PROVIDERS). Follow the [Neon provider setup](https://neon.com/docs/auth/guides/setup-oauth) for each callback URL. Shared Google credentials are for development. Check the exact trusted origin before changing domains.
+2. Other hosts need the same server-only settings listed in the README. The account page stays in guest mode without them.
+3. Test callback, sign-out, backup, second-device restore and deletion with dedicated test accounts. Account snapshots and guest cookie sync have separate ownership. Erase local data in Settings also deletes guest copies synced from that browser. The Account page can delete all backups at once.
 4. Provide a monitored private privacy contact and confirm retention, deletion, hosting region and consent disclosures for the actual audience. Review usage rights for supplied assets including the music, external links and company data before publication. No legal clearance is implied.
-5. Run CI on the new branch head and smoke-test the intended deployment before considering a merge. GitHub Pages continues to serve the legacy app only.
+5. GitHub Pages continues to serve the legacy app only.
 
 ## Local verification
 
-Kit references, manifest, lint, typecheck, production build, Drizzle consistency check and production dependency audit passed. Vitest passed 70 tests. Playwright passed 66 cases across desktop and mobile, including 16 screenshot captures. Account ownership used mock identities with real PGlite storage. The local-model and GitHub write paths used test doubles. No live repository write or user sign-in was performed.
+Kit references, manifest, lint, typecheck, production build, Drizzle consistency check and production dependency audit passed. Vitest passed 71 tests. Playwright passed 50 cases across desktop and mobile locally and again against the production deployment (16 screenshot captures run separately). CI passed on the pushed head. Account ownership used mock identities with real PGlite storage. The local-model and GitHub write paths used test doubles. No live repository write or user sign-in was performed.
 
 The local production server returned HTTP 200 for the account page and anonymous session endpoint with the dedicated Neon configuration. Google was available for development. Production provider callbacks remain unverified.
 
