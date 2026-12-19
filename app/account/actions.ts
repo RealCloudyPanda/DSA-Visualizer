@@ -3,6 +3,7 @@
 import { accountAuth } from '@/server/auth'
 import { getDb } from '@/server/db/client'
 import { planRepo } from '@/server/repo/plans'
+import { eraseOwner } from '@/server/repo/erase'
 import { catalog } from '@/lib/catalog'
 import { fromExport, uid } from '@/lib/plans/ops'
 import { parseImport } from '@/lib/plans/schema'
@@ -10,7 +11,8 @@ import { parseImport } from '@/lib/plans/schema'
 async function storage() {
   const session = await accountAuth()?.getSession()
   if (!session?.data?.user.id) throw new Error('Sign in again')
-  return { owner: 'account:' + session.data.user.id, repo: planRepo(await getDb(), id => catalog.has(id)) }
+  const db = await getDb()
+  return { db, owner: 'account:' + session.data.user.id, repo: planRepo(db, id => catalog.has(id)) }
 }
 
 export async function listCopies() {
@@ -32,4 +34,9 @@ export async function deleteCopy(id: string) {
   if (typeof id !== 'string') throw new Error('Invalid plan')
   await repo.setArchived(owner, id, true)
   await repo.remove(owner, id)
+}
+
+export async function deleteAllCopies() {
+  const { db, owner } = await storage()
+  await eraseOwner(db, owner)
 }

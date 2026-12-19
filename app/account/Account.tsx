@@ -1,12 +1,13 @@
 'use client'
 
 import { createAuthClient } from '@neon/auth/next'
+import Link from 'next/link'
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { plansStore, savePlan } from '@/lib/store/plans'
 import { toExport, type Plan } from '@/lib/plans/schema'
 import { fromExport } from '@/lib/plans/ops'
-import { backUp, deleteCopy } from './actions'
+import { backUp, deleteAllCopies, deleteCopy } from './actions'
 
 type Provider = 'github' | 'google'
 
@@ -47,6 +48,9 @@ export function Account({ email, providers, copies }: { email?: string; provider
         <button className="btn" disabled={busy} onClick={() => { savePlan(fromExport(toExport(p))); setMessage('Restored a new copy to My roadmaps.') }}>Restore copy</button>
         <button className="btn" disabled={busy} onClick={() => { if (confirm('Delete this account backup?')) void run(() => deleteCopy(p.id), 'Backup deleted.') }}>Delete</button>
       </div>)}
+      <h2>Delete account data</h2>
+      <p>Removes every backup stored for this account. Local plans on this device stay until you erase them in Settings. To remove the sign-in record itself, use the contact on the <Link href="/privacy">privacy page</Link>.</p>
+      <div className="row"><button className="btn danger" disabled={busy || !copies.length} onClick={() => { if (confirm('Delete all account backups? This cannot be undone.')) void run(deleteAllCopies, 'All account backups deleted.') }}>Delete all backups</button></div>
     </>}
     <p role="status">{message}</p>
   </div>

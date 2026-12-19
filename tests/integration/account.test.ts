@@ -1,6 +1,6 @@
 import { afterAll, beforeAll, expect, it, vi } from 'vitest'
 import { openDb, type Db } from '@/server/db/client'
-import { backUp, deleteCopy, listCopies } from '@/app/account/actions'
+import { backUp, deleteAllCopies, deleteCopy, listCopies } from '@/app/account/actions'
 
 let db: Db
 let close: () => Promise<void>
@@ -30,5 +30,15 @@ it('account operations require a session and isolate copies by owner', async () 
   identity = 'alice'
   expect(await listCopies()).toHaveLength(1)
   await deleteCopy(saved!.id)
+  expect(await listCopies()).toEqual([])
+  await backUp(plan)
+  await backUp(plan)
+  identity = 'bob'
+  await backUp(plan)
+  await deleteAllCopies()
+  expect(await listCopies()).toEqual([])
+  identity = 'alice'
+  expect(await listCopies()).toHaveLength(2)
+  await deleteAllCopies()
   expect(await listCopies()).toEqual([])
 })
