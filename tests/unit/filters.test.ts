@@ -10,3 +10,7 @@ it('ignores inherited object keys in the time filter', () => {
 it('collapses repeated values', () => {
   expect(parse('format=Quant,Quant&lang=Go,Go')).toMatchObject({ formats: ['Quant'], languages: ['Go'] })
 })
+
+it('caps very long searches', () => {
+  expect(parse(`q=${'a'.repeat(500)}`).q).toHaveLength(120)
+})
