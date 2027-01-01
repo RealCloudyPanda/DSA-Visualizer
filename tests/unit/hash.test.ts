@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest'
-import { legacyHash, MAX_STEP, parseLegacyHash } from '@/lib/visualizers/hash'
+import { legacyHash, MAX_INPUT, MAX_STEP, parseLegacyHash } from '@/lib/visualizers/hash'
 
 const known = (id: string) => id === '02-binary-search'
 
@@ -16,4 +16,8 @@ it('rejects unknown and malformed ids', () => {
 
 it.each([['-3', 0], ['1.5', 0], ['abc', 0], ['999999999', MAX_STEP]])('step=%s becomes %i', (step, expected) => {
   expect(parseLegacyHash(`#02-binary-search?step=${step}`, known)?.step).toBe(expected)
+})
+
+it('rejects input over the limit', () => {
+  expect(parseLegacyHash(`#02-binary-search?in=${'1'.repeat(MAX_INPUT + 1)}`, known)).toBeNull()
 })
