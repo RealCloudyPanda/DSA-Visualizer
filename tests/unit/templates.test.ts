@@ -36,3 +36,9 @@ it('monotonic-stack template', () => {
   const nextGreater = load('monotonic-stack', 'nextGreater')
   expect(nextGreater([2, 1, 3, 3])).toEqual([2, 2, -1, -1])
 })
+
+it('binary-search-boundary template', () => {
+  const firstTrue = load('binary-search-boundary', 'firstTrue')
+  expect(firstTrue(0, 10, (x: number) => x >= 7)).toBe(7)
+  expect(firstTrue(0, 10, () => false)).toBe(10)
+})
