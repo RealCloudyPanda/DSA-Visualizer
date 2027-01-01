@@ -77,3 +77,11 @@ it('tree-dfs template', () => {
   expect(dfs({ val: 2, left: { val: 3, left: leaf, right: null }, right: null })).toBe(3)
   expect(dfs(null)).toBe(0)
 })
+
+it('trie template', () => {
+  const Trie = load('trie', 'Trie')
+  const trie = new Trie()
+  trie.insert('apple')
+  expect(trie.startsWith('app')).toBe(true)
+  expect(trie.startsWith('b')).toBe(false)
+})
