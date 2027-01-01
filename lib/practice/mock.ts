@@ -20,7 +20,7 @@ export function startMock(id: string, roadmap: string, stage: number, questionId
 
 export function tick(m: Mock, drafts: Record<string, string>, now = Date.now()) {
   const remaining = Math.max(0, m.deadline - now)
-  const elapsed = Math.min(MOCK_MS, now - m.startedAt)
+  const elapsed = Math.min(MOCK_MS, Math.max(0, now - m.startedAt))
   if (m.state === 'running' && remaining === 0) return { mock: freeze(m, drafts, m.deadline), remaining, elapsed, warn: false }
   return { mock: m, remaining, elapsed, warn: m.state === 'running' && remaining > 0 && remaining <= WARN_MS }
 }
