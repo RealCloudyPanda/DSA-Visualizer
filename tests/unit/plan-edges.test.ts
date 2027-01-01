@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest'
-import { addItems, blankPlan, moveSection, nudge } from '@/lib/plans/ops'
+import { addItems, blankPlan, moveSection, nudge, rename } from '@/lib/plans/ops'
 
 const plan = () => { const p = blankPlan('P', 1); return addItems(p, p.sections[0]!.id, ['a', 'b']) }
 
@@ -14,4 +14,10 @@ it('keeps a single section in place', () => {
   const p = plan()
   expect(moveSection(p, p.sections[0]!.id, 1)).toBe(p)
   expect(moveSection(p, 'missing', 1)).toBe(p)
+})
+
+it('caps titles at 80 characters and bumps the revision', () => {
+  const p = plan(), next = rename(p, 'x'.repeat(200))
+  expect(next.title).toHaveLength(80)
+  expect(next.revision).toBe(p.revision + 1)
 })
