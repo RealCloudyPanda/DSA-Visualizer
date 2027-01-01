@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest'
-import { addItems, blankPlan, moveSection, nudge, rename } from '@/lib/plans/ops'
+import { addItems, blankPlan, moveSection, nudge, rename, toggleOptional } from '@/lib/plans/ops'
 
 const plan = () => { const p = blankPlan('P', 1); return addItems(p, p.sections[0]!.id, ['a', 'b']) }
 
@@ -20,4 +20,10 @@ it('caps titles at 80 characters and bumps the revision', () => {
   const p = plan(), next = rename(p, 'x'.repeat(200))
   expect(next.title).toHaveLength(80)
   expect(next.revision).toBe(p.revision + 1)
+})
+
+it('removes the optional flag when toggled twice', () => {
+  const p = plan(), id = p.sections[0]!.id
+  expect(toggleOptional(p, id).sections[0]!.optional).toBe(true)
+  expect(toggleOptional(toggleOptional(p, id), id).sections[0]!.optional).toBeUndefined()
 })
