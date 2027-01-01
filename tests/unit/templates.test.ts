@@ -31,3 +31,8 @@ it('sliding-window template', () => {
   expect(longestValid('abcabcbb')).toBe(3)
   expect(longestValid('')).toBe(0)
 })
+
+it('monotonic-stack template', () => {
+  const nextGreater = load('monotonic-stack', 'nextGreater')
+  expect(nextGreater([2, 1, 3, 3])).toEqual([2, 2, -1, -1])
+})
