@@ -2,7 +2,9 @@
 
 After-hours interview prep for software, ML, AI and quant roles. You practice through exercises: pick a roadmap, solve one question at a time, explain your answer, test the edge cases and score yourself honestly. It also includes the 52 step-through algorithm visualizers from the original DSA Visualizer.
 
-**Live (legacy visualizer):** https://realcloudypanda.github.io/DSA-Visualizer/
+**Live app:** https://nightshift-smoky.vercel.app
+
+**Legacy visualizer:** https://realcloudypanda.github.io/DSA-Visualizer/
 
 | Desktop | Phone |
 |---|---|
