@@ -98,3 +98,11 @@ it('topological-sort template', () => {
   expect(topo(3, [[2, 1], [1, 0]])).toEqual([2, 1, 0])
   expect(topo(2, [[0, 1], [1, 0]])).toBeNull()
 })
+
+it('union-find template', () => {
+  const DSU = load('union-find', 'DSU')
+  const dsu = new DSU(3)
+  expect(dsu.union(0, 1)).toBe(true)
+  expect(dsu.union(1, 0)).toBe(false)
+  expect(dsu.find(2)).not.toBe(dsu.find(0))
+})
