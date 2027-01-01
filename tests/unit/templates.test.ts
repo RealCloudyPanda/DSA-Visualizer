@@ -129,3 +129,8 @@ it('grid-dp template', () => {
   expect(lcs('abcde', 'ace')).toBe(3)
   expect(lcs('', 'a')).toBe(0)
 })
+
+it('bit-tricks template', () => {
+  const single = load('bit-tricks', 'single')
+  expect(single([4, 1, 2, 1, 2])).toBe(4)
+})
