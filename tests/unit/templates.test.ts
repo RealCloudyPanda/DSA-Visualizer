@@ -123,3 +123,9 @@ it('linear-dp template', () => {
   expect(rob([2, 7, 9, 3, 1])).toBe(12)
   expect(rob([])).toBe(0)
 })
+
+it('grid-dp template', () => {
+  const lcs = load('grid-dp', 'lcs')
+  expect(lcs('abcde', 'ace')).toBe(3)
+  expect(lcs('', 'a')).toBe(0)
+})
