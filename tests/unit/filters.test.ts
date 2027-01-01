@@ -18,3 +18,8 @@ it('caps very long searches', () => {
 it('strips accents', () => {
   expect(normalize('Café  Müller')).toBe('cafe muller')
 })
+
+it('knows when nothing is filtered', () => {
+  expect(isEmpty(EMPTY_FILTERS)).toBe(true)
+  expect(isEmpty({ ...EMPTY_FILTERS, starred: true })).toBe(false)
+})
