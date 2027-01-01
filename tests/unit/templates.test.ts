@@ -62,3 +62,11 @@ it('fast-slow template', () => {
   b.next = a
   expect(hasCycle(a)).toBe(true)
 })
+
+it('design-api template', () => {
+  const LRU = load('design-api', 'LRU')
+  const cache = new LRU(2)
+  cache.put('a', 1); cache.put('b', 2); cache.get('a'); cache.put('c', 3)
+  expect(cache.get('b')).toBeUndefined()
+  expect(cache.get('a')).toBe(1)
+})
