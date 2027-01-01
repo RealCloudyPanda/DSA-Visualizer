@@ -111,3 +111,9 @@ it('backtracking template', () => {
   const subsets = load('backtracking', 'subsets')
   expect(subsets([1, 2])).toEqual([[1, 2], [1], [2], []])
 })
+
+it('greedy-exchange template', () => {
+  const canReachEnd = load('greedy-exchange', 'canReachEnd')
+  expect(canReachEnd([2, 3, 1, 1, 4])).toBe(true)
+  expect(canReachEnd([3, 2, 1, 0, 4])).toBe(false)
+})
