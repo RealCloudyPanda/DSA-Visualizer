@@ -31,7 +31,7 @@ export function parseFilters(p: URLSearchParams): Filters {
     languages: list(p.get('lang')).slice(0, 20),
     status: list(p.get('status')).filter((s): s is Completion => (STATUSES as string[]).includes(s)),
     starred: p.get('starred') === '1',
-    duration: list(p.get('time')).filter((d): d is Duration => d in DURATIONS),
+    duration: list(p.get('time')).filter((d): d is Duration => Object.hasOwn(DURATIONS, d)),
   }
 }
 
