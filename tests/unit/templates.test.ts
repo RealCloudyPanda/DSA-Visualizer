@@ -13,3 +13,9 @@ it('hash-lookup template', () => {
   expect(solve([2, 7, 11], 9)).toEqual([0, 1])
   expect(solve([3], 6)).toBeNull()
 })
+
+it('prefix-sum template', () => {
+  const countSubarrays = load('prefix-sum', 'countSubarrays')
+  expect(countSubarrays([1, 1, 1], 2)).toBe(2)
+  expect(countSubarrays([1, -1, 0], 0)).toBe(3)
+})
