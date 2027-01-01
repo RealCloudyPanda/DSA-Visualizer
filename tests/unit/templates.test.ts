@@ -106,3 +106,8 @@ it('union-find template', () => {
   expect(dsu.union(1, 0)).toBe(false)
   expect(dsu.find(2)).not.toBe(dsu.find(0))
 })
+
+it('backtracking template', () => {
+  const subsets = load('backtracking', 'subsets')
+  expect(subsets([1, 2])).toEqual([[1, 2], [1], [2], []])
+})
