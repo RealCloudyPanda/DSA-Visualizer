@@ -25,3 +25,9 @@ it('two-pointers template', () => {
   expect(twoPointers([1, 2, 4, 6], 8)).toEqual([1, 3])
   expect(twoPointers([1, 2], 9)).toBeNull()
 })
+
+it('sliding-window template', () => {
+  const longestValid = load('sliding-window', 'longestValid')
+  expect(longestValid('abcabcbb')).toBe(3)
+  expect(longestValid('')).toBe(0)
+})
