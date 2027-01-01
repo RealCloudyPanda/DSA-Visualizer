@@ -92,3 +92,9 @@ it('grid-bfs template', () => {
   expect(dist.get('1,1')).toBe(2)
   expect(dist.has('0,1')).toBe(false)
 })
+
+it('topological-sort template', () => {
+  const topo = load('topological-sort', 'topo')
+  expect(topo(3, [[2, 1], [1, 0]])).toEqual([2, 1, 0])
+  expect(topo(2, [[0, 1], [1, 0]])).toBeNull()
+})
