@@ -12,3 +12,9 @@ it('formats minutes and seconds', () => {
   expect(clock(61_000)).toBe('01:01')
   expect(clock(-5_000)).toBe('00:00')
 })
+
+it('warns from exactly five minutes left', () => {
+  const edge = mock.deadline - WARN_MS
+  expect(tick(mock, {}, edge - 1).warn).toBe(false)
+  expect(tick(mock, {}, edge).warn).toBe(true)
+})
