@@ -69,6 +69,7 @@ def top_k(items, k):
             heapq.heappop(heap)
     return sorted(heap, reverse=True)`,
     typescript: `function topK(items: number[], k: number): number[] {
+  if (k <= 0) return []
   const heap: number[] = []
   const up = (i: number) => { while (i > 0) { const p = (i - 1) >> 1; if (heap[p] <= heap[i]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p } }
   const down = (i: number) => { for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < heap.length && heap[l] < heap[m]) m = l; if (r < heap.length && heap[r] < heap[m]) m = r; if (m === i) return; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m } }

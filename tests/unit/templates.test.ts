@@ -47,3 +47,9 @@ it('interval-sweep template', () => {
   const merge = load('interval-sweep', 'merge')
   expect(merge([[5, 6], [1, 3], [2, 4]])).toEqual([[1, 4], [5, 6]])
 })
+
+it('top-k-heap template', () => {
+  const topK = load('top-k-heap', 'topK')
+  expect(topK([5, 1, 9, 3], 2)).toEqual([9, 5])
+  expect(topK([5, 1], 0)).toEqual([])
+})
