@@ -68,4 +68,30 @@ class Trie {
     space: 'O(total characters)',
     pitfalls: ['Mark word ends explicitly', 'Prune finished branches during board searches'],
   },
+  {
+    id: 'kmp',
+    name: 'Prefix function (KMP)',
+    topic: 'String matching',
+    signals: ['Find one pattern in a long text', 'Shortest repeating unit of a string', 'Longest prefix that is also a suffix'],
+    python: `def prefix_function(s):
+    fail = [0] * len(s)
+    for i in range(1, len(s)):
+        k = fail[i - 1]
+        while k and s[i] != s[k]:
+            k = fail[k - 1]
+        fail[i] = k + (s[i] == s[k])
+    return fail`,
+    typescript: `function prefixFunction(s: string): number[] {
+  const fail = new Array<number>(s.length).fill(0)
+  for (let i = 1; i < s.length; i++) {
+    let k = fail[i - 1]
+    while (k > 0 && s[i] !== s[k]) k = fail[k - 1]
+    fail[i] = s[i] === s[k] ? k + 1 : 0
+  }
+  return fail
+}`,
+    time: 'O(n)',
+    space: 'O(n)',
+    pitfalls: ['Fall back through the table, not to zero', 'To search, run it on pattern + separator + text'],
+  },
 ]

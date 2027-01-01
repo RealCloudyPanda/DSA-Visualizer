@@ -155,3 +155,8 @@ it('quickselect template', () => {
   const kthSmallest = load('quickselect', 'kthSmallest')
   expect([0, 1, 2, 3].map(k => kthSmallest([7, 2, 7, 4], k))).toEqual([2, 4, 7, 7])
 })
+
+it('kmp template', () => {
+  const prefixFunction = load('kmp', 'prefixFunction')
+  expect(prefixFunction('aabaaab')).toEqual([0, 1, 0, 1, 2, 2, 3])
+})
