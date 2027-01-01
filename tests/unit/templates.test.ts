@@ -70,3 +70,10 @@ it('design-api template', () => {
   expect(cache.get('b')).toBeUndefined()
   expect(cache.get('a')).toBe(1)
 })
+
+it('tree-dfs template', () => {
+  const dfs = load('tree-dfs', 'dfs')
+  const leaf = { val: 1, left: null, right: null }
+  expect(dfs({ val: 2, left: { val: 3, left: leaf, right: null }, right: null })).toBe(3)
+  expect(dfs(null)).toBe(0)
+})
