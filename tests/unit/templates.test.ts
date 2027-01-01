@@ -145,3 +145,8 @@ it('monotonic-queue template', () => {
   expect(windowMax([1, 3, -1, -3, 5, 3, 6, 7], 3)).toEqual([3, 3, 5, 5, 6, 7])
   expect(windowMax([2, 1], 1)).toEqual([2, 1])
 })
+
+it('difference-array template', () => {
+  const applyUpdates = load('difference-array', 'applyUpdates')
+  expect(applyUpdates(5, [[1, 3, 2], [2, 4, 3]])).toEqual([0, 2, 5, 5, 3])
+})

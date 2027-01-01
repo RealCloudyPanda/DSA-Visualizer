@@ -176,4 +176,31 @@ def window_max(a, k):
     space: 'O(n) here, O(k) with a real deque',
     pitfalls: ['Store indices so expired items can be detected', 'Record an answer only once the first window is full'],
   },
+  {
+    id: 'difference-array',
+    name: 'Difference array',
+    topic: 'Range updates',
+    signals: ['Many range additions, then one read', 'Count how many intervals cover each point', 'Bookings or capacity over time'],
+    python: `def apply_updates(n, updates):
+    diff = [0] * (n + 1)
+    for left, right, delta in updates:
+        diff[left] += delta
+        diff[right + 1] -= delta
+    out, total = [], 0
+    for i in range(n):
+        total += diff[i]
+        out.append(total)
+    return out`,
+    typescript: `function applyUpdates(n: number, updates: [number, number, number][]): number[] {
+  const diff = new Array<number>(n + 1).fill(0)
+  for (const [left, right, delta] of updates) { diff[left] += delta; diff[right + 1] -= delta }
+  const out: number[] = []
+  let total = 0
+  for (let i = 0; i < n; i++) { total += diff[i]; out.push(total) }
+  return out
+}`,
+    time: 'O(n + updates)',
+    space: 'O(n)',
+    pitfalls: ['Allocate one extra slot for ranges ending at the last index', 'Use a Fenwick tree when reads and updates interleave'],
+  },
 ]
