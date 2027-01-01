@@ -19,7 +19,7 @@ export type Filters = {
 
 export const EMPTY_FILTERS: Filters = { q: '', formats: [], roadmap: '', sample: false, languages: [], status: [], starred: false, duration: [] }
 
-const list = (v: string | null) => (v ? v.split(',').filter(Boolean) : [])
+const list = (v: string | null) => (v ? [...new Set(v.split(',').filter(Boolean))] : [])
 const STATUSES: Completion[] = ['todo', 'attempted', 'solved', 'revisit']
 
 export function parseFilters(p: URLSearchParams): Filters {

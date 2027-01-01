@@ -6,3 +6,7 @@ const parse = (query: string) => parseFilters(new URLSearchParams(query))
 it('ignores inherited object keys in the time filter', () => {
   expect(parse('time=toString,short').duration).toEqual(['short'])
 })
+
+it('collapses repeated values', () => {
+  expect(parse('format=Quant,Quant&lang=Go,Go')).toMatchObject({ formats: ['Quant'], languages: ['Go'] })
+})
