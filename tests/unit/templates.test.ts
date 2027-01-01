@@ -85,3 +85,10 @@ it('trie template', () => {
   expect(trie.startsWith('app')).toBe(true)
   expect(trie.startsWith('b')).toBe(false)
 })
+
+it('grid-bfs template', () => {
+  const bfs = load('grid-bfs', 'bfs')
+  const dist = bfs([['.', '#'], ['.', '.']], [[0, 0]])
+  expect(dist.get('1,1')).toBe(2)
+  expect(dist.has('0,1')).toBe(false)
+})
