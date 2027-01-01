@@ -53,3 +53,12 @@ it('top-k-heap template', () => {
   expect(topK([5, 1, 9, 3], 2)).toEqual([9, 5])
   expect(topK([5, 1], 0)).toEqual([])
 })
+
+it('fast-slow template', () => {
+  const hasCycle = load('fast-slow', 'hasCycle')
+  const a = { val: 1, next: null as unknown }, b = { val: 2, next: null as unknown }
+  a.next = b
+  expect(hasCycle(a)).toBe(false)
+  b.next = a
+  expect(hasCycle(a)).toBe(true)
+})
