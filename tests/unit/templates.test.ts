@@ -150,3 +150,8 @@ it('difference-array template', () => {
   const applyUpdates = load('difference-array', 'applyUpdates')
   expect(applyUpdates(5, [[1, 3, 2], [2, 4, 3]])).toEqual([0, 2, 5, 5, 3])
 })
+
+it('quickselect template', () => {
+  const kthSmallest = load('quickselect', 'kthSmallest')
+  expect([0, 1, 2, 3].map(k => kthSmallest([7, 2, 7, 4], k))).toEqual([2, 4, 7, 7])
+})
