@@ -14,3 +14,7 @@ it('collapses repeated values', () => {
 it('caps very long searches', () => {
   expect(parse(`q=${'a'.repeat(500)}`).q).toHaveLength(120)
 })
+
+it('strips accents', () => {
+  expect(normalize('Café  Müller')).toBe('cafe muller')
+})
