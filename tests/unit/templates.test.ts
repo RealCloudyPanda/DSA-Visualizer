@@ -42,3 +42,8 @@ it('binary-search-boundary template', () => {
   expect(firstTrue(0, 10, (x: number) => x >= 7)).toBe(7)
   expect(firstTrue(0, 10, () => false)).toBe(10)
 })
+
+it('interval-sweep template', () => {
+  const merge = load('interval-sweep', 'merge')
+  expect(merge([[5, 6], [1, 3], [2, 4]])).toEqual([[1, 4], [5, 6]])
+})
