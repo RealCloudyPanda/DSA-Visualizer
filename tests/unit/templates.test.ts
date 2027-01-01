@@ -117,3 +117,9 @@ it('greedy-exchange template', () => {
   expect(canReachEnd([2, 3, 1, 1, 4])).toBe(true)
   expect(canReachEnd([3, 2, 1, 0, 4])).toBe(false)
 })
+
+it('linear-dp template', () => {
+  const rob = load('linear-dp', 'rob')
+  expect(rob([2, 7, 9, 3, 1])).toBe(12)
+  expect(rob([])).toBe(0)
+})
