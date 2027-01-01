@@ -19,3 +19,9 @@ it('prefix-sum template', () => {
   expect(countSubarrays([1, 1, 1], 2)).toBe(2)
   expect(countSubarrays([1, -1, 0], 0)).toBe(3)
 })
+
+it('two-pointers template', () => {
+  const twoPointers = load('two-pointers', 'twoPointers')
+  expect(twoPointers([1, 2, 4, 6], 8)).toEqual([1, 3])
+  expect(twoPointers([1, 2], 9)).toBeNull()
+})
