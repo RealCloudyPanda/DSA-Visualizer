@@ -139,3 +139,9 @@ it('dijkstra template', () => {
   const dijkstra = load('dijkstra', 'dijkstra')
   expect(dijkstra([[[1, 4], [2, 1]], [], [[1, 2]], []], 0)).toEqual([0, 3, 1, Infinity])
 })
+
+it('monotonic-queue template', () => {
+  const windowMax = load('monotonic-queue', 'windowMax')
+  expect(windowMax([1, 3, -1, -3, 5, 3, 6, 7], 3)).toEqual([3, 3, 5, 5, 6, 7])
+  expect(windowMax([2, 1], 1)).toEqual([2, 1])
+})

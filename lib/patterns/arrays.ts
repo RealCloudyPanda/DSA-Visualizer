@@ -143,4 +143,37 @@ export const ARRAY_PATTERNS: Pattern[] = [
     space: 'O(n)',
     pitfalls: ['Store indices, not values, when widths matter', 'Decide strict or non-strict comparison for equal heights'],
   },
+  {
+    id: 'monotonic-queue',
+    name: 'Monotonic queue',
+    topic: 'Window extremes',
+    signals: ['Maximum or minimum of every window of size k', 'A DP transition takes the best of the last k states', 'A heap works but leaves stale entries'],
+    python: `from collections import deque
+
+def window_max(a, k):
+    queue, out = deque(), []
+    for i, x in enumerate(a):
+        while queue and a[queue[-1]] <= x:
+            queue.pop()
+        queue.append(i)
+        if queue[0] <= i - k:
+            queue.popleft()
+        if i >= k - 1:
+            out.append(a[queue[0]])
+    return out`,
+    typescript: `function windowMax(a: number[], k: number): number[] {
+  const queue: number[] = [], out: number[] = []
+  let head = 0
+  for (let i = 0; i < a.length; i++) {
+    while (queue.length > head && a[queue[queue.length - 1]] <= a[i]) queue.pop()
+    queue.push(i)
+    if (queue[head] <= i - k) head++
+    if (i >= k - 1) out.push(a[queue[head]])
+  }
+  return out
+}`,
+    time: 'O(n)',
+    space: 'O(n) here, O(k) with a real deque',
+    pitfalls: ['Store indices so expired items can be detected', 'Record an answer only once the first window is full'],
+  },
 ]
