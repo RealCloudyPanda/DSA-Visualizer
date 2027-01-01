@@ -134,3 +134,8 @@ it('bit-tricks template', () => {
   const single = load('bit-tricks', 'single')
   expect(single([4, 1, 2, 1, 2])).toBe(4)
 })
+
+it('dijkstra template', () => {
+  const dijkstra = load('dijkstra', 'dijkstra')
+  expect(dijkstra([[[1, 4], [2, 1]], [], [[1, 2]], []], 0)).toEqual([0, 3, 1, Infinity])
+})

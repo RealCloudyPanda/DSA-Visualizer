@@ -123,4 +123,40 @@ def topo(n, edges):
     space: 'O(n)',
     pitfalls: ['union returning false is the cycle signal', 'For weighted shortest paths reach for Dijkstra instead'],
   },
+  {
+    id: 'dijkstra',
+    name: 'Dijkstra with a priority queue',
+    topic: 'Shortest paths',
+    signals: ['Cheapest route with non-negative weights', 'Minimum time or effort to reach a node', 'Unweighted BFS no longer fits'],
+    python: `import heapq
+
+def dijkstra(graph, source):
+    dist = {source: 0}
+    heap = [(0, source)]
+    while heap:
+        d, u = heapq.heappop(heap)
+        if d > dist[u]:
+            continue
+        for v, w in graph[u]:
+            if d + w < dist.get(v, float('inf')):
+                dist[v] = d + w
+                heapq.heappush(heap, (d + w, v))
+    return dist`,
+    typescript: `// Array scan instead of a heap: O(V² + E), and short enough to write in an interview.
+function dijkstra(graph: [number, number][][], source: number): number[] {
+  const dist = new Array<number>(graph.length).fill(Infinity)
+  const done = new Array<boolean>(graph.length).fill(false)
+  dist[source] = 0
+  for (;;) {
+    let u = -1
+    for (let i = 0; i < graph.length; i++) if (!done[i] && dist[i] < Infinity && (u < 0 || dist[i] < dist[u])) u = i
+    if (u < 0) return dist
+    done[u] = true
+    for (const [v, w] of graph[u]) dist[v] = Math.min(dist[v], dist[u] + w)
+  }
+}`,
+    time: 'O((V + E) log V) with a heap',
+    space: 'O(V + E)',
+    pitfalls: ['Negative edges break it; use Bellman-Ford', 'Skip stale heap entries instead of decreasing keys'],
+  },
 ]
