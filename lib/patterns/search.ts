@@ -32,9 +32,8 @@ export const SEARCH_PATTERNS: Pattern[] = [
     topic: 'Intervals',
     signals: ['Overlapping meetings or bookings', 'Merge, insert or count concurrent ranges', 'Half-open versus closed boundaries matter'],
     python: `def merge(intervals):
-    intervals.sort()
     out = []
-    for start, end in intervals:
+    for start, end in sorted(intervals):
         if out and start <= out[-1][1]:
             out[-1][1] = max(out[-1][1], end)
         else:
@@ -69,6 +68,7 @@ def top_k(items, k):
             heapq.heappop(heap)
     return sorted(heap, reverse=True)`,
     typescript: `function topK(items: number[], k: number): number[] {
+  if (k <= 0) return []
   const heap: number[] = []
   const up = (i: number) => { while (i > 0) { const p = (i - 1) >> 1; if (heap[p] <= heap[i]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p } }
   const down = (i: number) => { for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < heap.length && heap[l] < heap[m]) m = l; if (r < heap.length && heap[r] < heap[m]) m = r; if (m === i) return; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m } }
@@ -81,5 +81,35 @@ def top_k(items, k):
     time: 'O(n log k)',
     space: 'O(k)',
     pitfalls: ['A min-heap keeps the k largest', 'Break ties deterministically when output order matters'],
+  },
+  {
+    id: 'quickselect',
+    name: 'Quickselect',
+    topic: 'Selection',
+    signals: ['Kth smallest or largest, order not needed', 'Median of an unsorted array', 'Average linear time is acceptable'],
+    python: `import random
+
+def kth_smallest(a, k):
+    pivot = random.choice(a)
+    less = [x for x in a if x < pivot]
+    equal = [x for x in a if x == pivot]
+    if k < len(less):
+        return kth_smallest(less, k)
+    if k < len(less) + len(equal):
+        return pivot
+    greater = [x for x in a if x > pivot]
+    return kth_smallest(greater, k - len(less) - len(equal))`,
+    typescript: `// k is zero-based.
+function kthSmallest(a: number[], k: number): number {
+  const pivot = a[Math.floor(Math.random() * a.length)]
+  const less = a.filter(x => x < pivot)
+  const equal = a.length - less.length - a.filter(x => x > pivot).length
+  if (k < less.length) return kthSmallest(less, k)
+  if (k < less.length + equal) return pivot
+  return kthSmallest(a.filter(x => x > pivot), k - less.length - equal)
+}`,
+    time: 'O(n) average, O(n²) worst',
+    space: 'O(n), or O(1) partitioning in place',
+    pitfalls: ['Random pivots avoid the sorted-input worst case', 'Group equal values or duplicates can recurse forever'],
   },
 ]
