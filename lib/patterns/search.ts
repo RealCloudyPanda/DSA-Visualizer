@@ -32,9 +32,8 @@ export const SEARCH_PATTERNS: Pattern[] = [
     topic: 'Intervals',
     signals: ['Overlapping meetings or bookings', 'Merge, insert or count concurrent ranges', 'Half-open versus closed boundaries matter'],
     python: `def merge(intervals):
-    intervals.sort()
     out = []
-    for start, end in intervals:
+    for start, end in sorted(intervals):
         if out and start <= out[-1][1]:
             out[-1][1] = max(out[-1][1], end)
         else:
