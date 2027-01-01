@@ -35,4 +35,4 @@ export const finish = (m: Mock, drafts: Record<string, string>, now = Date.now()
 
 export const checksVisible = (m: Mock | undefined) => !m || m.state !== 'running'
 
-export const clock = (ms: number) => { const s = Math.ceil(ms / 1000); return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}` }
+export const clock = (ms: number) => { const s = Math.max(0, Math.ceil(ms / 1000)); return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}` }
